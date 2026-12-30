@@ -1602,7 +1602,7 @@ p.push(h.ayN("Progresso geral",""+e.r+"/"+x+" ("+w+"%)",w/100))
 C.c.v(s,A.a([C.aR,A.u(i,A.w(p,C.n,i,C.d,C.e,0,C.j),C.h,i,i,new A.r(C.y,i,r,q,i,i,C.l),i,i,i,i,C.ad,i,i,i)],t))}x=e.Q.length
 if(x!==0){v=A.ah(C.a0,1)
 r=A.q(8)
-C.c.v(s,A.a([C.aR,A.u(i,A.w(A.a([A.u(i,D.er4,C.h,i,i,D.aLp,i,i,i,i,C.lo,i,i,1/0),new A.aa(i,256,A.jR(!0,i,h.e,new B.dbR(e),x,i,i,i,C.bc,i,i,C.C),i)],t),C.n,i,C.d,C.e,0,C.j),C.a1,i,i,new A.r(C.y,i,v,r,i,i,C.l),i,i,i,i,i,i,i,i)],t))}s.push(C.bp)
+C.c.v(s,A.a([C.aR,A.u(i,A.w(A.a([A.u(i,D.er3,C.h,i,i,D.aLp,i,i,i,i,C.lo,i,i,1/0),new A.aa(i,256,A.jR(!0,i,h.e,new B.dbR(e),x,i,i,i,C.bc,i,i,C.C),i)],t),C.n,i,C.d,C.e,0,C.j),C.a1,i,i,new A.r(C.y,i,v,r,i,i,C.l),i,i,i,i,i,i,i,i)],t))}s.push(C.bp)
 return A.bv(!0,i,s,i,i,C.ad,i,i,C.C,!1)},
 $S:z+9}
 B.dbM.prototype={
@@ -1804,7 +1804,7 @@ D.e20=new A.t(!0,D.a_o,null,null,null,null,14,C.q,null,null,null,null,null,null,
 D.ef3=new A.H("Nenhuma conex\xe3o encontrada",null,D.e20,null,null,null,null,null,null,null,null)
 D.ehd=new A.H("Trecho da men\xe7\xe3o:",null,A0.q8,null,null,null,null,null,null,null,null)
 D.eng=new A.H("\ud83d\udca1 O que isso significa?",null,A8.IV,null,null,null,null,null,null,null,null)
-D.er4=new A.H("Log de atividade",null,R.ayi,null,null,null,null,null,null,null,null)
+D.er3=new A.H("Log de atividade",null,R.ayi,null,null,null,null,null,null,null,null)
 D.esw=new A.H("Gera\xe7\xe3o restrita a conta administrativa, igual ao acesso pelas Fun\xe7\xf5es do admin em Estudos Jur\xeddicos.",null,C.bx,null,null,null,null,null,null,null,null)
 D.foM=new B.ais("Gerar Explica\xe7\xf5es (IA)","IA gera explica\xe7\xf5es artigo por artigo",null,null)
 D.Bh=new B.akP(0,"pan")
@@ -1813,4 +1813,4 @@ D.frC=new B.akP(2,"rotate")})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"fk_","eBk",()=>A.V("art(?:igo)?\\.?\\s*(\\d+[\\.\\d]*(?:-[A-Z])?(?:\xba|\xb0)?)",!1,!1,!1,!1))
 x($,"fde","e3Y",()=>{var w=A.GG(D.b9Z)
 return new B.aAl(B.f4U(),B.f4V(),B.f4W(),B.f4X(),w)})})()};
-(a=>{a["hB6INi3iZjsdkG5em9kv0ZX1sxE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["IiQXRuwtnHy+ZhJZiC+ktJt0wag="]=a.current})($__dart_deferred_initializers__);

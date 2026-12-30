@@ -801,7 +801,7 @@ x=C.euX(t.gvM())
 w=t.a.d
 w=A.kX(w,0,w.length,B.aZ,!1)
 v=y.p
-w=A.a1(A.w(A.a([D.epq,A.d(x+", Art. "+B.b.p(A.a5(w,"Art.","")),s,1,B.x,s,s,B.bx,s,s,s)],v),B.i,s,B.aq,B.e,0,B.j),1)
+w=A.a1(A.w(A.a([D.epp,A.d(x+", Art. "+B.b.p(A.a5(w,"Art.","")),s,1,B.x,s,s,B.bx,s,s,s)],v),B.i,s,B.aq,B.e,0,B.j),1)
 x=t.r
 u=x?s:new C.deU(t)
 return A.u(s,new A.b6(B.i6,A.F(A.a([B.ez,new A.dV(new C.deV(t),"Voltar",s),w,A.bd(s,s,s,s,x?D.dUX:D.bx5,s,s,u,s,s,s,"Atualizar cache",s),B.N],v),B.i,s,B.d,B.e,0,s),s),B.h,s,s,D.aKF,s,s,s,s,new A.P(0,r.r.b,0,0),s,s,s)},
@@ -1045,7 +1045,7 @@ B.c.v(n,A.a([x,A.u(r,A.d(q.grL(),r,r,r,r,r,A.ad(r,r,B.f.j(0.9),r,r,r,r,r,r,r,r,1
 w=q.r
 w=w.length!==0?w:q.d
 B.c.v(n,A.a([x,A.d(w,r,r,r,r,r,A.ad(r,r,B.f.j(0.9),r,r,r,r,r,r,r,r,15,r,r,r,r,1.65,!0,r,r,r,r,r,r,r,r),r,r,r),B.cS],m))}if(!s.gRL()&&!s.gRK())n.push(D.dmg)
-if(s.e||s.d!=null){x=A.F(A.a([D.bue,B.aW,D.erq,B.ag,A.a1(A.Eb(B.ar.j(0.35),r,r),1)],m),B.i,r,B.d,B.e,0,r)
+if(s.e||s.d!=null){x=A.F(A.a([D.bue,B.aW,D.erp,B.ag,A.a1(A.Eb(B.ar.j(0.35),r,r),1)],m),B.i,r,B.d,B.e,0,r)
 w=B.ar.j(0.06)
 v=A.q(12)
 u=A.ah(B.ar.j(0.35),1)
@@ -1110,7 +1110,7 @@ k=C.erI(A.u(o,A.F(A.a([A.am(B.cW,B.nl.j(0.7),o,o,o,18),A.a1(A.d3(o,B.t,!1,o,!0,B
 if(p.d==null)v=D.dlI
 else if(w.length===0){v=A.q(16)
 u=A.ah(D.xC,1)
-v=A.u(o,A.w(A.a([D.epl,B.ai,A.d("A cole\xe7\xe3o de "+p.a.c.toUpperCase()+" ainda n\xe3o foi importada. Pe\xe7a ao administrador para rodar a importa\xe7\xe3o.",o,o,o,o,o,K.fa,B.I,o,o)],t),B.i,o,B.d,B.e,0,B.j),B.h,o,o,new A.r(o,o,u,v,o,o,B.l),o,o,o,o,B.c5,o,o,o)}else{v=A.a([],t)
+v=A.u(o,A.w(A.a([D.epk,B.ai,A.d("A cole\xe7\xe3o de "+p.a.c.toUpperCase()+" ainda n\xe3o foi importada. Pe\xe7a ao administrador para rodar a importa\xe7\xe3o.",o,o,o,o,o,K.fa,B.I,o,o)],t),B.i,o,B.d,B.e,0,B.j),B.h,o,o,new A.r(o,o,u,v,o,o,B.l),o,o,o,o,B.c5,o,o,o)}else{v=A.a([],t)
 for(u=w.length,s=l.length!==0,r=0;r<w.length;w.length===u||(0,A.J)(w),++r){q=w[r]
 B.c.v(v,A.a([p.bwP(q.a,q.b,s),B.z],t))}v=A.w(v,B.i,o,B.d,B.e,0,B.j)}return A.bC(o,B.M,A.bv(!0,o,A.a([k,new A.B(new A.P(n,24,n,0),A.aR(new A.b6(Y.oB,v,o),o,o,o),o)],t),o,o,D.MZ,o,o,B.C,!1),o,o,o)},
 bwP(d,e,f){var x,w,v,u=null,t=f||this.f.k(0,d),s=A.q(16),r=A.ah(E.k2,1),q=A.d(d,u,u,u,u,u,B.h4,u,u,u),p=J.R(e),o=p.gD(e),n=p.gD(e)===1?"":"s",m=y.p
@@ -2034,8 +2034,8 @@ D.aIM=new A.br(B.A,B.A,D.X9,B.A)
 D.aKF=new A.r(B.M,null,D.aIM,null,null,null,B.l)
 D.YS=new A.i4(2.2,null,null,null,null,B.ao,null,null,null,null)
 D.YI=new A.cZ(B.v,null,null,D.YS,null)
-D.eoe=new A.H("Nenhuma tese encontrada.",null,R.wA,null,null,null,null,null,null,null,null)
-D.aRl=new A.cZ(B.v,null,null,D.eoe,null)
+D.eod=new A.H("Nenhuma tese encontrada.",null,R.wA,null,null,null,null,null,null,null,null)
+D.aRl=new A.cZ(B.v,null,null,D.eod,null)
 D.aSz=new A.i4(2.4,null,null,null,null,B.ao,null,null,null,null)
 D.dVI=new A.aa(22,22,D.aSz,null)
 D.euC=new A.H("Consultando Corpus927\u2026",null,B.bQ,null,null,null,null,null,null,null,null)
@@ -2139,11 +2139,11 @@ D.ejP=new A.H("Erro ao carregar ac\xf3rd\xe3os",null,D.ebM,null,null,null,null,n
 D.e5o=new A.t(!0,B.f,null,null,null,null,24,B.d5,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.el_=new A.H("JURISPRUD\xcaNCIA EM TESES",null,D.e5o,B.I,null,null,null,null,null,null,null)
 D.els=new A.H("O portal oficial do Corpus927 (ENFAM/STJ) est\xe1 temporariamente inst\xe1vel ou fora do ar. Consulte as decis\xf5es e ac\xf3rd\xe3os para este artigo diretamente nos tribunais:",null,F.UV,null,null,null,null,null,null,null,null)
-D.epl=new A.H("Nenhum tema dispon\xedvel ainda",null,B.h4,null,null,null,null,null,null,null,null)
-D.epq=new A.H("Jurisprud\xeancia",null,B.iG,null,null,null,null,null,null,null,null)
+D.epk=new A.H("Nenhum tema dispon\xedvel ainda",null,B.h4,null,null,null,null,null,null,null,null)
+D.epp=new A.H("Jurisprud\xeancia",null,B.iG,null,null,null,null,null,null,null,null)
 D.e3v=new A.t(!0,B.bg,null,null,null,null,11,B.T,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.erq=new A.H("EXPLICA\xc7\xc3O DA IA",null,D.e3v,null,null,null,null,null,null,null,null)
+D.erp=new A.H("EXPLICA\xc7\xc3O DA IA",null,D.e3v,null,null,null,null,null,null,null,null)
 D.eso=new A.H("indispon\xedvel",null,Ac.q8,null,null,null,null,null,null,null,null)
 D.etl=new A.H("A jurisprud\xeancia da Constitui\xe7\xe3o Federal (e de algumas leis) n\xe3o \xe9 indexada pelo Corpus927. Consulte diretamente os portais oficiais do STF e STJ para este artigo:",null,F.UV,null,null,null,null,null,null,null,null)
 D.etX=new A.H("Voc\xea ainda pode consultar diretamente no portal oficial.",null,B.bx,B.I,null,null,null,null,null,null,null)})()};
-(a=>{a["RtJKJHwwQdxFg2/EK2WNeU232nQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["wWrHbnq0oAyKjCwiKRY4k6l6ZIU="]=a.current})($__dart_deferred_initializers__);

@@ -2610,8 +2610,8 @@ s=A.q(14)
 r=A.ah(D.de,1.6)
 q=A.d("DECIS\xc3O "+(i+1)+" DE "+k,n,n,n,n,n,D.axi,n,n,n)
 p=k===0?0:i/k
-B.c.v(l,A.a([D.Sf,new A.hR(new A.fc(A.u(n,A.w(A.a([q,B.Z,A.fR(D.aTR,A.q(999),n,n,7,p,D.aCB),B.a7,A.d(C.e2(J.v(o.a.d[i],m)),n,n,n,n,n,D.e5f,n,n,n),B.J,A.F(A.a([A.a1(S.dd(B0.ps,n,D.en9,new C.chW(o),A.c_(D.d4,n,n,n,n,n,n,D.TB,n,n,n,n,n,n)),1),B.V,A.a1(S.dd(B.hV,n,D.evc,new C.chX(o),A.c_(B.f,n,n,n,n,D.de,n,D.TB,n,n,n,D.aIy,n,n)),1)],h),B.i,n,B.d,B.e,0,n)],h),B.as,n,B.d,B.e,0,B.j),B.h,n,n,new A.r(B.f,n,r,s,n,n,B.l),n,n,new A.z(i,x.ac),n,B.ee,n,n,n),t,n,B.ax,B.ac,new C.chY(),A.hW(),n),u)],h))}else B.c.v(l,A.a([D.Sf,new A.hR(o.ajV("Resultado",o.a.e,D.d4),u),B.J,A.fA(D.bzm,n,D.eqN,o.gbO6(),A.hf(n,n,n,n,n,n,n,n,n,D.d4,n,n,B.ju,n,n,D.aIw,n,n,n,n))],h))
-if(i>0&&j)B.c.v(l,A.a([B.a7,A.n5(D.bzI,n,D.epk,o.gbYM(),A.hE(n,n,n,n,n,n,n,n,n,n,n,D.d4,n,n,n,n,n,n,n,n,n,n,n,n,n,n))],h))
+B.c.v(l,A.a([D.Sf,new A.hR(new A.fc(A.u(n,A.w(A.a([q,B.Z,A.fR(D.aTR,A.q(999),n,n,7,p,D.aCB),B.a7,A.d(C.e2(J.v(o.a.d[i],m)),n,n,n,n,n,D.e5f,n,n,n),B.J,A.F(A.a([A.a1(S.dd(B0.ps,n,D.en9,new C.chW(o),A.c_(D.d4,n,n,n,n,n,n,D.TB,n,n,n,n,n,n)),1),B.V,A.a1(S.dd(B.hV,n,D.evc,new C.chX(o),A.c_(B.f,n,n,n,n,D.de,n,D.TB,n,n,n,D.aIy,n,n)),1)],h),B.i,n,B.d,B.e,0,n)],h),B.as,n,B.d,B.e,0,B.j),B.h,n,n,new A.r(B.f,n,r,s,n,n,B.l),n,n,new A.z(i,x.ac),n,B.ee,n,n,n),t,n,B.ax,B.ac,new C.chY(),A.hW(),n),u)],h))}else B.c.v(l,A.a([D.Sf,new A.hR(o.ajV("Resultado",o.a.e,D.d4),u),B.J,A.fA(D.bzm,n,D.eqM,o.gbO6(),A.hf(n,n,n,n,n,n,n,n,n,D.d4,n,n,B.ju,n,n,D.aIw,n,n,n,n))],h))
+if(i>0&&j)B.c.v(l,A.a([B.a7,A.n5(D.bzI,n,D.epj,o.gbYM(),A.hE(n,n,n,n,n,n,n,n,n,n,n,D.d4,n,n,n,n,n,n,n,n,n,n,n,n,n,n))],h))
 return A.w(l,B.as,n,B.d,B.e,0,B.j)}}
 C.alJ.prototype={
 a6_(d){var w=d==null?null:B.b.p(J.a_(d))
@@ -3342,7 +3342,7 @@ if(w==="estatutos")return B.he
 return B.bW},
 bmA(d,e,f){var w,v,u=this,t=null,s=D.Fx[B.m.a3(e,8)],r=d.a,q=B.c.k(u.w,r),p=u.f.W(0,r),o=A.q(16),n=A.u(t,t,B.h,t,t,new A.r(s.j(0.24),t,A.ah(B.d0,1),D.aIa,t,t,B.l),t,14,t,BE.uC,t,t,t,64),m=A.ah(B.d0,1),l=x.p,k=A.a([A.am(u.QW(d),s,t,t,t,27),B.bJ],l)
 if(p){w=A.q(6)
-k.push(A.u(t,D.eq7,B.h,t,t,new A.r(D.aUH,t,A.ah(I.a_U,1),w,t,t,B.l),t,t,t,t,Bf.Nz,t,t,t))}w=q?"Remover dos favoritos":"Salvar nos favoritos"
+k.push(A.u(t,D.eq6,B.h,t,t,new A.r(D.aUH,t,A.ah(I.a_U,1),w,t,t,B.l),t,t,t,t,Bf.Nz,t,t,t))}w=q?"Remover dos favoritos":"Salvar nos favoritos"
 v=q?L.ml:B.d7
 k.push(A.bd(t,t,t,t,A.am(v,q?F.e3:B.a4,t,t,t,18),t,t,new C.dnT(u,d),t,t,t,w,B.dN))
 k=A.a([A.F(k,B.i,t,B.d,B.e,0,t),B.bJ,A.d(C.ecd(d.b),t,2,B.x,t,t,D.eb4,t,t,t)],l)
@@ -3455,7 +3455,7 @@ if(this.z.length!==0){w=A.a([],x.T)
 for(v=this.z,u=v.length,t=0;t<v.length;v.length===u||(0,A.J)(v),++t){s=v[t]
 w.push(new A.e9([s.a,s.b,s.c,g.$1(s.d),f.$1(s.e)]))}r=w}else r=D.cj4
 w=x.p
-v=A.a([D.es3,B.L,D.ehn,B.aR],w)
+v=A.a([D.es2,B.L,D.ehn,B.aR],w)
 for(u=r.length,t=0;t<r.length;r.length===u||(0,A.J)(r),++t){q=new A.ao(18,18)
 p=new A.at(B.d0,1,B.B,-1)
 o=r[t].a
@@ -3468,7 +3468,7 @@ k=A.d(o[1],h,h,h,h,h,D.axB,h,h,h)
 j=B.D.j(0.32)
 i=new A.ao(10,10)
 l=new A.at(B.d0,1,B.B,-1)
-B.c.v(v,A.a([A.u(h,A.F(A.a([m,B.cd,new A.aN(1,B.P,A.w(A.a([n,B.dL,k,B6.Ij,A.u(h,A.w(A.a([D.eoE,B.aa,A.d(o[2],h,h,h,h,h,D.e2D,h,h,h)],w),B.n,h,B.d,B.e,0,B.j),B.h,h,h,new A.r(j,h,new A.br(l,l,l,l),new A.aC(i,i,i,i),h,h,B.l),h,h,h,h,B.a0Z,h,h,h)],w),B.n,h,B.d,B.e,0,B.j),h)],w),B.n,h,B.d,B.e,0,h),B.h,h,h,new A.r(B.y,h,new A.br(p,p,p,p),new A.aC(q,q,q,q),h,h,B.l),h,h,h,h,B.ee,h,h,h),B.a7],w))}return A.aR(new A.b6(B.BK,A.w(v,B.as,h,B.d,B.e,0,B.j),h),h,h,h)},
+B.c.v(v,A.a([A.u(h,A.F(A.a([m,B.cd,new A.aN(1,B.P,A.w(A.a([n,B.dL,k,B6.Ij,A.u(h,A.w(A.a([D.eoD,B.aa,A.d(o[2],h,h,h,h,h,D.e2D,h,h,h)],w),B.n,h,B.d,B.e,0,B.j),B.h,h,h,new A.r(j,h,new A.br(l,l,l,l),new A.aC(i,i,i,i),h,h,B.l),h,h,h,h,B.a0Z,h,h,h)],w),B.n,h,B.d,B.e,0,B.j),h)],w),B.n,h,B.d,B.e,0,h),B.h,h,h,new A.r(B.y,h,new A.br(p,p,p,p),new A.aC(q,q,q,q),h,h,B.l),h,h,h,h,B.ee,h,h,h),B.a7],w))}return A.aR(new A.b6(B.BK,A.w(v,B.as,h,B.d,B.e,0,B.j),h),h,h,h)},
 bUL(d){var w,v,u,t,s,r,q,p=this,o=null,n=p.dy
 n.toString
 w=A.ae(d,B.Y,x.w).w.a.a>=1024?56:16
@@ -6018,8 +6018,8 @@ D.baa=new A.aN(1,B.P,D.etN,null)
 D.efy=new A.H("Escolha o Formato Visual",null,B.iG,null,null,null,null,null,null,null,null)
 D.baZ=new A.aN(1,B.P,D.efy,null)
 D.ebm=new A.t(!0,B.eG,null,"PlayfairDisplay",null,null,12,null,B.bG,null,null,null,1.25,null,null,null,null,null,null,null,null,null,A2.PV,null,null,null)
-D.eqc=new A.H("Conex\xf5es neurais e esquematizadas.\nFixa\xe7\xe3o visual acelerada.",null,D.ebm,null,null,null,null,null,null,null,null)
-D.bbb=new A.aN(1,B.P,D.eqc,null)
+D.eqb=new A.H("Conex\xf5es neurais e esquematizadas.\nFixa\xe7\xe3o visual acelerada.",null,D.ebm,null,null,null,null,null,null,null,null)
+D.bbb=new A.aN(1,B.P,D.eqb,null)
 D.etg=new A.H("Mapas, em segundos",null,T.dM,null,null,null,B.x,null,2,null,null)
 D.enW=new A.H("Busque por mat\xe9ria, c\xf3digo, tema ou subtema",null,A5.Vi,null,null,null,B.x,null,2,null,null)
 D.ci3=w([D.etg,B.aN,D.enW],x.p)
@@ -6236,13 +6236,13 @@ D.en9=new A.H("Sim",null,B.kl,null,null,null,null,null,null,null,null)
 D.e6K=new A.t(!0,B.a4,null,null,null,null,12,B.T,null,0.4,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.eno=new A.H("Outros formatos",null,D.e6K,null,null,null,null,null,null,null,null)
 D.e7Z=new A.t(!0,B.a4,null,null,null,null,10,B.T,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eoE=new A.H("QUANDO USAR",null,D.e7Z,null,null,null,null,null,null,null,null)
-D.epk=new A.H("Voltar uma decis\xe3o",null,null,null,null,null,null,null,null,null,null)
+D.eoD=new A.H("QUANDO USAR",null,D.e7Z,null,null,null,null,null,null,null,null)
+D.epj=new A.H("Voltar uma decis\xe3o",null,null,null,null,null,null,null,null,null,null)
 D.e66=new A.t(!0,Z.bF,null,null,null,null,9,B.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eq7=new A.H("PRONTO",null,D.e66,null,null,null,null,null,null,null,null)
-D.eqN=new A.H("Recome\xe7ar o fluxograma",null,null,null,null,null,null,null,null,null,null)
+D.eq6=new A.H("PRONTO",null,D.e66,null,null,null,null,null,null,null,null)
+D.eqM=new A.H("Recome\xe7ar o fluxograma",null,null,null,null,null,null,null,null,null,null)
 D.ebi=new A.t(!0,B.f,null,null,null,null,20,B.al,null,0.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.es3=new A.H("Guia de Esbo\xe7os Visuais",null,D.ebi,null,null,null,null,null,null,null,null)
+D.es2=new A.H("Guia de Esbo\xe7os Visuais",null,D.ebi,null,null,null,null,null,null,null,null)
 D.etA=new A.H("Toque em Gerar para criar mapa mental, infogr\xe1fico, fluxograma ou diagrama deste entendimento consolidado.",null,D.axB,null,null,null,null,null,null,null,null)
 D.euz=new A.H("Mapas Mentais Premium",null,Y.cK,null,null,null,null,null,null,null,null)
 D.evc=new A.H("N\xe3o",null,B.bj,null,null,null,null,null,null,null,null)
@@ -6274,4 +6274,4 @@ $.a4N=null
 $.eq2=null
 $.b55=A.K(x.N,A.G("a9<iN?>"))
 $.eq1=A.K(x.N,A.G("aL"))})()};
-(a=>{a["ruEeskcdjxFsYPFpIZtb4LwmddA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["pYlacndaApsFW3BLTXeejqLdOxs="]=a.current})($__dart_deferred_initializers__);

@@ -1654,7 +1654,7 @@ q=new D.at(r,s?2:1,C.B,-1)
 u=u?N.a4U:o
 d.push(D.u(o,u,C.h,o,o,new D.r(t,o,new D.br(q,q,q,q),o,o,o,C.af),o,22,new D.z("pilulas-etapa-meta-"+v,x),o,o,o,o,22))}return D.u(o,D.w(D.a([f,C.aa,e,C.z,D.cE(C.aG,d,C.aX,o,6,6),C.z,D.F(D.a([D.a1(D.d("Meta "+k+" de "+u+" \xb7 "+m+" feitas",o,o,o,o,o,D.ad(o,o,C.f.j(0.75),o,o,o,o,o,o,o,o,13,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),1),D.cM(A.dOY,p.f,p.r,D.c_(D.u5(w),o,o,o,o,C.f,o,Av.oa,C.cg,o,new D.bi(D.q(999),C.A),o,o,C.c9))],g),C.i,o,C.d,C.e,0,o)],g),C.n,o,C.d,C.e,0,C.j),C.h,o,o,new D.r(i,o,o,h,o,o,C.l),o,o,o,o,C.b9,o,o,o)}}
 B.a4d.prototype={
-A(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=p.w,m=new D.W(n,new B.dps(),D.a3(n).i("W<1>")).gD(0),l=D.eT(o,C.M,o,o,o,C.f,o,o,o,o,A.eoN,o),k=p.c,j=y.p,i=D.a([D.d(k.b,o,o,o,o,o,A.ee3,o,o,o),C.ai,D.d("Voc\xea ouviu "+p.d+" de "+p.e+" p\xedlulas \xb7 "+B.b5P(p.f)+" escutados de "+B.b5P(p.r)+" \xb7 "+m+" de "+n.length+" metas conclu\xeddas",o,o,o,o,o,D.ad(o,o,C.f.j(0.65),o,o,o,o,o,o,o,o,14,o,o,o,o,1.45,!0,o,o,o,o,o,o,o,o),o,o,o),C.aR],j)
+A(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=p.w,m=new D.W(n,new B.dps(),D.a3(n).i("W<1>")).gD(0),l=D.eT(o,C.M,o,o,o,C.f,o,o,o,o,A.eoM,o),k=p.c,j=y.p,i=D.a([D.d(k.b,o,o,o,o,o,A.ee3,o,o,o),C.ai,D.d("Voc\xea ouviu "+p.d+" de "+p.e+" p\xedlulas \xb7 "+B.b5P(p.f)+" escutados de "+B.b5P(p.r)+" \xb7 "+m+" de "+n.length+" metas conclu\xeddas",o,o,o,o,o,D.ad(o,o,C.f.j(0.65),o,o,o,o,o,o,o,o,14,o,o,o,o,1.45,!0,o,o,o,o,o,o,o,o),o,o,o),C.aR],j)
 for(k=k.f,x=y.c,w=0;w<n.length;++w){v=D.a([],j)
 if(w===0||n[w].a[0]!==n[w-1].a[0]){u=D.a([],j)
 if(w>0)u.push(C.L)
@@ -3120,7 +3120,7 @@ A.eh8=new D.H("Ouvir o art. 5\xba do C\xf3digo Penal",null,null,null,null,null,n
 A.ejf=new D.H("Mostrar mais artigos",null,null,null,null,null,null,null,null,null,null)
 A.emC=new D.H("Limpar busca",null,null,null,null,null,null,null,null,null,null)
 A.en8=new D.H("P\xedlulas em breve",null,Ak.wI,null,null,null,null,null,null,null,null)
-A.eoN=new D.H("Metas",null,null,null,null,null,null,null,null,null,null)
+A.eoM=new D.H("Metas",null,null,null,null,null,null,null,null,null,null)
 A.esi=new D.H("Todas as leis",null,null,null,null,null,null,null,null,null,null)
 A.est=new D.H("Nenhuma lei encontrada",null,Aj.cK,null,null,null,null,null,null,null,null)
 A.fle=new D.z("voltar-topo-pilulas",y.O)})();(function staticFields(){$.faz=function(){var x=y.N
@@ -3136,4 +3136,4 @@ $.e9H=null})();(function lazyInitializers(){var x=a.lazy
 x($,"fbg","eCe",()=>D.ca(A.d7Q,y.N,y.S))
 x($,"f5T","VG",()=>{var w=y.N
 return D.ca(A.GV,w,w)})})()};
-(a=>{a["mloAky/bK8bYqYqLJukSH+fQXWM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["sAl/3bqCwgOZSDQHUCTn1uumhjc="]=a.current})($__dart_deferred_initializers__);

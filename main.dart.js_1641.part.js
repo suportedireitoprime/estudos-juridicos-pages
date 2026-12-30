@@ -13260,8 +13260,8 @@ s=s?0:1
 q=j.e
 n=q===E.j5&&!j.y
 s=AN.NW(C.qR(new C.Zy(n,q===E.l3&&!j.y,w,!0,B.fh3),D.ac,D.p6,s),D.ff,D.p6,r)
-r=j.y?B.ere:j.bTY()
-r=C.a([new C.b6(AM.tU,u,i),D.aa,s,B.epK,D.aa,r],v)
+r=j.y?B.erd:j.bTY()
+r=C.a([new C.b6(AM.tU,u,i),D.aa,s,B.epJ,D.aa,r],v)
 u=j.e
 s=u===E.l3
 if((s||u===E.j5)&&!j.y){if(u===E.j5)u=B.a2d
@@ -13533,7 +13533,7 @@ o=p.length
 o=o===0?B.dlY:A3.fX(!0,t,t,new A.cnL(u),o,t,D.ad,t,t,D.C,new A.cnM(),!0)
 r=C.ae(d,D.by,r).w
 w=p.length===0?t:new A.cnN(u,d)
-w=C.a1(Q.dd(B.bA9,t,B.erW,w,C.c_(D.o,D.o.j(0.6),t,t,t,D.f,t,D.j2,t,t,new C.bi(C.q(999),D.A),t,t,M.J9)),1)
+w=C.a1(Q.dd(B.bA9,t,B.erV,w,C.c_(D.o,D.o.j(0.6),t,t,t,D.f,t,D.j2,t,t,new C.bi(C.q(999),D.A),t,t,M.J9)),1)
 v=p.length===0?t:new A.cnO(u,d)
 v=Q.dd(B.bAG,t,B.ekh,v,C.c_(R.eE,t,t,t,t,D.a5,t,D.hX,An.Nq,t,new C.bi(C.q(999),D.A),t,t,B1.iF))
 return C.u(t,C.w(C.a([new C.B(D.fT,n,t),B.a0f,new C.bR(1,D.ap,o,t),B.a0f,new C.B(new C.P(16,12,16,12+r.r.d),C.F(C.a([w,D.N,v,D.N,C.b3(!1,D.H,!0,t,C.aG(!1,t,!0,B.dVz,D.bb,!0,t,t,t,t,t,t,t,t,t,t,t,p.length===0?t:new A.cnP(u,d),t,t,t,t,t,t,t),D.h,R.eE,0,t,t,D.bb,t,t,D.U)],m),D.i,t,D.d,D.e,0,t),t)],m),D.i,t,D.d,D.F,0,D.j),D.h,t,new C.aE(0,1/0,0,q.a.b*0.85),new C.r(s.fx,t,t,A1.i5,t,t,D.l),t,t,t,t,t,t,t,t)}}
@@ -13782,7 +13782,7 @@ u=C.d(n.x,m,m,m,m,m,B.e6L,m,m,m)
 t=C.aw(d).c3W(D.dq,B.aQ2,C.aw(d).ok.c_A(D.f,D.f))
 s=C.a([],k)
 for(r=n.r,q=r.length,p=0;p<r.length;r.length===q||(0,C.J)(r),++p){o=r[p]
-s.push(new A.a5Q(o,new A.JL(o)))}return C.b3(!1,D.H,!0,m,C.cp(!0,C.dn(C.w(C.a([j,D.ai,B.eo1,D.z,i,D.Z,v,D.L,w,D.L,u,D.a7,new C.Gw(t,C.w(s,D.as,m,D.d,D.e,0,D.j),m)],k),D.as,m,D.d,D.e,0,D.j),m,D.E,m,B.b6V,m,m,!1,D.C),D.W,!1),D.h,D.M,0,m,m,m,m,m,D.U)}}
+s.push(new A.a5Q(o,new A.JL(o)))}return C.b3(!1,D.H,!0,m,C.cp(!0,C.dn(C.w(C.a([j,D.ai,B.eo0,D.z,i,D.Z,v,D.L,w,D.L,u,D.a7,new C.Gw(t,C.w(s,D.as,m,D.d,D.e,0,D.j),m)],k),D.as,m,D.d,D.e,0,D.j),m,D.E,m,B.b6V,m,m,!1,D.C),D.W,!1),D.h,D.M,0,m,m,m,m,m,D.U)}}
 A.aI3.prototype={}
 A.Y2.prototype={
 gd8(a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1=null,a2=this.a
@@ -17275,7 +17275,7 @@ v.r=v.f=null},
 $S:0}
 A.dz9.prototype={
 $1(d){var w=null,v=C.ae(d,D.by,x.l).w
-return C.u(w,C.w(C.a([C.u(w,B.bwt,D.h,w,w,new C.r(D.o.j(0.15),w,C.ah(D.o.j(0.3),1),w,w,w,D.af),w,48,w,w,w,w,w,48),D.a7,B.eiH,D.ai,B.erU,D.bz,new C.aa(1/0,48,C.cM(B.ehx,w,new A.dz7(this.a,d),C.c_(D.o,w,w,w,w,D.f,w,w,w,w,new C.bi(C.q(999),D.A),w,w,Aw.IM)),w),C.dr(B.eic,w,w,w,new A.dz8(d),w,w)],x.p),D.i,w,D.d,D.F,0,D.j),D.h,w,w,B.aJS,w,w,w,w,new C.P(20,20,20,20+v.r.d),w,w,w)},
+return C.u(w,C.w(C.a([C.u(w,B.bwt,D.h,w,w,new C.r(D.o.j(0.15),w,C.ah(D.o.j(0.3),1),w,w,w,D.af),w,48,w,w,w,w,w,48),D.a7,B.eiH,D.ai,B.erT,D.bz,new C.aa(1/0,48,C.cM(B.ehx,w,new A.dz7(this.a,d),C.c_(D.o,w,w,w,w,D.f,w,w,w,w,new C.bi(C.q(999),D.A),w,w,Aw.IM)),w),C.dr(B.eic,w,w,w,new A.dz8(d),w,w)],x.p),D.i,w,D.d,D.F,0,D.j),D.h,w,w,B.aJS,w,w,w,w,new C.P(20,20,20,20+v.r.d),w,w,w)},
 $S:293}
 A.dz7.prototype={
 $0(){C.af(this.b,!1).aK(null)
@@ -18323,17 +18323,17 @@ B.a2b=new A.P0(1,"ouvindo")
 B.a2c=new A.P0(2,"pensando")
 B.a2d=new A.P0(3,"falando")
 B.awI=new C.t(!0,D.ca,null,null,null,null,12,D.T,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.es1=new C.H("1. ESCOLHA A LEI",null,B.awI,null,null,null,null,null,null,null,null)
-B.bar=new C.aN(1,D.P,B.es1,null)
+B.es0=new C.H("1. ESCOLHA A LEI",null,B.awI,null,null,null,null,null,null,null,null)
+B.bar=new C.aN(1,D.P,B.es0,null)
 B.eim=new C.H("Me Explique de Leis",null,A5.Jh,null,null,null,D.x,null,1,null,null)
-B.ep0=new C.H("Selecione a lei e o artigo para ouvir o professor explicar",null,Aj.of,null,null,null,D.x,null,2,null,null)
-B.cEc=w([B.eim,B.ep0],x.p)
+B.ep_=new C.H("Selecione a lei e o artigo para ouvir o professor explicar",null,Aj.of,null,null,null,D.x,null,2,null,null)
+B.cEc=w([B.eim,B.ep_],x.p)
 B.b06=new C.eb(D.C,D.d,D.e,D.n,null,D.j,null,0,B.cEc,null)
 B.baY=new C.aN(1,D.P,B.b06,null)
 B.ekr=new C.H("Cards do Professor",null,AF.cK,null,null,null,null,null,null,null,null)
 B.bb0=new C.aN(1,D.P,B.ekr,null)
-B.err=new C.H("Professor",null,A5.Jh,null,null,null,null,null,null,null,null)
-B.bbp=new C.aN(1,D.P,B.err,null)
+B.erq=new C.H("Professor",null,A5.Jh,null,null,null,null,null,null,null,null)
+B.bbp=new C.aN(1,D.P,B.erq,null)
 B.bco=new A.lV("BLOCKLIST",6,"blocklist")
 B.bcp=new A.lV("TOO_MANY_TOOL_CALLS",16,"tooManyToolCalls")
 B.bcq=new A.lV("IMAGE_OTHER",11,"imageOther")
@@ -19947,8 +19947,8 @@ B.dNW=new C.dl(D.a9,D.d,D.F,D.i,null,D.j,null,0,B.ckO,null)
 B.aSu=new C.i4(2,null,null,null,null,B.oR,null,null,null,null)
 B.dV0=new C.aa(14,14,B.aSu,null)
 B.edJ=new C.t(!0,B.oR,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.epN=new C.H("Carregando reda\xe7\xe3o do artigo\u2026",null,B.edJ,null,null,null,D.x,null,1,null,null)
-B.bdc=new C.bR(1,D.ap,B.epN,null)
+B.epM=new C.H("Carregando reda\xe7\xe3o do artigo\u2026",null,B.edJ,null,null,null,D.x,null,1,null,null)
+B.bdc=new C.bR(1,D.ap,B.epM,null)
 B.crL=w([B.dV0,D.N,B.bdc],x.p)
 B.dO5=new C.dl(D.a9,D.d,D.e,D.i,null,D.j,null,0,B.crL,null)
 B.enA=new C.H("Conectando\u2026",null,null,null,null,null,D.x,null,1,null,null)
@@ -19956,8 +19956,8 @@ B.bcX=new C.bR(1,D.ap,B.enA,null)
 B.cpS=w([D.th,D.N,B.bcX],x.p)
 B.ath=new C.dl(D.a9,D.d,D.F,D.i,null,D.j,null,0,B.cpS,null)
 B.ftR=new A.a3p(8,null)
-B.eou=new C.H("AO VIVO",null,A4.lN,null,null,null,null,null,null,null,null)
-B.c7s=w([B.ftR,D.aW,B.eou],x.p)
+B.eot=new C.H("AO VIVO",null,A4.lN,null,null,null,null,null,null,null,null)
+B.c7s=w([B.ftR,D.aW,B.eot],x.p)
 B.dOJ=new C.dl(D.a9,D.d,D.F,D.i,null,D.j,null,0,B.c7s,null)
 B.dga={icon:0,avatar:1}
 B.dQO=new C.c0(B.dga,2,x.M)
@@ -20041,8 +20041,8 @@ B.bzc=new C.a7(D.cQ,16,D.ca,null,null,null)
 B.dVf=new C.aa(32,32,B.bzc,null)
 B.bwq=new C.a7(AP.mo,20,D.a5,null,null,null)
 B.dVz=new C.aa(48,48,B.bwq,null)
-B.eoA=new C.H("N\xe3o consegui gerar o arquivo.",null,null,null,null,null,null,null,null,null,null)
-B.dWF=new C.eu(B.eoA,null,null,null,null,null,null,null,null,null,null,null,null,D.ab,!1,null,null,null,D.u,null)
+B.eoz=new C.H("N\xe3o consegui gerar o arquivo.",null,null,null,null,null,null,null,null,null,null)
+B.dWF=new C.eu(B.eoz,null,null,null,null,null,null,null,null,null,null,null,null,D.ab,!1,null,null,null,D.u,null)
 B.ekb=new C.H("Transcri\xe7\xe3o copiada.",null,null,null,null,null,null,null,null,null,null)
 B.dWV=new C.eu(B.ekb,null,null,null,null,null,null,null,null,null,null,null,null,D.ab,!1,null,null,null,D.u,null)
 B.avc=new A.afS(0,"None")
@@ -20081,12 +20081,12 @@ B.enu=new C.H("Ou escolha um artigo de lei espec\xedfico do Vade Mecum",null,B.e
 B.ecA=new C.t(!0,D.f,null,"PlusJakartaSans",null,null,16,D.T,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,D.Qf,null,null,null)
 B.enP=new C.H("PROFESSOR",null,B.ecA,null,null,null,null,null,null,null,null)
 B.e2W=new C.t(!0,D.ca,null,null,null,null,null,null,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.eo1=new C.H("GenUI com A2UI: a interface vem em cards seguros do aplicativo. Firebase AI e opcional, desligado por padrao e so chama com confirmacao de quota.",null,B.e2W,null,null,null,null,null,null,null,null)
-B.epK=new C.H("Professor Jur\xeddico IA",null,Ah.Jd,D.I,null,null,null,null,null,null,null)
-B.ere=new C.H("Conversa pausada",null,U.UZ,D.I,null,null,null,null,null,null,null)
+B.eo0=new C.H("GenUI com A2UI: a interface vem em cards seguros do aplicativo. Firebase AI e opcional, desligado por padrao e so chama com confirmacao de quota.",null,B.e2W,null,null,null,null,null,null,null,null)
+B.epJ=new C.H("Professor Jur\xeddico IA",null,Ah.Jd,D.I,null,null,null,null,null,null,null)
+B.erd=new C.H("Conversa pausada",null,U.UZ,D.I,null,null,null,null,null,null,null)
 B.e5u=new C.t(!0,D.ca,null,null,null,null,13,null,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.erU=new C.H("Explica\xe7\xf5es faladas e interativas tanto pela c\xe2mera quanto no di\xe1logo livre com seu professor.",null,B.e5u,D.I,null,null,null,null,null,null,null)
-B.erW=new C.H("Baixar PDF",null,null,null,null,null,null,null,null,null,null)
+B.erT=new C.H("Explica\xe7\xf5es faladas e interativas tanto pela c\xe2mera quanto no di\xe1logo livre com seu professor.",null,B.e5u,D.I,null,null,null,null,null,null,null)
+B.erV=new C.H("Baixar PDF",null,null,null,null,null,null,null,null,null,null)
 B.esp=new C.H("Gerar e gastar quota",null,null,null,null,null,null,null,null,null,null)
 B.esx=new C.H("Gerar cards com Firebase AI?",null,null,null,null,null,null,null,null,null,null)
 B.fa8=C.cY("JL")
@@ -20248,4 +20248,4 @@ w($,"flE","eeO",()=>C.a6(["en_ISO",A.mF(),"af",A.ky(),"am",A.Vw(),"ar",A.ecz(),"
 w($,"flk","eC2",()=>C.a6(["date-time",new A.dYv(),"date",A.f4a(),"time",A.f4b(),"email",A.f3q(),"ipv4",new A.dYw(),"ipv6",new A.dYx()],x.N,C.G("C(c)")))
 w($,"fld","b84",()=>D.kF.gKX())
 w($,"fle","eC0",()=>D.kF.gaVm(D.kF))})()};
-(a=>{a["1R2JUlq+Fn7DQSpxXZO6jUCUV8M="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["ZiBHFCm6fFeSy5Z6CMnjoBKbopI="]=a.current})($__dart_deferred_initializers__);

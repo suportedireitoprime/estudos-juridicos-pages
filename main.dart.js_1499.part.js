@@ -368,7 +368,7 @@ x=B.q(12)
 v=B.ah(A.ao.j(0.2),1)
 A.c.v(p,B.a([A.J,D.dP1,A.ai,B.u(u,B.d(I.HC(o),u,u,u,u,u,B.ad(u,u,A.a5.j(0.9),u,u,u,u,u,u,u,u,14,u,u,u,u,1.6,!0,u,u,u,u,u,u,u,u),u,u,u),A.h,u,u,new B.r(n,u,v,x,u,u,A.l),u,u,u,u,A.b9,u,u,u)],w))}p=B.bv(!0,u,p,u,u,A.an,u,u,A.C,!1)
 o=B.a([],w)
-if(t.y!=null)o.push(B.a1(K.dd(D.byi,u,D.eq5,new C.ckm(this,d),B.c_(A.jr,u,u,u,u,A.f,u,A.hX,u,u,u,u,u,u)),1))
+if(t.y!=null)o.push(B.a1(K.dd(D.byi,u,D.eq4,new C.ckm(this,d),B.c_(A.jr,u,u,u,u,A.f,u,A.hX,u,u,u,u,u,u)),1))
 else if(t.x.length!==0)o.push(B.a1(K.dd(A2.EU,u,D.etu,new C.ckn(this),B.c_(A.jr,u,u,u,u,A.f,u,A.hX,u,u,u,u,u,u)),1))
 o.push(A.V)
 o.push(B.fv(A8.Jn,u,new C.cko(d),B.hf(u,u,u,u,u,u,u,u,u,A.a5,u,A.hX,u,u,u,new B.at(A.f.j(0.1),1,A.B,-1),u,u,u,u)))
@@ -594,8 +594,8 @@ var y=(function rtii(){var x=B.G
 return{D:x("mj"),I:x("k5"),O:x("o<E>"),f:x("o<lv>"),s:x("o<c>"),p:x("o<h>"),n:x("o<O>"),e:x("N<lv>"),w:x("dc"),o:x("lv"),N:x("c"),q:x("fC"),z:x("@"),S:x("p"),H:x("~")}})();(function constants(){var x=a.makeConstList
 D.aKX=new B.r(E.bF,null,null,null,null,null,A.af)
 D.ejD=new B.H("Novidades",null,A0.Us,null,null,null,A.x,null,1,null,null)
-D.eom=new B.H("Leis e atos normativos publicados no Portal do Planalto com datas oficiais",null,G.be,null,null,null,A.x,null,1,null,null)
-D.cvp=x([D.ejD,D.eom],y.p)
+D.eol=new B.H("Leis e atos normativos publicados no Portal do Planalto com datas oficiais",null,G.be,null,null,null,A.x,null,1,null,null)
+D.cvp=x([D.ejD,D.eol],y.p)
 D.b_J=new B.eb(A.C,A.d,A.F,A.i,null,A.j,null,0,D.cvp,null)
 D.es8=new B.H("Fonte: Di\xe1rio Oficial da Uni\xe3o / Portal do Planalto",null,G.be,null,null,null,null,null,null,null,null)
 D.bb9=new B.aN(1,A.P,D.es8,null)
@@ -653,8 +653,8 @@ D.eaB=new B.t(!0,A.a5,null,null,null,null,12,A.T,null,null,null,null,null,null,n
 D.ebP=new B.t(!0,Af.fP,null,null,null,null,10,A.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.egN=new B.H("Mais recentes primeiro",null,G.be,null,null,null,null,null,null,null,null)
 D.ejV=new B.H("Leis rec\xe9m-publicadas no Di\xe1rio Oficial da Uni\xe3o (DOU) e Portal do Planalto",null,G.be,null,null,null,null,null,null,null,null)
-D.eq5=new B.H("Ler Inteiro Teor no App",null,A.kl,null,null,null,null,null,null,null,null)
+D.eq4=new B.H("Ler Inteiro Teor no App",null,A.kl,null,null,null,null,null,null,null,null)
 D.esD=new B.H("EMENTA OFICIAL",null,R.Jl,null,null,null,null,null,null,null,null)
 D.etu=new B.H("Acessar no Portal do Planalto",null,A.bj,null,null,null,null,null,null,null,null)
 D.ev_=new B.H("Nenhuma lei encontrada para o filtro ou termo pesquisado.",null,V.hM,A.I,null,null,null,null,null,null,null)})()};
-(a=>{a["+kop0Tw7mLA13my4i5xlH22mmLw="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["hikAs6zboWJZdpCqGPfQIrmvn74="]=a.current})($__dart_deferred_initializers__);

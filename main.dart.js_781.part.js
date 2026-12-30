@@ -611,7 +611,7 @@ q=v.W(0,t)?t:g
 p=h.at?v.h(0,t)===t:g
 o=h.at?g:new B.dic(h,t)
 d.push(e.$6$ativo$certo$chave$onTap$par$texto(r===t,p,new A.z("licao-ligar-termo-"+t,u),o,q,s))}d.push(C.ai)
-d.push(D.eoS)
+d.push(D.eoR)
 d.push(C.L)
 for(s=h.z,r=s.length,q=A.M(v).i("bw<1,2>"),p=q.i("W<L.E>"),o=q.i("eU<L.E,p>"),n=0;n<s.length;s.length===r||(0,A.J)(s),++n){m=s[n]
 l=B.jd(w.h(x,"respostas"))[m]
@@ -670,7 +670,7 @@ for(u=0;u<3;++u)v.push(A.am(u<x?L.hT:R.jB,C.bZ,r,r,r,42))
 v=A.F(v,C.i,r,C.aq,C.e,0,r)
 t=A.a([],w)
 for(u=0;u<3;++u)t.push(A.am(u<s.CW?C.dt:C.cj,C.k0,r,r,r,r))
-return A.bv(!0,r,A.a([D.bAO,C.J,D.elX,C.Z,q,C.J,v,C.Z,A.F(t,C.i,r,C.aq,C.e,0,r),Q.lJ,N.dd(D.bxZ,D.fgw,D.erS,s.gbOn(),r),C.z,A.fv(A.d(s.a.e,r,r,r,r,r,r,r,r,r),r,new B.di7(s),r)],w),r,r,D.a1F,r,r,C.C,!1)},
+return A.bv(!0,r,A.a([D.bAO,C.J,D.elX,C.Z,q,C.J,v,C.Z,A.F(t,C.i,r,C.aq,C.e,0,r),Q.lJ,N.dd(D.bxZ,D.fgw,D.erR,s.gbOn(),r),C.z,A.fv(A.d(s.a.e,r,r,r,r,r,r,r,r,r),r,new B.di7(s),r)],w),r,r,D.a1F,r,r,C.C,!1)},
 A(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=p.a.c.r.d.length
 if(p.ay)x=p.bux()
 else{x=A.bd(o,o,o,o,C.hV,o,o,p.gbQO(),o,o,o,"Sair da li\xe7\xe3o",o)
@@ -689,7 +689,7 @@ if(p.at){t=(p.ax?C.bw:C.k0).j(0.12)
 s=A.q(18)
 r=p.ax
 q=A.ah(r?C.bw:C.k0,1)
-C.c.v(w,A.a([C.J,A.u(o,A.w(A.a([A.d(r?"Voc\xea acertou!":"N\xe3o foi dessa vez.",o,o,o,o,o,A5.jS,o,o,o),C.dL,A.d(B.hI(J.v(p.gjx().a,"explicacao")),o,o,o,o,o,Ac.axd,o,o,o),C.L,A.n5(D.bwN,o,D.er3,p.gbY9(),o)],v),C.n,o,C.d,C.e,0,C.j),C.h,o,o,new A.r(t,o,q,s,o,o,C.l),o,o,D.fiR,o,C.ad,o,o,1/0)],v))}w=A.a1(A.bv(!0,o,w,o,o,Ab.DP,o,o,C.C,!1),1)
+C.c.v(w,A.a([C.J,A.u(o,A.w(A.a([A.d(r?"Voc\xea acertou!":"N\xe3o foi dessa vez.",o,o,o,o,o,A5.jS,o,o,o),C.dL,A.d(B.hI(J.v(p.gjx().a,"explicacao")),o,o,o,o,o,Ac.axd,o,o,o),C.L,A.n5(D.bwN,o,D.er2,p.gbY9(),o)],v),C.n,o,C.d,C.e,0,C.j),C.h,o,o,new A.r(t,o,q,s,o,o,C.l),o,o,D.fiR,o,C.ad,o,o,1/0)],v))}w=A.a1(A.bv(!0,o,w,o,o,Ab.DP,o,o,C.C,!1),1)
 t=A.d("Exerc\xedcio "+(p.d+1)+" de "+n,o,o,o,o,o,C.hL,o,o,o)
 s=p.at
 r=s?"licao-cp-continuar":"licao-cp-verificar"
@@ -814,7 +814,7 @@ x.akA()},
 $S:0}
 B.di4.prototype={
 $1(d){var x=null
-return K.mJ(A.a([A.dr(D.eg0,x,x,x,new B.di2(d),x,x),A.cM(A1.ayH,x,new B.di3(d),x)],y.p),x,D.er1,x,x,D.elE)},
+return K.mJ(A.a([A.dr(D.eg0,x,x,x,new B.di2(d),x,x),A.cM(A1.ayH,x,new B.di3(d),x)],y.p),x,D.er0,x,x,D.elE)},
 $S:z+7}
 B.di2.prototype={
 $0(){A.af(this.a,!1).aK(!1)
@@ -1001,11 +1001,11 @@ D.ejw=new A.H("Limpar letras",null,null,null,null,null,null,null,null,null,null)
 D.elE=new A.H("Sair da li\xe7\xe3o?",null,null,null,null,null,null,null,null,null,null)
 D.ebE=new A.t(!0,null,null,null,null,null,28,C.d5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.elX=new A.H("Li\xe7\xe3o conclu\xedda!",null,D.ebE,C.I,null,null,null,null,null,null,null)
-D.eoS=new A.H("Trechos do artigo",null,C.hZ,null,null,null,null,null,null,null,null)
-D.er1=new A.H("O progresso desta tentativa ser\xe1 perdido. Suas estrelas e sua melhor nota anteriores continuam salvas.",null,null,null,null,null,null,null,null,null,null)
-D.er3=new A.H("Ver artigo",null,null,null,null,null,null,null,null,null,null)
-D.erS=new A.H("Refazer li\xe7\xe3o",null,null,null,null,null,null,null,null,null,null)
+D.eoR=new A.H("Trechos do artigo",null,C.hZ,null,null,null,null,null,null,null,null)
+D.er0=new A.H("O progresso desta tentativa ser\xe1 perdido. Suas estrelas e sua melhor nota anteriores continuam salvas.",null,null,null,null,null,null,null,null,null,null)
+D.er2=new A.H("Ver artigo",null,null,null,null,null,null,null,null,null,null)
+D.erR=new A.H("Refazer li\xe7\xe3o",null,null,null,null,null,null,null,null,null,null)
 D.fgw=new A.z("licao-cp-refazer",y.O)
 D.fiR=new A.z("licao-cp-explicacao",y.O)})();(function staticFields(){$.epR=null})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"fhX","avK",()=>new B.c4a())})()};
-(a=>{a["3ZqB+Rel2WD3J5BRayklIcgvm74="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["HzFE8iKCLZ/CCnD3WhTb59RB11U="]=a.current})($__dart_deferred_initializers__);

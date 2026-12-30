@@ -1357,7 +1357,7 @@ m=new A.ao(12,12)
 l=new A.at(S.Cq,1,B.B,-1)
 r.push(new A.aN(1,B.P,A.u(g,A.w(A.a([A.F(A.a([A.am(n.a,B.eG,g,g,g,14),B.bC,A.d(""+n.b,g,g,g,g,g,Af.IN,g,g,g)],s),B.i,g,B.aq,B.e,0,g),B.aa,A.d(n.c.toUpperCase(),g,g,g,g,g,D.ecD,g,g,g)],s),B.i,g,B.d,B.e,0,B.j),B.h,g,g,new A.r(A1.ug,g,new A.br(l,l,l,l),new A.aC(m,m,m,m),g,g,B.l),g,g,g,B.cP,B.dT,g,g,g),g))}r=A.F(r,B.i,g,B.d,B.e,0,g)
 q=J.bE(h.e)?g:h.gbfF()
-q=A.a([A.u(g,new A.aK(B.Q,g,B.X,B.u,A.a([u,new A.B(B.Nh,A.w(A.a([D.eu5,B.aa,D.er7,B.aa,D.dVs,B.J,new A.aa(320,g,r,g),B.J,H.dd(D.by3,g,D.epW,q,A.c_(B.Lz,g,g,g,g,B.f_,g,T.oa,g,g,new A.bi(A.q(99),B.A),g,g,g))],s),B.i,g,B.d,B.e,0,B.j),g)],s),g),B.a1,g,g,D.aLC,g,g,g,g,g,g,g,g),B.a7,A.d3(g,B.t,!1,g,!0,B.u,g,A.d5(),g,g,g,g,g,g,2,D.bC8,B.E,!0,g,g,!0,g,!1,g,B.aT,g,g,g,g,g,g,g,g,g,1,g,g,!1,"\u2022",g,new C.dxn(h),g,g,g,!1,g,g,!1,g,!0,g,B.an,g,g,g,g,g,g,g,g,g,g,g,g,!0,B.ah,g,B.b1,g,g,g,g),B.J],s)
+q=A.a([A.u(g,new A.aK(B.Q,g,B.X,B.u,A.a([u,new A.B(B.Nh,A.w(A.a([D.eu5,B.aa,D.er6,B.aa,D.dVs,B.J,new A.aa(320,g,r,g),B.J,H.dd(D.by3,g,D.epV,q,A.c_(B.Lz,g,g,g,g,B.f_,g,T.oa,g,g,new A.bi(A.q(99),B.A),g,g,g))],s),B.i,g,B.d,B.e,0,B.j),g)],s),g),B.a1,g,g,D.aLC,g,g,g,g,g,g,g,g),B.a7,A.d3(g,B.t,!1,g,!0,B.u,g,A.d5(),g,g,g,g,g,g,2,D.bC8,B.E,!0,g,g,!0,g,!1,g,B.aT,g,g,g,g,g,g,g,g,g,1,g,g,!1,"\u2022",g,new C.dxn(h),g,g,g,!1,g,g,!1,g,!0,g,B.an,g,g,g,g,g,g,g,g,g,g,g,g,!0,B.ah,g,B.b1,g,g,g,g),B.J],s)
 if(h.f)q.push(B.hr)
 else if(!f){f=A.a([],s)
 for(u=J.d2(v),r=u.gU(v);r.t();){p=r.gC(r)
@@ -1446,7 +1446,7 @@ w=p.d.a
 w=B.b.R(w,"Art.")?w:"Art. "+w
 p=p.c
 o=x.p
-v=A.F(A.a([A.a1(A.fA(D.buJ,q,D.erT,new C.dmY(r),A.hf(q,q,q,q,q,q,q,q,q,q,q,T.oa,q,q,q,q,q,q,q,q)),1),B.N,A.a1(A.fA(D.bvY,q,D.ekB,new C.dmZ(r),A.hf(q,q,q,q,q,q,q,q,q,q,q,T.oa,q,q,q,q,q,q,q,q)),1)],o),B.i,q,B.d,B.e,0,q)
+v=A.F(A.a([A.a1(A.fA(D.buJ,q,D.erS,new C.dmY(r),A.hf(q,q,q,q,q,q,q,q,q,q,q,T.oa,q,q,q,q,q,q,q,q)),1),B.N,A.a1(A.fA(D.bvY,q,D.ekB,new C.dmZ(r),A.hf(q,q,q,q,q,q,q,q,q,q,q,T.oa,q,q,q,q,q,q,q,q)),1)],o),B.i,q,B.d,B.e,0,q)
 u=A.q(12)
 t=A.ah(B.a0,1)
 s=r.e
@@ -2011,7 +2011,7 @@ o=o?s:q.b
 if(o==null)o=0
 o=A.a([new E.ha(A.F(A.a([l,A.w(A.a([D.etG,v,A.d(""+n+"/"+o+" tentativas",s,s,s,s,s,A7.q8,s,s,s)],w),B.dg,s,B.d,B.e,0,B.j)],w),B.i,s,B.d,B.e,0,s),B.bc,s)],w)
 n=t.a.c.d
-if(n!=null)B.c.v(o,A.a([B.z,new E.ha(A.w(A.a([D.eqC,B.L,A.d(n,s,s,s,s,s,D.eb0,s,s,s)],w),B.n,s,B.d,B.e,0,B.j),s,s)],w))
+if(n!=null)B.c.v(o,A.a([B.z,new E.ha(A.w(A.a([D.eqB,B.L,A.d(n,s,s,s,s,s,D.eb0,s,s,s)],w),B.n,s,B.d,B.e,0,B.j),s,s)],w))
 o=A.a1(A.bv(!0,s,o,s,s,B.ad,s,s,B.C,!1),1)
 n=t.d
 l=n?s:t.gbME()
@@ -2125,7 +2125,7 @@ return A.l($async$Sh,v)},
 A(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=this,i=null,h=j.d
 h===$&&A.e()
 w=h.length
-if(w===0)return new A.B(B.c5,A.w(A.a([D.bAZ,B.z,D.erw,B.J,A.cM(B.lS,i,j.a.d,A.c_(i,i,i,i,i,i,i,B.hX,i,i,i,i,i,i))],x.p),B.i,i,B.aq,B.e,0,B.j),i)
+if(w===0)return new A.B(B.c5,A.w(A.a([D.bAZ,B.z,D.erv,B.J,A.cM(B.lS,i,j.a.d,A.c_(i,i,i,i,i,i,i,B.hX,i,i,i,i,i,i))],x.p),B.i,i,B.aq,B.e,0,B.j),i)
 v=j.e
 if(v>=w){h=j.x
 u=B.k.a6(100*h/w)
@@ -2148,7 +2148,7 @@ q.push(A.am(n,o?B.bZ:D.ZA,i,i,i,56))}q=A.F(q,B.i,i,B.aq,B.e,0,i)
 v=A.d(v,i,i,i,i,i,D.ebT,B.I,i,i)
 o=A.a([],h)
 for(r=[new A.X(""+j.f,"XP"),new A.X(""+j.w,"Melhor combo"),new A.X(r+"%","Acerto")],n=r.length,m=0;m<n;++m){l=r[m]
-o.push(new A.aN(1,B.P,new A.B(B.cP,new E.ha(A.w(A.a([A.d(l.a,i,i,i,i,i,D.e6E,i,i,i),A.d(l.b,i,i,i,i,i,B.dG,i,i,i)],h),B.i,i,B.d,B.e,0,B.j),B.bc,i),i),i))}return A.bv(!0,i,A.a([s,B.aR,D.ep_,B.aa,w,B.J,q,B.z,v,B.aR,A.F(o,B.i,i,B.d,B.e,0,i),B.aR,A.cM(B.lS,i,j.a.d,i)],h),i,i,B.c5,i,i,B.C,!1)}k=h[v]
+o.push(new A.aN(1,B.P,new A.B(B.cP,new E.ha(A.w(A.a([A.d(l.a,i,i,i,i,i,D.e6E,i,i,i),A.d(l.b,i,i,i,i,i,B.dG,i,i,i)],h),B.i,i,B.d,B.e,0,B.j),B.bc,i),i),i))}return A.bv(!0,i,A.a([s,B.aR,D.eoZ,B.aa,w,B.J,q,B.z,v,B.aR,A.F(o,B.i,i,B.d,B.e,0,i),B.aR,A.cM(B.lS,i,j.a.d,i)],h),i,i,B.c5,i,i,B.C,!1)}k=h[v]
 h=x.p
 v=A.a1(A.w(A.a([A.d("DESAFIO "+(v+1)+" DE "+w,i,i,i,i,i,AP.UI,i,i,i),A.d(C.f9W(k.b),i,1,B.x,i,i,B.c9,i,i,i)],h),B.n,i,B.d,B.e,0,B.j),1)
 s=A.d(""+j.f,i,i,i,i,i,B.q7,i,i,i)
@@ -2215,14 +2215,14 @@ t.push(new A.B(B.bM,A.aG(!1,new A.aC(q,q,q,q),!0,new E.ha(A.F(A.a([A.u(l,new A.c
 j=A.a([k,B.J,D.egP,B.L,A.u(l,u,B.h,l,D.aJk,new A.r(D.aWj,l,v,j,l,l,B.l),l,l,l,l,B.bc,l,l,l)],t)
 k=m.e
 k===$&&A.e()
-if(k.length!==0){k=A.a([B.J,D.er2,B.L],t)
+if(k.length!==0){k=A.a([B.J,D.er1,B.L],t)
 for(v=m.e,u=v.length,o=0;o<v.length;v.length===u||(0,A.J)(v),++o){n=v[o]
 r=new A.ao(12,12)
 k.push(new A.B(B.bM,A.aG(!1,new A.aC(r,r,r,r),!0,new E.ha(A.d(n,l,l,l,l,l,D.wC,l,l,l),B.bc,l),l,!0,l,l,l,l,l,l,l,l,l,l,l,new C.cvz(m,n),l,l,l,l,l,l,l),l))}B.c.v(j,k)}j.push(B.J)
 k=m.r
 if(k==="idle")j.push(H.dd(R.ps,l,D.Vu,m.f.length===w.length?m.gSk():l,l))
 else if(k==="ok")j.push(C.V4(!0,D.ejQ))
-else{k=C.V4(!1,D.eqA)
+else{k=C.V4(!1,D.eqz)
 v=A.a([D.eka,B.L],t)
 for(s=0;s<w.length;s=p){p=s+1
 v.push(new A.B(B.bM,A.F(A.a([A.u(l,new A.cZ(B.v,l,l,A.d(""+p,l,l,l,l,l,new A.t(!0,B.o,l,l,l,l,12,B.q,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l),l,l,l),l),B.h,l,l,new A.r(B.uo,l,l,l,l,l,B.af),l,24,l,l,l,l,l,24),B.N,new A.aN(1,B.P,A.d(w[s],l,l,l,l,l,D.wC,l,l,l),l)],t),B.n,l,B.d,B.e,0,l),l))}B.c.v(j,A.a([k,B.z,new E.ha(A.w(v,B.n,l,B.d,B.e,0,B.j),l,l),B.z,A.fA(A5.iX,l,B.cN,new C.cvA(m),l)],t))}return A.w(j,B.n,l,B.d,B.e,0,B.j)}}
@@ -2663,7 +2663,7 @@ w.f=!1},
 $S:0}
 C.dER.prototype={
 $1(d){var w=null
-return new A.B(B.c5,A.w(A.a([D.bzD,B.z,D.erA,B.aa,D.elI,B.L,D.eqE,B.J,A.cM(A8.ayp,w,new C.dEQ(this.a,d),w)],x.p),B.i,w,B.d,B.F,0,B.j),w)},
+return new A.B(B.c5,A.w(A.a([D.bzD,B.z,D.erz,B.aa,D.elI,B.L,D.eqD,B.J,A.cM(A8.ayp,w,new C.dEQ(this.a,d),w)],x.p),B.i,w,B.d,B.F,0,B.j),w)},
 $S:150}
 C.dEQ.prototype={
 $0(){var w,v
@@ -3666,8 +3666,8 @@ D.eky=new A.H("Nada encontrado.",null,B.bQ,null,null,null,null,null,null,null,nu
 D.aRJ=new A.cZ(B.v,null,null,D.eky,null)
 D.dl5=new A.B(A0.kI,D.aRJ,null)
 D.dli=new A.B(G.a0N,B.hr,null)
-D.epw=new A.H("Toque nos trechos abaixo para montar aqui.",null,B.bQ,null,null,null,null,null,null,null,null)
-D.aRX=new A.cZ(B.v,null,null,D.epw,null)
+D.epv=new A.H("Toque nos trechos abaixo para montar aqui.",null,B.bQ,null,null,null,null,null,null,null,null)
+D.aRX=new A.cZ(B.v,null,null,D.epv,null)
 D.dmx=new A.B(AD.jv,D.aRX,null)
 D.dzd=new C.tx(0,0,!1,0,0,"")
 D.dIB=new A.aJ(B3.hU,0,"Dominados")
@@ -3739,18 +3739,18 @@ D.eln=new A.H("Ordem errada.",null,B.bj,null,null,null,null,null,null,null,null)
 D.elC=new A.H("PARES CORRETOS",null,G.q5,null,null,null,null,null,null,null,null)
 D.elI=new A.H("Esquemas visuais de memoriza\xe7\xe3o",null,B.bQ,null,null,null,null,null,null,null,null)
 D.emZ=new A.H("Toque num artigo pra come\xe7ar a pr\xe1tica",null,B8.Ux,B.I,null,null,null,null,null,null,null)
-D.ep_=new A.H("Sess\xe3o conclu\xedda",null,B.UU,B.I,null,null,null,null,null,null,null)
-D.epW=new A.H("Sess\xe3o aleat\xf3ria",null,null,null,null,null,null,null,null,null,null)
-D.eqA=new A.H("A ordem est\xe1 errada.",null,B.bj,null,null,null,null,null,null,null,null)
-D.eqC=new A.H("TEXTO DO ARTIGO",null,M.IU,null,null,null,null,null,null,null,null)
-D.eqE=new A.H("Transforme artigos complexos em mapas mentais intuitivos e prontos para revisar.",null,B1.awg,B.I,null,null,null,null,null,null,null)
+D.eoZ=new A.H("Sess\xe3o conclu\xedda",null,B.UU,B.I,null,null,null,null,null,null,null)
+D.epV=new A.H("Sess\xe3o aleat\xf3ria",null,null,null,null,null,null,null,null,null,null)
+D.eqz=new A.H("A ordem est\xe1 errada.",null,B.bj,null,null,null,null,null,null,null,null)
+D.eqB=new A.H("TEXTO DO ARTIGO",null,M.IU,null,null,null,null,null,null,null,null)
+D.eqD=new A.H("Transforme artigos complexos em mapas mentais intuitivos e prontos para revisar.",null,B1.awg,B.I,null,null,null,null,null,null,null)
 D.Vu=new A.H("Conferir",null,null,null,null,null,null,null,null,null,null)
-D.er2=new A.H("TRECHOS EMBARALHADOS",null,G.q5,null,null,null,null,null,null,null,null)
+D.er1=new A.H("TRECHOS EMBARALHADOS",null,G.q5,null,null,null,null,null,null,null,null)
 D.e29=new A.t(!0,B.f,null,"PlusJakartaSans",null,null,26,B.ef,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.er7=new A.H("MIRE NA LEI SECA",null,D.e29,B.I,null,null,null,null,null,null,null)
-D.erw=new A.H("Nenhum artigo com desafios dispon\xedveis neste escopo.",null,B.bQ,B.I,null,null,null,null,null,null,null)
-D.erA=new A.H("Mapas Mentais com IA",null,X.lQ,null,null,null,null,null,null,null,null)
-D.erT=new A.H("Expandir tudo",null,null,null,null,null,null,null,null,null,null)
+D.er6=new A.H("MIRE NA LEI SECA",null,D.e29,B.I,null,null,null,null,null,null,null)
+D.erv=new A.H("Nenhum artigo com desafios dispon\xedveis neste escopo.",null,B.bQ,B.I,null,null,null,null,null,null,null)
+D.erz=new A.H("Mapas Mentais com IA",null,X.lQ,null,null,null,null,null,null,null,null)
+D.erS=new A.H("Expandir tudo",null,null,null,null,null,null,null,null,null,null)
 D.dZH=new A.bn("O trecho est\xe1 ",null,null,B.a3,null,null,null,null,null,null,null)
 D.e_i=new A.bn("fiel",null,null,B.a3,null,null,null,null,null,null,B.bj)
 D.dZB=new A.bn(" ao texto oficial.",null,null,B.a3,null,null,null,null,null,null,null)
@@ -3766,4 +3766,4 @@ D.etG=new A.H("ACERTO",null,K.AG,null,null,null,null,null,null,null,null)
 D.eaO=new A.t(!0,B.nf,null,null,null,null,11,B.T,null,2,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.eu5=new A.H("SEU PAINEL",null,D.eaO,null,null,null,null,null,null,null,null)
 D.ev8=new A.H("FIM",null,G.q5,null,null,null,null,null,null,null,null)})()};
-(a=>{a["/3/MkpGJI7xTtjNQY2WZS2mflOo="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["MWKB94CdlyTLQnPDJfytvQiHjq4="]=a.current})($__dart_deferred_initializers__);

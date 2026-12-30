@@ -2631,8 +2631,8 @@ A.fwd=new D.a4(F.cI,[],D.G("a4<c,Kq>"))
 A.a0J=new D.P(0,18,0,0)
 A.eiB=new D.H("Cat\xe1logo completo n\xe3o carregou agora. Os principais c\xf3digos continuam aqui.",null,P.fa,null,null,null,null,null,null,null,null)
 A.dky=new D.B(A.a0J,A.eiB,null)
-A.epU=new D.H("Nenhuma lei nesta categoria no cat\xe1logo.",null,F.bQ,F.I,null,null,null,null,null,null,null)
-A.dkU=new D.B(U.jv,A.epU,null)
+A.epT=new D.H("Nenhuma lei nesta categoria no cat\xe1logo.",null,F.bQ,F.I,null,null,null,null,null,null,null)
+A.dkU=new D.B(U.jv,A.epT,null)
 A.em7=new D.H("Carregando o cat\xe1logo completo de leis...",null,P.fa,null,null,null,null,null,null,null,null)
 A.dkZ=new D.B(A.a0J,A.em7,null)
 A.eeK=new D.H("Nenhuma lei ou artigo com \xe1udio com esse nome.",null,Aq.wA,null,null,null,null,null,null,null,null)
@@ -2647,4 +2647,4 @@ A.eki=new D.H("N\xe3o foi poss\xedvel carregar os artigos desta lei.",null,F.bu,
 A.esQ=new D.H("Ouvir audioaula do artigo",null,F.bj,null,null,null,null,null,null,null,null)
 A.ey6=new A8.oy("Artigos com \xe1udio, toque para ouvir",null,Z.eL,F.bk,null)})();(function staticFields(){$.epS=null
 $.e9G=null})()};
-(a=>{a["XxpFR+VbAf9t1A37mKvDvf+mW0I="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["4ZEx1S1k93y81i4nfTrlbY4F8ug="]=a.current})($__dart_deferred_initializers__);

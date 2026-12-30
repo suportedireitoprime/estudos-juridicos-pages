@@ -611,8 +611,8 @@ D.aMU=new A.bu(0,B.am,B.kw,B.mP,8)
 D.cVf=x([D.aMU],y.V)
 D.aZA=new A.E(1,0.6039215686274509,0.6039215686274509,0.6392156862745098,B.p)
 D.ayk=new A.t(!0,D.aZA,null,null,null,null,12,B.T,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eqZ=new A.H("ARTIGOS SOBRE O TERMO",null,D.ayk,null,null,null,null,null,null,null,null)
-D.dkM=new A.B(B.dT,D.eqZ,null)
+D.eqY=new A.H("ARTIGOS SOBRE O TERMO",null,D.ayk,null,null,null,null,null,null,null,null)
+D.dkM=new A.B(B.dT,D.eqY,null)
 D.anZ=new A.B(B.bl,Y.PK,null)
 D.ehK=new A.H("LEIS ENCONTRADAS",null,D.ayk,null,null,null,null,null,null,null,null)
 D.dmw=new A.B(B.dT,D.ehK,null)
@@ -622,4 +622,4 @@ D.cmV=x([D.bsX,B.aW,D.ekD],y.p)
 D.dOn=new A.dl(B.a9,B.d,B.F,B.i,null,B.j,null,0,D.cmV,null)
 D.axT=new A.t(!0,B.f,null,null,null,null,14,B.T,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.enJ=new A.H("Qual artigo voc\xea procura?",null,B.h4,B.I,null,null,null,null,null,null,null)})()};
-(a=>{a["mYBadJCYqV4aOofDs+EJiIE5IKY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["5jI571C0yiZ7FZa3qLzOGpPSQxg="]=a.current})($__dart_deferred_initializers__);

@@ -1755,7 +1755,7 @@ t=n.ay
 if(!t.a&&t.c.length!==0){t=A.a([],k)
 for(s=n.ay.c,r=s.length,q=0;q<s.length;s.length===r||(0,A.J)(s),++q){p=s[q]
 o=A.d(p,m,m,m,m,m,D.edC,m,m,m)
-t.push(A_.HX(m,B.o.j(0.15),m,o,m,new C.d6r(n,p),m,m,new A.at(B.o.j(0.35),1,B.B,-1)))}t.push(A_.HX(m,B.f.j(0.05),m,D.erp,m,new C.d6s(n),m,m,new A.at(B.f.j(0.15),1,B.B,-1)))
+t.push(A_.HX(m,B.o.j(0.15),m,o,m,new C.d6r(n,p),m,m,new A.at(B.o.j(0.35),1,B.B,-1)))}t.push(A_.HX(m,B.f.j(0.05),m,D.ero,m,new C.d6s(n),m,m,new A.at(B.f.j(0.15),1,B.B,-1)))
 B.c.v(u,A.a([B.L,A.cE(B.aG,t,B.aX,m,6,6)],k))}w=A.u(m,A.w(u,B.n,m,B.d,B.e,0,B.j),B.h,m,m,new A.r(B.y,m,w,v,m,m,B.l),m,m,m,B.bl,B.bc,m,m,1/0)
 v=A.ah(B.a0,1)
 u=A.q(12)
@@ -1836,7 +1836,7 @@ case 6:case 1:return A.k(u,v)
 case 2:return A.j(s.at(-1),v)}})
 return A.l($async$Tv,v)},
 A(d){var w,v,u,t=this,s=null,r=t.d,q=A3.dK(d)?64:s
-q=A.eT(s,B.D,s,s,s,s,s,A3.dK(d)?A.f6(s,new C.d4P(d)):s,q,s,D.epv,s)
+q=A.eT(s,B.D,s,s,s,s,s,A3.dK(d)?A.f6(s,new C.d4P(d)):s,q,s,D.epu,s)
 w=t.f
 if(w!=null)w=A.aR(new A.B(B.c5,A.d(w,s,s,s,s,s,B.bu,B.I,s,s),s),s,s,s)
 else if(r==null||!r.a.a)w=AV.fN
@@ -3013,7 +3013,7 @@ C.d67.prototype={
 $1(d){var w,v,u,t,s,r,q,p,o=null,n=A.ae(d,B.Y,x.w).w,m=x.p,l=A.F(A.a([D.bzE,B.ag,D.baA,A.bd(o,o,o,o,A5.et,o,o,new C.d65(d),o,o,o,"Fechar",o)],m),B.i,o,B.d,B.e,0,o),k=A.a([],m)
 if(this.a.e.length===0)k.push(D.dkz)
 w=this.b
-if(w.length===0)k.push(D.eqT)
+if(w.length===0)k.push(D.eqS)
 for(v=w.length,u=0;u<w.length;w.length===v||(0,A.J)(w),++u){t=w[u]
 s=A.d(t.a,o,o,o,o,o,H.bY,o,o,o)
 r=t.b
@@ -3485,8 +3485,8 @@ D.aBW=new A.bM(B.aE,null,null,D.ewa,null)
 D.aHb=new C.awW(null)
 D.aBX=new A.bM(B.a2,null,null,D.aHb,null)
 D.b6J=new A.P(16,10,16,6)
-D.epL=new A.H("Conversas passadas",null,An.J6,null,null,null,null,null,null,null,null)
-D.dlk=new A.B(D.b6J,D.epL,null)
+D.epK=new A.H("Conversas passadas",null,An.J6,null,null,null,null,null,null,null,null)
+D.dlk=new A.B(D.b6J,D.epK,null)
 D.aC0=new A.bM(B.a2,null,null,D.dlk,null)
 D.aIc=new A.aC(B.eR,B.eR,B.eR,B9.HF)
 D.aJc=new A.aE(0,240,0,1/0)
@@ -3647,9 +3647,9 @@ D.ecS=new A.t(!0,null,null,null,null,null,16,B.q,null,null,null,null,1.5,null,nu
 D.edC=new A.t(!0,B.o,null,null,null,null,11,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.ei9=new A.H("Virar card",null,null,null,null,null,null,null,null,null,null)
 D.emn=new A.H("Praticar",null,null,null,null,null,null,null,null,null,null)
-D.epv=new A.H("C\xe2mera",null,null,null,null,null,null,null,null,null,null)
-D.eqT=new A.H("Nenhuma base legal foi citada nesta resposta.",null,H.bY,null,null,null,null,null,null,null,null)
-D.erp=new A.H("Personalizar...",null,Aw.qa,null,null,null,null,null,null,null,null)
+D.epu=new A.H("C\xe2mera",null,null,null,null,null,null,null,null,null,null)
+D.eqS=new A.H("Nenhuma base legal foi citada nesta resposta.",null,H.bY,null,null,null,null,null,null,null,null)
+D.ero=new A.H("Personalizar...",null,Aw.qa,null,null,null,null,null,null,null,null)
 D.e9H=new A.t(!0,B.f,null,"PlusJakartaSans",null,null,23,B.al,null,-0.4,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.eu6=new A.H("Como posso ajudar hoje?",null,D.e9H,B.I,null,null,null,null,null,null,null)
 D.fbu=new A.z("chat-juridico-voltar",x.O)
@@ -3670,4 +3670,4 @@ D.flf=new A.z("chat-praticar-gerar",x.O)
 D.flq=new A.z("chat-praticar",x.O)
 D.foG=new C.aim(null)})();(function lazyInitializers(){var w=a.lazyFinal
 w($,"fhj","ezx",()=>A.V("\\[([^\\]]*)\\]\\((https?://[^)\\s]+)\\)|\\*\\*([^*]+)\\*\\*|__([^_]+)__|~~([^~\\n]+)~~|\\*([^*\\n]+)\\*|_([^_\\n]+)_|`([^`\\n]+)`|(https?://[^\\s)]+)",!0,!1,!1,!1))})()};
-(a=>{a["VeFfdMrZAwO/5t3ZGglBaU170Js="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["ujbbx+GkEA1V+RZGI9UI+RC9moI="]=a.current})($__dart_deferred_initializers__);

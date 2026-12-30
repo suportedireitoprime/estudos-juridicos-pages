@@ -108,10 +108,10 @@ D.aqr.prototype={
 a1v(){var x=0,w=A.m(y.v),v=this,u,t
 var $async$a1v=A.i(function(d,e){if(d===1)return A.j(e,w)
 for(;;)switch(x){case 0:v.a.toString
-u=A.hV(2,"[Estudos Jur\xeddicos v1.60] Feedback / Problema",B.aZ,!1)
+u=A.hV(2,"[Estudos Jur\xeddicos v1.61] Feedback / Problema",B.aZ,!1)
 t=D.f7m()
 x=2
-return A.b(A.jf(A.di("mailto:suporte@direitoprime.com.br?subject="+u+"&body="+A.hV(2,"Ol\xe1! Gostaria de compartilhar um feedback sobre Estudos Jur\xeddicos.\n\n---\nApp: Estudos Jur\xeddicos 1.60\nPlataforma: "+t+"\n---\n\n(Escreva sua mensagem abaixo)\n\n",B.aZ,!1),0,null),B.ru,null),$async$a1v)
+return A.b(A.jf(A.di("mailto:suporte@direitoprime.com.br?subject="+u+"&body="+A.hV(2,"Ol\xe1! Gostaria de compartilhar um feedback sobre Estudos Jur\xeddicos.\n\n---\nApp: Estudos Jur\xeddicos 1.61\nPlataforma: "+t+"\n---\n\n(Escreva sua mensagem abaixo)\n\n",B.aZ,!1),0,null),B.ru,null),$async$a1v)
 case 2:return A.k(null,w)}})
 return A.l($async$a1v,w)},
 a_g(){var x=0,w=A.m(y.v),v=1,u=[],t=[],s=this,r,q,p
@@ -166,7 +166,7 @@ return A.F(v,B.i,x,B.d,B.e,0,x)},
 bVt(d){return this.amN(d,null)},
 aEa(d,e,f){var x=null,w=A.q(12),v=A.ah(B.a0,1),u=y.u
 return A.u(x,A.F(A.a([new A.B(U.iR,A.am(d,B.o.j(0.7),x,x,x,20),x),B.V,A.a1(A.w(A.a([A.d(e,x,x,x,x,x,C.e39,x,x,x),A.d(f,x,x,x,x,x,C.UR,x,x,x)],u),B.n,x,B.d,B.e,0,B.j),1)],u),B.n,x,B.d,B.e,0,x),B.h,x,x,new A.r(B.y,x,v,w,x,x,B.l),x,x,x,x,B.bc,x,x,x)},
-A(a0){var x,w,v,u=this,t=null,s=A.ae(a0,B.Y,y.x).w.a.a>=1024,r=[C.dHl,C.dIQ,C.dII,C.dIz,C.dIX],q=u.a.c,p=u.e,o=s?32:16,n=s?32:16,m=s?32:16,l=s?64:152,k=s?896:512,j=y.u,i=A.w(A.a([A.a7Q(A.dY("assets/images/logo-redondo-icone.png",B.v,t,288,t,t,t,!1,B.b5,B.b3,!1,96,t,t,t,96),C.fk2),B.z,C.euu,B.z,C.enZ,B.L,C.bdf],j),B.i,t,B.d,B.e,0,B.j),h=s?4:2,g=s?2.2:1.9,f=u.amw(B.v_,"Reportar problema",u.gbuf()),e=u.d,d=e?0.5:1
+A(a0){var x,w,v,u=this,t=null,s=A.ae(a0,B.Y,y.x).w.a.a>=1024,r=[C.dHl,C.dIQ,C.dII,C.dIz,C.dIX],q=u.a.c,p=u.e,o=s?32:16,n=s?32:16,m=s?32:16,l=s?64:152,k=s?896:512,j=y.u,i=A.w(A.a([A.a7Q(A.dY("assets/images/logo-redondo-icone.png",B.v,t,288,t,t,t,!1,B.b5,B.b3,!1,96,t,t,t,96),C.fk2),B.z,C.euu,B.z,C.es5,B.L,C.bdf],j),B.i,t,B.d,B.e,0,B.j),h=s?4:2,g=s?2.2:1.9,f=u.amw(B.v_,"Reportar problema",u.gbuf()),e=u.d,d=e?0.5:1
 h=E.uI(g,A.a([f,A.fo(u.aNM(T.hd,"Verificar atualiza\xe7\xe3o",e?t:u.gbi7(),e),t,d),u.amw(B.es,"Privacidade",new D.dF7(u)),u.amw(B.bW,"Termos de uso",new D.dF8(u))],j),h,10,t,t,10,B.d6,!0)
 g=u.amN("O que \xe9 Estudos Jur\xeddicos?",B.di)
 f=u.amN("Para quem \xe9?",B.aV)
@@ -236,9 +236,9 @@ C.fwe=new A.iV("estudos/age_signals",B.dc,null)
 C.aNB=new D.bdU()
 C.aQa=new D.a7u(null)
 C.UR=new A.t(!0,B.a4,null,"Barlow",null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.eq4=new A.H("Desenvolvido com \ud83d\udc9b para a comunidade jur\xeddica brasileira",null,C.UR,B.I,null,null,null,null,null,null,null)
+C.eq3=new A.H("Desenvolvido com \ud83d\udc9b para a comunidade jur\xeddica brasileira",null,C.UR,B.I,null,null,null,null,null,null,null)
 C.eto=new A.H("Estudos Jur\xeddicos \xa9 2026, todos os direitos reservados",null,C.UR,B.I,null,null,null,null,null,null,null)
-C.cv2=x([C.eq4,B.aa,C.eto],y.u)
+C.cv2=x([C.eq3,B.aa,C.eto],y.u)
 C.b03=new A.eb(B.C,B.d,B.e,B.i,null,B.j,null,0,C.cv2,null)
 C.b5x=new A.P(0,16,0,0)
 C.dXj=new D.aJs(3,"indisponivel")
@@ -267,11 +267,11 @@ C.e3V=new A.t(!0,C.aVb,null,"Barlow",null,null,13,null,null,null,null,null,null,
 C.edv=new A.t(!0,B.a5,null,"PlusJakartaSans",null,null,17,B.T,null,0.425,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 C.ayh=new A.t(!0,B.a4,null,"Barlow",null,null,14,null,null,null,null,null,1.625,null,null,null,null,null,null,null,null,null,null,null,null,null)
 C.edX=new A.t(!0,B.a4,null,"Barlow",null,null,14,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.enZ=new A.H("USO PROFISSIONAL \u2022 Vers\xe3o 1.60, build #182",null,C.edX,B.I,null,null,null,null,null,null,null)
+C.es5=new A.H("USO PROFISSIONAL \u2022 Vers\xe3o 1.61, build #183",null,C.edX,B.I,null,null,null,null,null,null,null)
 C.et2=new A.H("Resolver na Play Store",null,null,null,null,null,null,null,null,null,null)
 C.e2Z=new A.t(!0,B.a5,null,"PlusJakartaSans",null,null,24,B.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 C.euu=new A.H("Estudos Jur\xeddicos",null,C.e2Z,null,null,null,null,null,null,null,null)
 C.euJ=new A.H("Estudos Jur\xeddicos \xe9 uma plataforma jur\xeddica completa, pensada para estudantes de Direito, concurseiros e profissionais da \xe1rea. Reunimos toda a legisla\xe7\xe3o brasileira em um \xfanico lugar, com ferramentas inteligentes que facilitam o estudo e a consulta di\xe1ria.",null,C.ayh,null,null,null,null,null,null,null,null)
 C.fk2=new A.z("logo-redondo-sobre",y.q)
 C.flR=new A.z("cartao-faixa-etaria-play",y.q)})()};
-(a=>{a["CADyedfCUAOmkOt3BHQQehGlKAg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["y7Zv+FH9uY7/zuZKsDwTtJlzXwQ="]=a.current})($__dart_deferred_initializers__);

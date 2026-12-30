@@ -1636,7 +1636,7 @@ q=s.d
 if(q.length!==0)u.push(new C.ai3("Editora",q,r))
 v.push(A.F(u,B.i,r,B.d,B.e,0,r))}q=s.e
 if(q.length!==0){p=A.a([B.J,D.fuT,B.L],w)
-for(u=q.length,t=0;t<q.length;q.length===u||(0,A.J)(q),++t)p.push(new A.B(B.bM,A.F(A.a([D.eq8,new A.aN(1,B.P,new C.Na(q[t],!1,r),r)],w),B.n,r,B.d,B.e,0,r),r))
+for(u=q.length,t=0;t<q.length;q.length===u||(0,A.J)(q),++t)p.push(new A.B(B.bM,A.F(A.a([D.eq7,new A.aN(1,B.P,new C.Na(q[t],!1,r),r)],w),B.n,r,B.d,B.e,0,r),r))
 B.c.v(v,p)}q=s.f
 if(q.length!==0)B.c.v(v,A.a([B.J,N.p5,B.J,D.fuU,B.L,new C.Na(q,!1,r)],w))
 return A.w(v,B.n,r,B.d,B.e,0,B.j)}}
@@ -2315,7 +2315,7 @@ $0(){return this.a.a.WJ(this.b,this.c)},
 $S:0}
 C.cWo.prototype={
 $2(d,e){var w,v,u,t=e.b
-if(t==null)return D.eoV
+if(t==null)return D.eoU
 w=this.a
 v=A.a([w.P8("favoritos",B.d7,"Livros favoritos",t.a),w.P8("leitura",B.aV,"Em leitura",t.b),w.P8("personalizado",A1.v9,"PDFs personalizados",t.c),w.P8("acervo",L.OO,"Livros no acervo",w.a.f)],x.p)
 u=w.a.r
@@ -2341,7 +2341,7 @@ p=A.a([D.esu,B.a7,A.d3(n,B.t,!1,n,!0,B.u,n,A.d5(),v.r,n,n,n,n,n,2,D.bC5,B.E,!0,n
 o=v.y
 if(o.length!==0)B.c.v(p,A.a([B.Z,A.d(o,n,n,n,n,n,T.awZ,n,n,n)],t))
 p.push(B.a7)
-p.push(A.fA(D.bz2,D.ff3,D.era,v.gbff(),n))
+p.push(A.fA(D.bz2,D.ff3,D.er9,v.gbff(),n))
 B.c.v(r,A.a([B.L,A.u(n,A.w(p,B.n,n,B.d,B.e,0,B.j),B.h,n,n,new A.r(B.y,n,n,u,n,n,B.l),n,n,n,n,B.ad,n,n,n)],t))}return A.w(r,B.as,n,B.d,B.e,0,B.j)},
 $S:338}
 C.cWs.prototype={
@@ -2927,8 +2927,8 @@ D.eur=new A.H("Nenhum livro nesta cole\xe7\xe3o agora.",null,B.bQ,null,null,null
 D.aRs=new A.cZ(B.v,null,null,D.eur,null)
 D.ayo=new A.H("N\xe3o carregou da base agora.",null,B.bu,null,null,null,null,null,null,null,null)
 D.aRA=new A.cZ(B.v,null,null,D.ayo,null)
-D.erf=new A.H("Nenhum livro encontrado.",null,B.bQ,null,null,null,null,null,null,null,null)
-D.aRL=new A.cZ(B.v,null,null,D.erf,null)
+D.ere=new A.H("Nenhum livro encontrado.",null,B.bQ,null,null,null,null,null,null,null,null)
+D.aRL=new A.cZ(B.v,null,null,D.ere,null)
 D.aWA=new A.E(1,0.7607843137254902,0.21176470588235294,0.1843137254901961,B.p)
 D.aWD=new A.E(1,0.2901960784313726,0.16470588235294117,0.13333333333333333,B.p)
 D.aXv=new A.E(1,0.18823529411764706,0.19607843137254902,0.2235294117647059,B.p)
@@ -3057,8 +3057,8 @@ D.dRE=new A.c0(D.dg_,9,A.G("c0<c>"))
 D.dUs=new A.al(92,134)
 D.emB=new A.H("PDF dispon\xedvel offline",null,null,null,null,null,null,null,null,null,null)
 D.dWA=new A.eu(D.emB,null,null,null,null,null,null,null,null,null,null,null,null,B.ab,!1,null,null,null,B.u,null)
-D.eoo=new A.H("Lembrete de leitura salvo para este livro.",null,null,null,null,null,null,null,null,null,null)
-D.dWP=new A.eu(D.eoo,null,null,null,null,null,null,null,null,null,null,null,null,B.ab,!1,null,null,null,B.u,null)
+D.eon=new A.H("Lembrete de leitura salvo para este livro.",null,null,null,null,null,null,null,null,null,null)
+D.dWP=new A.eu(D.eon,null,null,null,null,null,null,null,null,null,null,null,null,B.ab,!1,null,null,null,B.u,null)
 D.e_o=new A.bn("Acervo permanente com ",null,null,B.a3,null,null,null,null,null,null,null)
 D.e_K=new A.bn(" ao seu dispor.",null,null,B.a3,null,null,null,null,null,null,null)
 D.e0I=new A.t(!0,B.f,null,null,null,null,12,B.q,null,null,null,null,1.25,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -3073,11 +3073,11 @@ D.ebB=new A.t(!0,B.a4,null,null,null,null,10,B.T,null,1.2,null,null,1.2,null,nul
 D.ef8=new A.H("Resumo",null,B.dp,null,null,null,null,null,null,null,null)
 D.efX=new A.H("Audiobook",null,B.dp,null,null,null,null,null,null,null,null)
 D.ehl=new A.H("Ler agora",null,B.hm,null,null,null,null,null,null,null,null)
-D.eoV=new A.H("Contando sua biblioteca...",null,B.fb,null,null,null,null,null,null,null,null)
+D.eoU=new A.H("Contando sua biblioteca...",null,B.fb,null,null,null,null,null,null,null,null)
 D.ayC=new A.H("Ler",null,B.h4,null,null,null,null,null,null,null,null)
 D.eb8=new A.t(!0,B.o,null,null,null,null,15,B.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eq8=new A.H("\u2022 ",null,D.eb8,null,null,null,null,null,null,null,null)
-D.era=new A.H("Adicionar meu PDF",null,null,null,null,null,null,null,null,null,null)
+D.eq7=new A.H("\u2022 ",null,D.eb8,null,null,null,null,null,null,null,null)
+D.er9=new A.H("Adicionar meu PDF",null,null,null,null,null,null,null,null,null,null)
 D.esu=new A.H("Montar um PDF escolhendo o conte\xfado e gerar o arquivo ainda n\xe3o existe no aplicativo. O que existe aqui \xe9 adicionar o seu PDF pelo endere\xe7o, abrir para ler e baixar para offline no detalhe do livro.",null,Aq.Ji,null,null,null,null,null,null,null,null)
 D.esO=new A.H("\xc1reas do Direito",null,Y.J4,null,null,null,null,null,null,null,null)
 D.et9=new A.H("Ver apresenta\xe7\xe3o",null,B.dp,null,null,null,null,null,null,null,null)
@@ -3114,4 +3114,4 @@ D.fuL=new C.Na("Carregando\u2026",!0,null)
 D.fuM=new C.Na("An\xe1lise t\xe9cnica ainda n\xe3o dispon\xedvel para este livro.",!0,null)
 D.fuT=new C.aqV("Curiosidades",null)
 D.fuU=new C.aqV("An\xe1lise detalhada",null)})();(function staticFields(){$.eq9=A.K(x.R,A.G("+(aL,a9<N<ex>>)"))})()};
-(a=>{a["65TW1xkTqw6dT4pWxUZt5NCjcnA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["l66y+GhsziN3A03m7X+fLD1CJnM="]=a.current})($__dart_deferred_initializers__);

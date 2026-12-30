@@ -6133,7 +6133,7 @@ D.c.v(o,A.a([new B.a25(t.a,t.b,D.ar,s),D.Z],p))}D.c.v(r,o)}r.push(D.L)
 r.push(A.u(s,C.emx,D.h,s,s,new A.r(G.xy,s,s,A.q(18),s,s,D.l),s,s,s,s,D.ad,s,s,s))
 return A.bv(!0,s,r,s,C.flN,C.a1n,s,s,D.C,!1)}}
 B.aYR.prototype={
-A(d){var w,v,u=this,t=null,s=A.b9(0,A.u(t,t,D.h,B1.m9.j(0.65),t,t,t,t,t,t,t,t,t,1),t,t,34,t,0,t),r=A.u(t,C.eqt,D.h,t,t,new A.r(D.jY,t,t,A.q(6),t,t,D.l),t,t,t,t,Aa.kK,t,t,t),q=A.q(999),p=u.c,o=p.b,n=u.e,m=x.p
+A(d){var w,v,u=this,t=null,s=A.b9(0,A.u(t,t,D.h,B1.m9.j(0.65),t,t,t,t,t,t,t,t,t,1),t,t,34,t,0,t),r=A.u(t,C.eqs,D.h,t,t,new A.r(D.jY,t,t,A.q(6),t,t,D.l),t,t,t,t,Aa.kK,t,t,t),q=A.q(999),p=u.c,o=p.b,n=u.e,m=x.p
 q=A.a1(A.w(A.a([A.u(t,A.d(p.a,t,t,t,t,t,C.e10,t,t,t),D.h,t,t,new A.r(D.cO,t,t,q,t,t,D.l),t,t,t,t,C.b7u,t,t,t),D.z,A.d(o,t,t,t,t,t,C.e6X,t,t,t),D.L,A.d(u.d+" \xb7 "+n,t,t,t,t,t,C.e5p,t,t,t)],m),D.n,t,D.d,D.e,0,D.j),1)
 w=A.q(999)
 v=A.ah(D.jY,1)
@@ -6211,7 +6211,7 @@ if(n===$){n=g.f=g.a.c.d
 l=n}else l=n
 k=new A.at(m,n===p?3:1,D.B,-1)
 m=l===p?C.bwl:f
-t.push(new A.B(AO.a0C,A.aG(!1,f,!0,A.u(f,m,D.h,f,f,new A.r(o,f,new A.br(k,k,k,k),f,f,f,D.af),f,40,f,f,f,f,f,40),D.bb,!0,f,f,f,f,new A.z("gaveta-grifo-cor-"+p,r),f,f,f,f,f,f,new B.cp8(g,q),f,f,f,f,f,f,f),f))}u=A.a([u,D.aR,C.eos,D.Z,A.F(t,D.i,f,D.d,D.e,0,f),D.cS,C.ayE,D.Z,A.d3(f,D.t,!0,f,!0,D.u,f,A.d5(),g.gaf3(),f,f,f,f,f,2,A.em(f,new A.cc(4,A.q(16),new A.at(D.f.j(0.14),1,D.B,-1)),f,f,f,f,f,f,!0,new A.cc(4,A.q(16),new A.at(D.f.j(0.14),1,D.B,-1)),f,f,f,f,f,D.y,!0,f,f,f,f,f,f,f,f,f,f,f,f,f,f,"Escreva o que voc\xea quer lembrar...",f,f,f,f,f,f,f,f,f,f,!0,!0,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f),D.E,!0,f,f,!0,f,!1,f,D.aT,f,f,f,C.fci,f,f,f,f,f,9,5,f,!1,"\u2022",f,f,f,f,f,!1,f,f,!1,f,!0,f,D.an,f,f,f,f,f,f,f,f,f,f,f,f,!0,D.ah,f,C.dZf,f,f,f,f),D.cS,C.ehf,D.Z],w)
+t.push(new A.B(AO.a0C,A.aG(!1,f,!0,A.u(f,m,D.h,f,f,new A.r(o,f,new A.br(k,k,k,k),f,f,f,D.af),f,40,f,f,f,f,f,40),D.bb,!0,f,f,f,f,new A.z("gaveta-grifo-cor-"+p,r),f,f,f,f,f,f,new B.cp8(g,q),f,f,f,f,f,f,f),f))}u=A.a([u,D.aR,C.eor,D.Z,A.F(t,D.i,f,D.d,D.e,0,f),D.cS,C.ayE,D.Z,A.d3(f,D.t,!0,f,!0,D.u,f,A.d5(),g.gaf3(),f,f,f,f,f,2,A.em(f,new A.cc(4,A.q(16),new A.at(D.f.j(0.14),1,D.B,-1)),f,f,f,f,f,f,!0,new A.cc(4,A.q(16),new A.at(D.f.j(0.14),1,D.B,-1)),f,f,f,f,f,D.y,!0,f,f,f,f,f,f,f,f,f,f,f,f,f,f,"Escreva o que voc\xea quer lembrar...",f,f,f,f,f,f,f,f,f,f,!0,!0,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f),D.E,!0,f,f,!0,f,!1,f,D.aT,f,f,f,C.fci,f,f,f,f,f,9,5,f,!1,"\u2022",f,f,f,f,f,!1,f,f,!1,f,!0,f,D.an,f,f,f,f,f,f,f,f,f,f,f,f,!0,D.ah,f,C.dZf,f,f,f,f),D.cS,C.ehf,D.Z],w)
 if(g.gJW().length!==0){t=A.a([],w)
 for(s=g.gJW(),r=s.length,j=0;j<s.length;s.length===r||(0,A.J)(s),++j){i=s[j]
 t.push(new B.aCB(A.d(i,f,f,f,f,f,f,f,f,f),new B.cp9(g,i),f))}D.c.v(u,A.a([A.cE(D.aG,t,D.aX,f,8,8),D.z],w))}u.push(A.F(A.a([A.a1(A.d3(f,D.t,!1,f,!0,D.u,f,A.d5(),g.e,f,f,f,f,f,2,A.em(f,new A.cc(4,A.q(16),new A.at(D.f.j(0.14),1,D.B,-1)),f,f,f,f,f,f,!0,new A.cc(4,A.q(16),new A.at(D.f.j(0.14),1,D.B,-1)),f,f,f,f,f,D.y,!0,f,f,f,f,f,f,f,f,f,f,f,f,f,f,"Nova tag",f,f,f,f,f,f,f,f,f,f,!0,!0,!1,f,C.bz3,f,f,f,f,f,f,f,f,f,f,f,f,f),D.E,!0,f,f,!0,f,!1,f,D.aT,f,f,f,C.fhm,f,f,f,f,f,1,f,f,!1,"\u2022",f,f,f,g.gbE7(),f,!1,f,f,!1,f,!0,f,D.an,f,f,f,f,f,f,f,f,f,f,f,f,!0,D.ah,f,D.b1,f,D.Ay,f,f),1),D.ag,B5.Bl(Cl.EP,C.fek,new B.cpa(g),"Adicionar tag",f)],w),D.i,f,D.d,D.e,0,f))
@@ -6573,7 +6573,7 @@ v=K.dK(d)?64:s
 u=K.dK(d)?A.f6(s,new B.d_Y(d)):s
 v=A.eT(s,D.M,s,s,s,s,s,u,v,s,A.d(w,s,1,D.x,s,s,C.e1R,s,s,s),s)
 if(t.f)u=t.bt_()
-else u=!q||!r.gnW()?A.aR(new A.B(D.lq,A.w(A.a([C.bwU,D.J,A.d("Aula do "+I.h_(t.a.e)+" em preparo",s,s,s,s,s,C.e49,D.I,s,s),D.Z,C.eol],x.p),D.i,s,D.d,D.F,0,D.j),s),s,C.fiN,s):A.Zj(D.u,t.d,new B.d_Z(t,r,p),p,C.fbO,new B.d0_(t),D.a9)
+else u=!q||!r.gnW()?A.aR(new A.B(D.lq,A.w(A.a([C.bwU,D.J,A.d("Aula do "+I.h_(t.a.e)+" em preparo",s,s,s,s,s,C.e49,D.I,s,s),D.Z,C.eok],x.p),D.i,s,D.d,D.F,0,D.j),s),s,C.fiN,s):A.Zj(D.u,t.d,new B.d_Z(t,r,p),p,C.fbO,new B.d0_(t),D.a9)
 return A.bC(v,D.M,u,!t.f&&q&&r.gnW()?t.bQe(p):s,s,s)}}
 B.J0.prototype={}
 B.SB.prototype={
@@ -7621,9 +7621,9 @@ return A.b5(n,!0,n,A.b3(!1,D.H,!0,v,A.aG(!1,n,!0,A.u(n,A.w(A.a([new AG.jk(1.7777
 bt1(){var w=null
 return new A.B(C.b5F,A.w(A.a([C.buu,D.J,A.d(this.e instanceof B.ahj?y.l:"N\xe3o consegui buscar as videoaulas agora. Confira a conex\xe3o e tente de novo.",w,w,w,w,w,C.e3j,D.I,w,w),D.bz,W.dd(Av.iX,C.fhf,D.cN,new B.dHs(this),A.c_(D.o,w,w,w,w,D.f,w,w,C.b7Z,w,w,w,w,w))],x.p),D.i,w,D.d,D.e,0,D.j),w)},
 A(d){var w,v,u,t,s=this,r=null,q=s.d,p=K.dK(d)?64:r,o=K.dK(d)?A.f6(r,new B.dHt(d)):r,n=x.p
-p=A.eT(A.a([A.bd(r,r,r,r,Av.iX,r,r,s.f?r:new B.dHu(s),r,r,r,"Atualizar videoaulas",r)],n),D.M,r,r,0,D.f,r,o,p,r,C.epa,r)
+p=A.eT(A.a([A.bd(r,r,r,r,Av.iX,r,r,s.f?r:new B.dHu(s),r,r,r,"Atualizar videoaulas",r)],n),D.M,r,r,0,D.f,r,o,p,r,C.ep9,r)
 o=s.a
-o=A.a([A.d(o.e+" \xb7 "+o.c,r,r,r,r,r,C.e9v,r,r,r),D.ai,A.d(s.gbYh(),r,r,r,r,r,C.e3y,r,r,r),D.L,C.ep8],n)
+o=A.a([A.d(o.e+" \xb7 "+o.c,r,r,r,r,r,C.e9v,r,r,r),D.ai,A.d(s.gbYh(),r,r,r,r,r,C.e3y,r,r,r),D.L,C.ep7],n)
 w=q!=null
 if(w){v=q.c==="youtube_api"
 u=v?C.P2:C.bsh
@@ -12291,7 +12291,7 @@ $R:3,
 $S:z+21}
 B.dtB.prototype={
 $4(d,e,f,g){var w=null
-return A.aR(new A.B(D.c5,A.w(A.a([C.btI,D.a7,C.eqz,D.L,C.eeS,D.J,A.cM(D.cN,w,new B.dts(this.a),w)],x.p),D.i,w,D.d,D.F,0,D.j),w),w,w,w)},
+return A.aR(new A.B(D.c5,A.w(A.a([C.btI,D.a7,C.eqy,D.L,C.eeS,D.J,A.cM(D.cN,w,new B.dts(this.a),w)],x.p),D.i,w,D.d,D.F,0,D.j),w),w,w,w)},
 $C:"$4",
 $R:4,
 $S:z+22}
@@ -12600,7 +12600,7 @@ B.cUN.prototype={
 $0(){return this.a.r=this.b},
 $S:0}
 B.cUQ.prototype={
-$1(d){var w=null,v=A.ae(d,D.fp,x.w).w,u=this.b,t=A.a([C.erd,D.z,A.d3(w,D.t,!0,w,!0,D.u,w,A.d5(),u,w,w,w,w,w,2,C.bCe,D.E,!0,w,w,!0,w,!1,w,D.aT,w,w,w,w,w,w,w,w,w,8,4,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,D.an,w,w,w,w,w,w,w,w,w,w,w,w,!0,D.ah,w,D.b1,w,w,w,w),D.z,A.cM(AR.ayF,w,new B.cUO(d),w)],x.p)
+$1(d){var w=null,v=A.ae(d,D.fp,x.w).w,u=this.b,t=A.a([C.erc,D.z,A.d3(w,D.t,!0,w,!0,D.u,w,A.d5(),u,w,w,w,w,w,2,C.bCe,D.E,!0,w,w,!0,w,!1,w,D.aT,w,w,w,w,w,w,w,w,w,8,4,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,D.an,w,w,w,w,w,w,w,w,w,w,w,w,!0,D.ah,w,D.b1,w,w,w,w),D.z,A.cM(AR.ayF,w,new B.cUO(d),w)],x.p)
 if(this.a.r.length!==0)t.push(A.dr(C.egv,w,w,w,new B.cUP(u,d),w,w))
 return new A.B(new A.P(16,16,16,v.f.d+16),A.w(t,D.i,w,D.d,D.F,0,D.j),w)},
 $S:150}
@@ -12903,7 +12903,7 @@ w.push(A.iv(!1,o,!0,o,!0,o,o,o,!0,o,o,s,o,o,o,o,new B.cU7(m,d,t),!1,o,o,o,o,o,A.
 v=A.a([],l)
 for(u=J.bI(m.Q,new B.cU9(),x.N).di(0),u=A.ce(u,u.r,A.M(u).c),t=u.$ti.c;u.t();){s=u.d
 if(s==null)s=t.a(s)
-v.push(A.dr(A.d("Apagar "+s,o,o,o,o,o,o,o,o,o),o,o,o,new B.cUa(m,d,s),o,o))}v.push(A.dr(C.eq1,o,o,o,new B.cUb(m,d),o,o))
+v.push(A.dr(A.d("Apagar "+s,o,o,o,o,o,o,o,o,o),o,o,o,new B.cUa(m,d,s),o,o))}v.push(A.dr(C.eq0,o,o,o,new B.cUb(m,d),o,o))
 D.c.v(k,A.a([D.J,new A.bM(D.a2,o,o,j,o),D.L,new A.b6(C.aJ4,w,o),A.cE(D.aG,v,D.aX,o,0,8)],l))}return A.cp(!0,new A.b6(new A.aE(0,1/0,0,n.a.b*0.86),A.dn(new A.B(C.b70,A.w(k,D.i,o,D.d,D.F,0,D.j),o),o,D.E,o,o,o,o,!1,D.C),o),D.W,!0)},
 $S:53}
 B.cU3.prototype={
@@ -15399,8 +15399,8 @@ C.b9p=new A.P(8,2,8,4)
 C.a2_=new A.P(8,8,16,4)
 C.b9z=new A.P(1/0,1/0,1/0,1/0)
 C.wH=new A.t(!0,D.bV,null,null,null,null,12,D.T,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.erz=new A.H("IDEIA CENTRAL",null,C.wH,null,null,null,null,null,null,null,null)
-C.bad=new A.aN(1,D.P,C.erz,null)
+C.ery=new A.H("IDEIA CENTRAL",null,C.wH,null,null,null,null,null,null,null,null)
+C.bad=new A.aN(1,D.P,C.ery,null)
 C.ax_=new A.t(!0,D.cO,null,null,null,null,11,D.T,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 C.efz=new A.H("ANOTA\xc7\xd5ES",null,C.ax_,null,null,null,null,null,null,null,null)
 C.bap=new A.aN(8,D.P,C.efz,null)
@@ -15521,8 +15521,8 @@ C.aNd=new R.oO(1,C.bxy,C.eeV,x.jS)
 C.car=w([C.aNb,C.aNd],A.G("o<oO<p>>"))
 C.aP8=new B.aQL()
 C.ccn=w([C.aP8],A.G("o<mW<@>>"))
-C.epZ=new A.H("Folhear",null,null,null,null,null,null,null,null,null,null)
-C.aNe=new R.oO(!0,null,C.epZ,x.fg)
+C.epY=new A.H("Folhear",null,null,null,null,null,null,null,null,null,null)
+C.aNe=new R.oO(!0,null,C.epY,x.fg)
 C.efH=new A.H("Rolar",null,null,null,null,null,null,null,null,null,null)
 C.aNg=new R.oO(!1,null,C.efH,x.fg)
 C.chJ=w([C.aNe,C.aNg],A.G("o<oO<C>>"))
@@ -16765,8 +16765,8 @@ C.aRq=new A.cZ(D.v,null,null,C.aBq,null)
 C.dkR=new A.B(C9.k6,C.aRq,null)
 C.etn=new A.H("Buscando tr\xeas videoaulas deste tema...",null,D.Vc,D.I,null,null,null,null,null,null,null)
 C.e36=new A.t(!0,D.ca,null,null,null,null,13.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.eqV=new A.H("A primeira busca pode levar alguns segundos.",null,C.e36,D.I,null,null,null,null,null,null,null)
-C.cZ3=w([D.u9,D.bz,C.etn,D.ai,C.eqV],x.p)
+C.eqU=new A.H("A primeira busca pode levar alguns segundos.",null,C.e36,D.I,null,null,null,null,null,null,null)
+C.cZ3=w([D.u9,D.bz,C.etn,D.ai,C.eqU],x.p)
 C.b_C=new A.eb(D.C,D.d,D.e,D.i,null,D.j,null,0,C.cZ3,null)
 C.dl9=new A.B(Cf.a0Q,C.b_C,null)
 C.dd3=new C4.EG(D.ar,"Ouvindo o grifo por voz",null)
@@ -16867,8 +16867,8 @@ C.dV5=new A.aa(22,22,C.aSq,null)
 C.bt6=new A.a7(Ax.v9,null,D.a_i,null,null,null)
 C.aRK=new A.cZ(D.v,null,null,C.bt6,null)
 C.dV7=new A.aa(null,200,C.aRK,null)
-C.epR=new A.H("T",null,D.awx,null,null,null,null,null,null,null,null)
-C.aRV=new A.cZ(D.v,null,null,C.epR,null)
+C.epQ=new A.H("T",null,D.awx,null,null,null,null,null,null,null,null)
+C.aRV=new A.cZ(D.v,null,null,C.epQ,null)
 C.dV9=new A.aa(44,44,C.aRV,null)
 C.fkW=new A.z("rodape-artigo-oculto",x.O)
 C.dVd=new A.aa(0,0,null,C.fkW)
@@ -16950,16 +16950,16 @@ C.emx=new A.H("Feche a tela e explique em voz alta, sem ler. Se travar numa part
 C.e9W=new A.t(!0,D.f,null,null,null,null,11,D.T,null,1.1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 C.enC=new A.H("M\xc9TODO FEYNMAN",null,C.e9W,null,null,null,null,null,null,null,null)
 C.ed2=new A.t(!0,D.a6,null,null,null,null,15,D.q,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.eol=new A.H("Esta aula ainda n\xe3o entrou no acervo. Volte em breve, o conte\xfado aparece aqui assim que for publicado.",null,C.ed2,D.I,null,null,null,null,null,null,null)
-C.eos=new A.H("Cor do grifo",null,D.bj,null,null,null,null,null,null,null,null)
+C.eok=new A.H("Esta aula ainda n\xe3o entrou no acervo. Volte em breve, o conte\xfado aparece aqui assim que for publicado.",null,C.ed2,D.I,null,null,null,null,null,null,null)
+C.eor=new A.H("Cor do grifo",null,D.bj,null,null,null,null,null,null,null,null)
 C.e1w=new A.t(!0,D.ca,null,null,null,null,15,null,null,null,null,null,1.4,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.ep8=new A.H("Tr\xeas videoaulas sobre este tema. Escolha a que combina com o seu jeito de estudar.",null,C.e1w,null,null,null,null,null,null,null,null)
-C.epa=new A.H("Videoaula",null,D.bj,null,null,null,null,null,null,null,null)
-C.eq1=new A.H("Apagar todos",null,C.axc,null,null,null,null,null,null,null,null)
-C.eqt=new A.H("M\xc9TODO CORNELL",null,G.ay2,null,null,null,null,null,null,null,null)
-C.eqz=new A.H("N\xe3o foi poss\xedvel abrir este PDF agora.",null,G.Vb,D.I,null,null,null,null,null,null,null)
+C.ep7=new A.H("Tr\xeas videoaulas sobre este tema. Escolha a que combina com o seu jeito de estudar.",null,C.e1w,null,null,null,null,null,null,null,null)
+C.ep9=new A.H("Videoaula",null,D.bj,null,null,null,null,null,null,null,null)
+C.eq0=new A.H("Apagar todos",null,C.axc,null,null,null,null,null,null,null,null)
+C.eqs=new A.H("M\xc9TODO CORNELL",null,G.ay2,null,null,null,null,null,null,null,null)
+C.eqy=new A.H("N\xe3o foi poss\xedvel abrir este PDF agora.",null,G.Vb,D.I,null,null,null,null,null,null,null)
 C.ayE=new A.H("Sua anota\xe7\xe3o",null,D.bj,null,null,null,null,null,null,null,null)
-C.erd=new A.H("Anota\xe7\xe3o do artigo",null,D.hm,null,null,null,null,null,null,null,null)
+C.erc=new A.H("Anota\xe7\xe3o do artigo",null,D.hm,null,null,null,null,null,null,null,null)
 C.eem=new A.t(!0,D.f,null,null,null,null,18,D.al,null,null,null,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null)
 C.esg=new A.H("\xd7",null,C.eem,null,null,null,null,null,null,null,null)
 C.esP=new A.H("Abrindo o livro",null,Ad.wD,null,null,null,null,null,null,null,null)
@@ -17094,4 +17094,4 @@ w($,"ffc","eyv",()=>A.ls(null))
 w($,"ffe","eyw",()=>A.V("(\\s+)",!0,!1,!1,!0))
 w($,"ffd","edL",()=>A.V("\\r?\\n",!0,!1,!1,!0))
 v($,"eL_","b7S",()=>new B.bCF())})()};
-(a=>{a["W9BfHJykNc76HoMcTErFshlq60o="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["iuZXWuvVmJfhUfktE/qVGAj4MaU="]=a.current})($__dart_deferred_initializers__);

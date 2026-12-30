@@ -144,14 +144,14 @@ v=G.dd(D.bAi,q,D.eiY,q,A.c_(C.o,q,q,q,q,q,q,q,q,q,q,q,q,q))
 u=r.w
 t=A.am(u?O.a3r:V.OA,q,q,q,q,q)
 s=y.u
-t=A.a([w,C.J,A.cE(C.aG,A.a([v,A.fA(t,q,A.d(u?"Parar ditado":"Ditar por voz",q,q,q,q,q,q,q,q,q),r.gbrN(),q),A.fA(D.btW,q,D.epb,new B.dhP(r),q),A.fA(D.buY,q,D.eri,B.f4Q(),q)],s),C.aX,q,10,10)],s)
+t=A.a([w,C.J,A.cE(C.aG,A.a([v,A.fA(t,q,A.d(u?"Parar ditado":"Ditar por voz",q,q,q,q,q,q,q,q,q),r.gbrN(),q),A.fA(D.btW,q,D.epa,new B.dhP(r),q),A.fA(D.buY,q,D.erh,B.f4Q(),q)],s),C.aX,q,10,10)],s)
 if(r.w)C.c.v(t,A.a([C.z,D.dd0],s))
 t.push(C.J)
 t.push(A.d3(q,C.t,!1,q,!0,C.u,q,A.d5(),r.d,q,q,q,q,q,2,A.em(q,new A.cc(4,A.q(16),C.bo),q,q,q,q,q,q,!0,q,q,q,q,q,q,C.y,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,C.bQ,"Texto lido, ditado ou colado",q,!0,!0,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q),C.E,!0,q,q,!0,q,!1,q,C.aT,q,q,q,q,q,q,q,q,q,14,7,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.an,q,q,q,q,q,q,q,q,q,q,q,C.bu,!0,C.ah,q,C.b1,q,q,q,q))
 t.push(C.J)
 t.push(A.F(A.a([r.aGd("De",r.y,new B.dhQ(r)),C.V,r.aGd("Para",r.z,new B.dhR(r))],s),C.i,q,C.d,C.e,0,q))
 t.push(C.z)
-t.push(G.dd(D.bAF,q,D.er_,r.gbWb(),A.c_(C.o,q,q,q,q,q,q,q,q,q,q,q,q,q)))
+t.push(G.dd(D.bAF,q,D.eqZ,r.gbWb(),A.c_(C.o,q,q,q,q,q,q,q,q,q,q,q,q,q)))
 t.push(C.J)
 t.push(A.d3(q,C.t,!1,q,!0,C.u,q,A.d5(),r.e,q,q,q,q,q,2,A.em(q,new A.cc(4,A.q(16),C.bo),q,q,q,q,q,q,!0,q,q,q,q,q,q,C.y,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,C.bQ,"Tradu\xe7\xe3o",q,!0,!0,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q),C.E,!0,q,q,!0,q,!1,q,C.aT,q,q,q,q,q,q,q,q,q,12,5,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!0,q,!0,q,C.an,q,q,q,q,q,q,q,q,q,q,q,C.bu,!0,C.ah,q,C.b1,q,q,q,q))
 t.push(C.J)
@@ -357,10 +357,10 @@ D.rU=new A.iV("flutter_tts",C.dc,null)
 D.dYj=new N.a0v("Ler foto e traduzir",null)
 D.efW=new A.H("Ler foto e traduzir",null,null,null,null,null,null,null,null,null,null)
 D.eiY=new A.H("Escolher foto",null,null,null,null,null,null,null,null,null,null)
-D.epb=new A.H("Ouvir texto",null,null,null,null,null,null,null,null,null,null)
-D.er_=new A.H("Traduzir",null,null,null,null,null,null,null,null,null,null)
-D.eri=new A.H("Parar voz",null,null,null,null,null,null,null,null,null,null)})();(function staticFields(){$.ejz=!1})();(function lazyInitializers(){var x=a.lazyFinal
+D.epa=new A.H("Ouvir texto",null,null,null,null,null,null,null,null,null,null)
+D.eqZ=new A.H("Traduzir",null,null,null,null,null,null,null,null,null,null)
+D.erh=new A.H("Parar voz",null,null,null,null,null,null,null,null,null,null)})();(function staticFields(){$.ejz=!1})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"feZ","b7R",()=>{var w=new B.aB3()
 D.rU.lj(w.gce2())
 return w})})()};
-(a=>{a["+ibPPTYxjxEAsw8rVwflxGiC+Bk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["O0w9kr5xdQHvGS2vHdIJYRbymkY="]=a.current})($__dart_deferred_initializers__);

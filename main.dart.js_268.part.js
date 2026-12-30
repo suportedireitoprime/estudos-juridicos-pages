@@ -206,7 +206,7 @@ C.c.v(t,this.bpd())
 return A.bC(x,C.M,A.cp(!0,A.w(A.a([new A.B(T.a1i,v,x),A.a1(A.aR(A.dn(A.w(t,C.i,x,C.d,C.F,0,C.j),x,C.E,x,C.lp,x,x,!1,C.C),x,x,x),1)],w),C.i,x,C.d,C.e,0,C.j),C.W,!0),x,x,x)},
 bpd(){var x,w,v,u=this,t=null,s=A.ad(t,t,C.f.j(0.7),t,t,t,t,t,t,t,t,14,t,t,t,t,1.45,!0,t,t,t,t,t,t,t,t)
 switch(u.d.a){case 0:return A.a([F.TN,C.z,A.d("Verificando c\xf3digo\u2026",t,t,t,t,t,s,t,t,t)],y.u)
-case 6:return A.a([D.ek8,C.z,new A.b6(C.oC,A.d("Voc\xea precisa estar logado no app do celular pra liberar o login no computador.",t,t,t,t,t,s,C.I,t,t),t),C.bp,A.cM(D.eoP,t,u.gbtW(),A.c_(C.o,t,t,t,t,C.D,t,t,D.b8A,t,new A.bi(A.q(12),C.A),t,t,t))],y.u)
+case 6:return A.a([D.ek8,C.z,new A.b6(C.oC,A.d("Voc\xea precisa estar logado no app do celular pra liberar o login no computador.",t,t,t,t,t,s,C.I,t,t),t),C.bp,A.cM(D.eoO,t,u.gbtW(),A.c_(C.o,t,t,t,t,C.D,t,t,D.b8A,t,new A.bi(A.q(12),C.A),t,t,t))],y.u)
 case 1:return A.a([D.eiq,C.z,new A.b6(C.oC,A.eO(A.bB(A.a([D.e_b,D.dZR,D.e_t],y.F),t,t,t,t,t,t,t,t,t,t),t,t,t,s,C.I),t),C.ki,new A.b6(P.KI,new A.aa(1/0,t,A.cM(D.eeQ,t,u.gboW(),A.c_(C.o,t,t,t,t,C.D,t,t,C.ih,t,new A.bi(A.q(12),C.A),t,t,t)),t),t),C.z,A.cb(t,A.d("N\xe3o fui eu, cancelar",t,t,t,t,t,A.ad(t,t,C.f.j(0.5),t,C.l4,t,t,t,t,t,t,12,t,t,t,t,t,!0,t,t,t,t,t,t,t,t),t,t,t),C.E,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,u.gahq(),t,t,t,t,t,t,t,t,t,t,t,!1,C.at)],y.u)
 case 2:return A.a([F.TN,C.z,A.d("Liberando\u2026",t,t,t,t,t,s,t,t,t)],y.u)
 case 3:x=A.d("Volte para o computador, o app deve entrar automaticamente em alguns segundos.",t,t,t,t,t,s,C.I,t,t)
@@ -600,7 +600,7 @@ D.ehO=new A.H("POSTS RESUMIDOS",null,D.e5d,null,null,null,null,null,null,null,nu
 D.eiq=new A.H("Liberar login no computador?",null,G.wI,C.I,null,null,null,null,null,null,null)
 D.ek8=new A.H("Entre na sua conta",null,G.wI,C.I,null,null,null,null,null,null,null)
 D.emv=new A.H("Login no computador",null,R.cK,null,null,null,null,null,null,null,null)
-D.eoP=new A.H("Fazer login",null,C.bj,null,null,null,null,null,null,null,null)
+D.eoO=new A.H("Fazer login",null,C.bj,null,null,null,null,null,null,null,null)
 D.aAN=new B.GX(0,"verificando")
 D.fqx=new B.GX(1,"pronta")
 D.fqy=new B.GX(2,"confirmando")
@@ -608,4 +608,4 @@ D.fqz=new B.GX(3,"feita")
 D.aAO=new B.GX(4,"expirada")
 D.JI=new B.GX(5,"erro")
 D.aAP=new B.GX(6,"precisaLogin")})()};
-(a=>{a["VVsrcqxt/EIYY4mZ5R2/UVKc8sI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["6HENdbNQh6XmsP5hC5ZGrEkvLGk="]=a.current})($__dart_deferred_initializers__);

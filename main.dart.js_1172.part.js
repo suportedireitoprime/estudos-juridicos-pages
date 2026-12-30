@@ -1409,7 +1409,7 @@ AZ=c[746]
 B_=c[350]
 B0=c[340]
 C.Su.prototype={
-A(d){var w,v,u,t,s,r=null,q=x.p,p=A.a([A.dR(A.q(16),new AO.jk(1.6,new A.aK(B.Q,r,B.bK,B.u,A.a([D.b2S,A.aR(A.r0(B.v,A.dY("assets/images/radar/radar-leis.webp",B.v,r,r,r,r,r,!1,B.b5,B.cT,!1,r,r,r,r,r),0.92,0.78),r,r,r),D.b2X,A.b9(16,A.w(A.a([A.u(r,D.dOx,B.h,r,r,new A.r(B.o,r,r,A.q(6),r,r,B.l),r,r,r,r,B.fu,r,r,r),B.L,D.eqD],q),B.n,r,B.d,B.e,0,B.j),r,r,16,16,r,r)],q),r),r),B.a1,r),B.aR,A.d("Acompanha em tempo real os Projetos de Lei e PECs em tramita\xe7\xe3o na C\xe2mara dos Deputados e no Senado Federal que podem alterar artigos e leis vigentes.",r,r,r,r,r,A.ad(r,r,B.a5.j(0.8),r,r,r,r,r,r,r,r,16,r,r,r,r,1.55,!0,r,r,r,r,r,r,r,r),r,r,r),B.aR],q)
+A(d){var w,v,u,t,s,r=null,q=x.p,p=A.a([A.dR(A.q(16),new AO.jk(1.6,new A.aK(B.Q,r,B.bK,B.u,A.a([D.b2S,A.aR(A.r0(B.v,A.dY("assets/images/radar/radar-leis.webp",B.v,r,r,r,r,r,!1,B.b5,B.cT,!1,r,r,r,r,r),0.92,0.78),r,r,r),D.b2X,A.b9(16,A.w(A.a([A.u(r,D.dOx,B.h,r,r,new A.r(B.o,r,r,A.q(6),r,r,B.l),r,r,r,r,B.fu,r,r,r),B.L,D.eqC],q),B.n,r,B.d,B.e,0,B.j),r,r,16,16,r,r)],q),r),r),B.a1,r),B.aR,A.d("Acompanha em tempo real os Projetos de Lei e PECs em tramita\xe7\xe3o na C\xe2mara dos Deputados e no Senado Federal que podem alterar artigos e leis vigentes.",r,r,r,r,r,A.ad(r,r,B.a5.j(0.8),r,r,r,r,r,r,r,r,16,r,r,r,r,1.55,!0,r,r,r,r,r,r,r,r),r,r,r),B.aR],q)
 for(w=0;w<3;++w){v=D.cg9[w]
 u=B.b4.j(0.4)
 t=new A.ao(12,12)
@@ -1513,7 +1513,7 @@ s=A.q(12)
 r=A.ah(B.bg.j(0.35),1)
 q=B.bg.j(0.2)
 p=A.q(8)
-B.c.v(m,A.a([B.Z,A.u(w,A.F(A.a([A.u(w,D.bx1,B.h,w,w,new A.r(q,w,A.ah(B.bg.j(0.3),1),p,w,w,B.l),w,28,w,w,w,w,w,28),B.ag,A.a1(A.w(A.a([D.epD,A.d(d.db,w,1,B.x,w,w,B.iE,w,w,w)],l),B.n,w,B.d,B.e,0,B.j),1),A.u(w,D.ekT,B.h,w,w,new A.r(B.bg,w,w,A.q(6),w,w,B.l),w,w,w,w,B.hc,w,w,w)],l),B.i,w,B.d,B.e,0,w),B.h,w,w,new A.r(w,w,r,s,w,new A.aY(B.a2,B.aE,B.O,t,w,w),B.l),w,w,w,w,B.pc,w,w,w)],l))}m.push(B.Z)
+B.c.v(m,A.a([B.Z,A.u(w,A.F(A.a([A.u(w,D.bx1,B.h,w,w,new A.r(q,w,A.ah(B.bg.j(0.3),1),p,w,w,B.l),w,28,w,w,w,w,w,28),B.ag,A.a1(A.w(A.a([D.epC,A.d(d.db,w,1,B.x,w,w,B.iE,w,w,w)],l),B.n,w,B.d,B.e,0,B.j),1),A.u(w,D.ekT,B.h,w,w,new A.r(B.bg,w,w,A.q(6),w,w,B.l),w,w,w,w,B.hc,w,w,w)],l),B.i,w,B.d,B.e,0,w),B.h,w,w,new A.r(w,w,r,s,w,new A.aY(B.a2,B.aE,B.O,t,w,w),B.l),w,w,w,w,B.pc,w,w,w)],l))}m.push(B.Z)
 m.push(A.d(d.w,w,3,B.x,w,w,A.ad(w,w,B.a5.j(0.9),w,w,w,w,w,w,w,w,13,w,w,w,w,1.5,!0,w,w,w,w,w,w,w,w),w,w,w))
 m.push(B.z)
 t=B.f.j(0.05)
@@ -1535,7 +1535,7 @@ h=A.a([],k)
 if(o.w){j=B.y.j(0.8)
 i=A.q(16)
 g=A.ah(B.bU.j(0.3),1)
-B.c.v(h,A.a([A.u(n,A.w(A.a([D.dOQ,B.L,D.erL,B.L,D.eiK,B.Z,D.dP2],k),B.n,n,B.d,B.e,0,B.j),B.h,n,n,new A.r(j,n,g,i,n,n,B.l),n,n,n,n,B.ad,n,n,n),B.z],k))}h.push(A.F(A.a([A.a1(o.ahf("C\xe2mara",J.bK(o.d,new C.dCj()).gD(0),B.ph,B.cO),1),B.N,A.a1(o.ahf("Senado",J.bK(o.d,new C.dCu()).gD(0),B.fw,F.bF),1),B.N,A.a1(o.ahf("Altera Leis",J.bK(o.d,new C.dCw()).gD(0),B.di,B.bg),1)],k),B.i,n,B.d,B.e,0,n))
+B.c.v(h,A.a([A.u(n,A.w(A.a([D.dOQ,B.L,D.erK,B.L,D.eiK,B.Z,D.dP2],k),B.n,n,B.d,B.e,0,B.j),B.h,n,n,new A.r(j,n,g,i,n,n,B.l),n,n,n,n,B.ad,n,n,n),B.z],k))}h.push(A.F(A.a([A.a1(o.ahf("C\xe2mara",J.bK(o.d,new C.dCj()).gD(0),B.ph,B.cO),1),B.N,A.a1(o.ahf("Senado",J.bK(o.d,new C.dCu()).gD(0),B.fw,F.bF),1),B.N,A.a1(o.ahf("Altera Leis",J.bK(o.d,new C.dCw()).gD(0),B.di,B.bg),1)],k),B.i,n,B.d,B.e,0,n))
 h.push(B.z)
 h.push(new C.WF("Buscar por n\xfamero (ex: PL 5539), parlamentar, c\xf3digo, estatuto...",new C.dCx(o),o.ay,44,n))
 h.push(B.z)
@@ -1627,7 +1627,7 @@ k=A.q(12)
 j=A.ah(B.bg.j(0.3),1)
 i=p.db
 if(i.length===0)i="legisla\xe7\xe3o em vigor"
-B.c.v(w,A.a([A.u(q,A.F(A.a([D.bum,B.V,A.a1(A.w(A.a([D.eqF,B.aa,A.d("Este projeto altera ou revoga dispositivos de: "+i+". Se aprovado pelo Congresso e sancionado, modificar\xe1 o texto da lei.",q,q,q,q,q,A.ad(q,q,B.c_.j(0.9),q,q,q,q,q,q,q,q,13,q,q,q,q,1.45,!0,q,q,q,q,q,q,q,q),q,q,q)],v),B.n,q,B.d,B.e,0,B.j),1)],v),B.n,q,B.d,B.e,0,q),B.h,q,q,new A.r(l,q,j,k,q,q,B.l),q,q,q,q,B.b9,q,q,q),B.J],v))}w.push(D.emO)
+B.c.v(w,A.a([A.u(q,A.F(A.a([D.bum,B.V,A.a1(A.w(A.a([D.eqE,B.aa,A.d("Este projeto altera ou revoga dispositivos de: "+i+". Se aprovado pelo Congresso e sancionado, modificar\xe1 o texto da lei.",q,q,q,q,q,A.ad(q,q,B.c_.j(0.9),q,q,q,q,q,q,q,q,13,q,q,q,q,1.45,!0,q,q,q,q,q,q,q,q),q,q,q)],v),B.n,q,B.d,B.e,0,B.j),1)],v),B.n,q,B.d,B.e,0,q),B.h,q,q,new A.r(l,q,j,k,q,q,B.l),q,q,q,q,B.b9,q,q,q),B.J],v))}w.push(D.emO)
 w.push(B.ai)
 l=B.b4.j(0.3)
 k=A.q(12)
@@ -1734,7 +1734,7 @@ u.push(A.d(this.c,w,w,w,w,w,I.hM,B.I,w,w))
 return A.dn(new A.B(AB.jv,A.w(u,B.i,w,B.d,B.e,0,B.j),w),w,B.E,w,w,w,w,!1,B.C)}}
 C.ahq.prototype={
 A(d){var w=null
-return new A.bM(B.a2,w,w,A.n5(B.a50,w,D.erv,this.c,A.hE(w,w,w,w,w,w,w,w,w,w,w,B.o,w,w,w,G.auF,w,B.W,w,w,w,w,w,w,w,w)),w)}}
+return new A.bM(B.a2,w,w,A.n5(B.a50,w,D.eru,this.c,A.hE(w,w,w,w,w,w,w,w,w,w,w,B.o,w,w,w,G.auF,w,B.W,w,w,w,w,w,w,w,w)),w)}}
 C.ta.prototype={}
 C.azi.prototype={}
 C.w7.prototype={}
@@ -2174,7 +2174,7 @@ j=A.a([D.efY,B.L,A.d(j.length===0?"Sem ementa dispon\xedvel.":j,l,l,l,l,l,D.e9s,
 u=k.e
 if(u.length!==0)B.c.v(j,A.a([B.L,A.d(u,l,l,l,l,l,A.ad(l,l,B.a6.j(0.8),l,l,l,l,l,l,l,l,13,l,l,l,l,1.6,!0,l,l,l,l,l,l,l,l),l,l,l)],w))
 j=A.w(j,B.n,l,B.d,B.e,0,B.j)
-u=A.a([D.epY,B.Z],w)
+u=A.a([D.epX,B.Z],w)
 t=k.f
 s=k.r
 r=k.w
@@ -2479,7 +2479,7 @@ if(i.d===0){w=i.e?B.o:B.b4
 w=Ak.e6i(w,D.bt4,B.f,new C.cbS(i),"Modo Foco")}else w=h
 g=g.d
 v=x.p
-u=A.aR(A.w(A.a([A.dY("assets/images/brasao-republica.webp",B.v,h,h,h,h,new C.cbT(),!1,B.b5,h,!1,64,h,h,h,64),B.z,D.ekK,D.epc,D.erI],v),B.i,h,B.d,B.e,0,B.j),h,h,h)
+u=A.aR(A.w(A.a([A.dY("assets/images/brasao-republica.webp",B.v,h,h,h,h,new C.cbT(),!1,B.b5,h,!1,64,h,h,h,64),B.z,D.ekK,D.epb,D.erH],v),B.i,h,B.d,B.e,0,B.j),h,h,h)
 t=B.b4.j(0.6)
 s=A.q(12)
 r=A.a([],v)
@@ -3430,13 +3430,13 @@ D.yo=new A.P(16,12,16,112)
 D.b78=new A.P(16,24,16,112)
 D.a1u=new A.P(20,0,0,16)
 D.b88=new A.P(20,20,12,16)
-D.eqh=new A.H("Ver texto oficial",null,H.hn,null,null,null,null,null,null,null,null)
+D.eqg=new A.H("Ver texto oficial",null,H.hn,null,null,null,null,null,null,null,null)
 D.el8=new A.H("Planalto.gov.br",null,E.be,null,null,null,null,null,null,null,null)
-D.c87=w([D.eqh,D.el8],x.p)
+D.c87=w([D.eqg,D.el8],x.p)
 D.b_O=new A.eb(B.C,B.d,B.e,B.n,null,B.j,null,0,D.c87,null)
 D.baC=new A.aN(1,B.P,D.b_O,null)
-D.eph=new A.H("Despesas Detalhadas",null,H.hn,null,null,null,null,null,null,null,null)
-D.bbn=new A.aN(1,B.P,D.eph,null)
+D.epg=new A.H("Despesas Detalhadas",null,H.hn,null,null,null,null,null,null,null,null)
+D.bbn=new A.aN(1,B.P,D.epg,null)
 D.eif=new A.H("Despesas Recentes",null,H.hn,null,null,null,null,null,null,null,null)
 D.bbt=new A.aN(1,B.P,D.eif,null)
 D.a3k=new A.ai(58513,"MaterialIcons",!1)
@@ -3506,9 +3506,9 @@ D.clE=w([D.dA5,D.dC4],A.G("o<+(p,c)>"))
 D.aak=w(["PL","PLP","PEC"],x.s)
 D.buZ=new A.a7(Y.lr,40,B.o,null,null,null)
 D.ax1=new A.t(!0,B.o,null,null,null,null,14,B.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.epi=new A.H("Gerando explica\xe7\xe3o com IA\u2026",null,D.ax1,null,null,null,null,null,null,null,null)
+D.eph=new A.H("Gerando explica\xe7\xe3o com IA\u2026",null,D.ax1,null,null,null,null,null,null,null,null)
 D.ei0=new A.H("Estamos analisando o texto oficial e escrevendo uma explica\xe7\xe3o did\xe1tica. Isso pode levar alguns segundos.",null,E.be,B.I,null,null,null,null,null,null,null)
-D.cCY=w([D.buZ,B.J,D.epi,B.L,D.ei0],x.p)
+D.cCY=w([D.buZ,B.J,D.eph,B.L,D.ei0],x.p)
 D.b_p=new A.eb(B.C,B.d,B.e,B.i,null,B.j,null,0,D.cCY,null)
 D.aRY=new A.cZ(B.v,null,null,D.b_p,null)
 D.cp5=w([Az.Ai,D.aRY],x.p)
@@ -3558,8 +3558,8 @@ D.bcU=new A.bR(1,B.ap,D.eiW,null)
 D.a5i=new A.a7(B.kN,20,null,null,null,null)
 D.ckl=w([D.bAB,B.N,D.bcU,B.N,D.a5i],x.p)
 D.dOB=new A.dl(B.a9,B.aq,B.e,B.i,null,B.j,null,0,D.ckl,null)
-D.ep7=new A.H("Gastos por M\xeas",null,H.hn,null,null,null,null,null,null,null,null)
-D.cpP=w([D.a4m,B.N,D.ep7],x.p)
+D.ep6=new A.H("Gastos por M\xeas",null,H.hn,null,null,null,null,null,null,null,null)
+D.cpP=w([D.a4m,B.N,D.ep6],x.p)
 D.dOK=new A.dl(B.a9,B.d,B.e,B.i,null,B.j,null,0,D.cpP,null)
 D.em1=new A.H("Abrir Radar 360",null,B.dp,null,null,null,null,null,null,null,null)
 D.cQr=w([D.em1,B.N,D.a5i],x.p)
@@ -3570,8 +3570,8 @@ D.cFj=w([D.bAa,B.N,D.eio],x.p)
 D.dOQ=new A.dl(B.a9,B.d,B.e,B.i,null,B.j,null,0,D.cFj,null)
 D.byX=new A.a7(Y.lr,14,B.bU,null,null,null)
 D.eaH=new A.t(!0,B.bU,null,null,null,null,11,B.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.epT=new A.H("Dados oficiais sincronizados em tempo real com a C\xe2mara e o Senado",null,D.eaH,null,null,null,null,null,null,null,null)
-D.bab=new A.aN(1,B.P,D.epT,null)
+D.epS=new A.H("Dados oficiais sincronizados em tempo real com a C\xe2mara e o Senado",null,D.eaH,null,null,null,null,null,null,null,null)
+D.bab=new A.aN(1,B.P,D.epS,null)
 D.ckt=w([D.byX,B.aW,D.bab],x.p)
 D.dP2=new A.dl(B.a9,B.d,B.e,B.i,null,B.j,null,0,D.ckt,null)
 D.eny=new A.H("Buscando novas leis no Planalto...",null,null,null,null,null,null,null,null,null,null)
@@ -3580,8 +3580,8 @@ D.eut=new A.H("Explica\xe7\xe3o gerada com sucesso via OmniRoute!",null,null,nul
 D.dWn=new A.eu(D.eut,null,null,null,null,null,null,null,null,null,null,null,null,B.ab,!1,null,null,null,B.u,null)
 D.enq=new A.H("N\xe3o foi poss\xedvel sincronizar os dados do Congresso.",null,null,null,null,null,null,null,null,null,null)
 D.dWB=new A.eu(D.enq,null,null,null,null,null,null,null,null,null,null,null,null,B.ab,!1,null,null,null,B.u,null)
-D.eoU=new A.H("Radar 360 atualizado com sucesso!",null,null,null,null,null,null,null,null,null,null)
-D.dWJ=new A.eu(D.eoU,null,null,null,null,null,null,null,null,null,null,null,null,B.ab,!1,null,null,null,B.u,null)
+D.eoT=new A.H("Radar 360 atualizado com sucesso!",null,null,null,null,null,null,null,null,null,null)
+D.dWJ=new A.eu(D.eoT,null,null,null,null,null,null,null,null,null,null,null,null,B.ab,!1,null,null,null,B.u,null)
 D.dY1=new C.qo("Em tramita\xe7\xe3o",B.bg,null,!1,null)
 D.dYB=new C.Gh(null)
 D.dYD=new C.Gi(null)
@@ -3633,17 +3633,17 @@ D.eaS=new A.t(!0,A2.nd,null,null,null,null,11,B.T,null,0.8,null,null,null,null,n
 D.en6=new A.H("LEGISLA\xc7\xc3O AFETADA",null,D.eaS,null,null,null,null,null,null,null,null)
 D.enH=new A.H("Gerar explica\xe7\xe3o",null,null,null,null,null,null,null,null,null,null)
 D.e0e=new A.t(!0,D.LT,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.epc=new A.H("Casa Civil",null,D.e0e,null,null,null,null,null,null,null,null)
+D.epb=new A.H("Casa Civil",null,D.e0e,null,null,null,null,null,null,null,null)
 D.e2s=new A.t(!0,B.bg,null,null,null,null,9.5,B.T,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.epD=new A.H("ALTERA LEGISLA\xc7\xc3O:",null,D.e2s,null,null,null,null,null,null,null,null)
-D.epY=new A.H("SITUA\xc7\xc3O",null,D.V3,null,null,null,null,null,null,null,null)
+D.epC=new A.H("ALTERA LEGISLA\xc7\xc3O:",null,D.e2s,null,null,null,null,null,null,null,null)
+D.epX=new A.H("SITUA\xc7\xc3O",null,D.V3,null,null,null,null,null,null,null,null)
 D.eb6=new A.t(!0,B.f,null,null,null,null,28,B.d5,null,null,null,null,1.15,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eqD=new A.H("Radar 360",null,D.eb6,null,null,null,null,null,null,null,null)
+D.eqC=new A.H("Radar 360",null,D.eb6,null,null,null,null,null,null,null,null)
 D.ebZ=new A.t(!0,Q.li,null,null,null,null,12,B.T,null,0.6,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eqF=new A.H("IMPACTO LEGISLATIVO DIRETO",null,D.ebZ,null,null,null,null,null,null,null,null)
-D.erv=new A.H("Voltar",null,B.ts,null,null,null,null,null,null,null,null)
-D.erI=new A.H("Subchefia para Assuntos Jur\xeddicos",null,B_.hl,null,null,null,null,null,null,null,null)
-D.erL=new A.H("O Radar 360 acompanha em tempo real as proposi\xe7\xf5es legislativas (PL, PLP, PEC) em tramita\xe7\xe3o na C\xe2mara dos Deputados e no Senado Federal.",null,O.IR,null,null,null,null,null,null,null,null)
+D.eqE=new A.H("IMPACTO LEGISLATIVO DIRETO",null,D.ebZ,null,null,null,null,null,null,null,null)
+D.eru=new A.H("Voltar",null,B.ts,null,null,null,null,null,null,null,null)
+D.erH=new A.H("Subchefia para Assuntos Jur\xeddicos",null,B_.hl,null,null,null,null,null,null,null,null)
+D.erK=new A.H("O Radar 360 acompanha em tempo real as proposi\xe7\xf5es legislativas (PL, PLP, PEC) em tramita\xe7\xe3o na C\xe2mara dos Deputados e no Senado Federal.",null,O.IR,null,null,null,null,null,null,null,null)
 D.e9C=new A.t(!0,B.a6,null,null,null,null,10,null,null,0.6,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.esr=new A.H("TOTAL GASTO",null,D.e9C,null,null,null,null,null,null,null,null)
 D.esN=new A.H("Ver inteiro teor",null,AV.iF,null,null,null,null,null,null,null,null)
@@ -3661,4 +3661,4 @@ D.fmz=new C.x4("Votos n\xe3o dispon\xedveis para esta vota\xe7\xe3o.",null,null)
 D.fmA=new C.x4("Nenhuma proposi\xe7\xe3o encontrada.",null,null)})();(function staticFields(){$.e9L=null
 $.e9M=null
 $.b56=null})()};
-(a=>{a["IEhwo4HJTERcmzIenHndickIlyI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Kv8sGmyx1WRycAnaNLDyipRSyj4="]=a.current})($__dart_deferred_initializers__);

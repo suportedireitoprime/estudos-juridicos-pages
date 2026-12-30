@@ -617,7 +617,7 @@ if(n)B.c.v(u,A.a([A.cN(0,new A.c9(new A.r(q,q,q,q,q,new A.aY(B.aQ,B.aY,B.O,A.a([
 if(f!=null){t=B.d_.j(0.9)
 s=A.ah(B.c4.j(0.4),1)
 r=A.q(999)
-u.push(A.b9(q,A.u(B.v,A.d(A.n(f),q,q,q,q,q,D.ed7,q,q,q),B.h,q,D.aJ2,new A.r(t,q,s,r,q,q,B.l),q,q,q,q,B.hc,q,q,q),q,q,10,q,10,q))}if(this.e.k(0,A.n(d.a)))u.push(A.b9(q,A.u(q,D.eoZ,B.h,q,q,new A.r(B.o,q,q,A.q(999),q,q,B.l),q,q,q,q,B.hc,q,q,q),q,q,q,10,10,q))
+u.push(A.b9(q,A.u(B.v,A.d(A.n(f),q,q,q,q,q,D.ed7,q,q,q),B.h,q,D.aJ2,new A.r(t,q,s,r,q,q,B.l),q,q,q,q,B.hc,q,q,q),q,q,10,q,10,q))}if(this.e.k(0,A.n(d.a)))u.push(A.b9(q,A.u(q,D.eoY,B.h,q,q,new A.r(B.o,q,q,A.q(999),q,q,B.l),q,q,q,q,B.hc,q,q,q),q,q,q,10,10,q))
 t=A.a([],v)
 if(p.length!==0)t.push(A.d(p.toUpperCase(),q,1,B.x,q,q,A.ad(q,q,o.f,q,q,q,q,q,q,q,q,10,q,q,B.T,q,q,!0,q,1.2,q,q,q,q,q,q),q,q,q))
 t.push(B.ai)
@@ -969,7 +969,7 @@ w=A.ae(t,B.Y,w).w
 t=A.q(6)
 o=A.a([new A.bu(0,B.am,B.D.j(0.55),B.rZ,24)],o)
 s=x.p
-return new A.fz(r.gaf8(),new A.aK(B.Q,q,B.bK,B.u,A.a([new X.a7X(D.b9E,new A.ol(y.h,B.b3,B.v,v,B.b5,q,q,q,q),q),D.b2J,A.dn(A.w(A.a([u,new A.aa(q,w.a.b*0.24,q,q),A.lF(B.v,-0.012,A.u(q,A.w(A.a([D.en_,B.z,p.$2(0,A.d(r.a.c.b,q,q,q,q,q,D.e1i,q,q,q)),B.a7,p.$2(1,A.d(r.a.c.c,q,q,q,q,q,D.e4o,q,q,q)),B.bz,D.dOs,B.Z,D.erD],s),B.n,q,B.d,B.e,0,B.j),B.h,q,q,new A.r(q,q,q,t,o,D.a5S,B.l),q,q,q,q,D.b8q,q,q,1/0),q)],s),B.n,q,B.d,B.e,0,B.j),q,B.E,q,D.b8g,B.m2,q,!1,B.C)],s),q),q,x.S)},
+return new A.fz(r.gaf8(),new A.aK(B.Q,q,B.bK,B.u,A.a([new X.a7X(D.b9E,new A.ol(y.h,B.b3,B.v,v,B.b5,q,q,q,q),q),D.b2J,A.dn(A.w(A.a([u,new A.aa(q,w.a.b*0.24,q,q),A.lF(B.v,-0.012,A.u(q,A.w(A.a([D.en_,B.z,p.$2(0,A.d(r.a.c.b,q,q,q,q,q,D.e1i,q,q,q)),B.a7,p.$2(1,A.d(r.a.c.c,q,q,q,q,q,D.e4o,q,q,q)),B.bz,D.dOs,B.Z,D.erC],s),B.n,q,B.d,B.e,0,B.j),B.h,q,q,new A.r(q,q,q,t,o,D.a5S,B.l),q,q,q,q,D.b8q,q,q,1/0),q)],s),B.n,q,B.d,B.e,0,B.j),q,B.E,q,D.b8g,B.m2,q,!1,B.C)],s),q),q,x.S)},
 bUI(){var w,v,u,t,s,r,q,p=this,o=null
 if(A.n(p.a.c.a)==="blog-casos-01-suzane-von-richthofen")w=p.bUJ()
 else{w=x.p
@@ -2158,10 +2158,10 @@ D.cA3=w(["Seus direitos","Direitos e Justi\xe7a"],x.s)
 D.evE=new C.Md("direitos-e-justica","Direitos e Justi\xe7a","Seus direitos explicados com exemplos da vida real",B.cn,B.ea,Ae.li,D.cA3)
 D.af9=w([D.evF,D.evD,D.az0,D.evC,D.evE],A.G("o<Md>"))
 D.b8D=new A.P(24,16,24,16)
-D.epp=new A.H("Nenhum artigo publicado na base agora.",null,B.bQ,null,null,null,null,null,null,null,null)
-D.dl0=new A.B(D.b8D,D.epp,null)
-D.eqW=new A.H("Nenhum coment\xe1rio seu ainda. Escreva o primeiro.",null,B.j8,null,null,null,null,null,null,null,null)
-D.dlZ=new A.B(B.ye,D.eqW,null)
+D.epo=new A.H("Nenhum artigo publicado na base agora.",null,B.bQ,null,null,null,null,null,null,null,null)
+D.dl0=new A.B(D.b8D,D.epo,null)
+D.eqV=new A.H("Nenhum coment\xe1rio seu ainda. Escreva o primeiro.",null,B.j8,null,null,null,null,null,null,null,null)
+D.dlZ=new A.B(B.ye,D.eqV,null)
 D.aN2=new A.pL(!1,!1,B.bU,!0,90,!0,!0,null)
 D.dyB=new A.dA(0,0,0,0,null,null,D.aN2,null)
 D.fbi=new C.aL7(null)
@@ -2218,10 +2218,10 @@ D.e2h=new A.t(!0,B.f_,null,null,null,null,10.5,B.T,null,1.5,null,null,null,null,
 D.en_=new A.H("PROCESSO \xb7 J\xdaRI \xb7 MEM\xd3RIA DAS V\xcdTIMAS",null,D.e2h,null,null,null,null,null,null,null,null)
 D.e3d=new A.t(!0,B.f,null,"PlusJakartaSans",null,null,11,B.T,null,1.6,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.enm=new A.H("CASO REAL",null,D.e3d,null,null,null,null,null,null,null,null)
-D.eoZ=new A.H("Lido",null,V.Vl,null,null,null,null,null,null,null,null)
+D.eoY=new A.H("Lido",null,V.Vl,null,null,null,null,null,null,null,null)
 D.aWl=new A.E(1,0.4196078431372549,0.36470588235294116,0.2627450980392157,B.p)
 D.e11=new A.t(!0,D.aWl,null,null,null,null,11,null,B.bG,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.erD=new A.H("Foto real: Suzane escoltada. Fonte: Murderpedia.",null,D.e11,null,null,null,null,null,null,null,null)
+D.erC=new A.H("Foto real: Suzane escoltada. Fonte: Murderpedia.",null,D.e11,null,null,null,null,null,null,null,null)
 D.esE=new A.H("Coment\xe1rios",null,D.awQ,null,null,null,null,null,null,null,null)
 D.fbE=new A.z("enviar-comentario-blog",x.O)
 D.fcJ=new A.z("leitor-blog-por-telas",x.O)
@@ -2247,4 +2247,4 @@ w($,"fjT","eex",()=>{var v,u,t=A.a([],x.k)
 for(v=0;v<5;++v){u=D.acd[v]
 t.push(C.eT_(u.a,u.b,u.c,y.i,"Senado Federal","4",u.e))}return t})
 w($,"fhi","ezw",()=>A.V("\\[([^\\]]*)\\]\\((https?://[^)\\s]+)\\)|\\*\\*([^*]+)\\*\\*|__([^_]+)__|~~([^~\\n]+)~~|\\*([^*\\n]+)\\*|`([^`\\n]+)`|(https?://[^\\s)]+)",!0,!1,!1,!1))})()};
-(a=>{a["qZe+47WpblAxDQbr0ieFBrC3T88="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["vVQznclpPMVy7gSJ8ubPc01tcjU="]=a.current})($__dart_deferred_initializers__);

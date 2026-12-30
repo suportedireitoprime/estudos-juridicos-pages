@@ -1113,11 +1113,11 @@ A.fqt=new D.m6("Tutoriais, quando precisar","Esqueceu onde fica algo? Volte aqui
 A.zq=w([A.fqw,A.fqo,A.fqs,A.fqk,A.fqj,A.fql,A.fqu,A.fqt],x.x)
 A.a5b=new B.a7(C.du,32,C.f,null,null,null)
 A.aSm=new I.un(A.a5b,C.ao,null,null,27,null)
-A.er5=new B.H("Vade Mecum completo",null,E.V4,null,null,null,null,null,null,null,null)
+A.er4=new B.H("Vade Mecum completo",null,E.V4,null,null,null,null,null,null,null,null)
 A.aVP=new B.E(1,0.8392156862745098,0.8941176470588236,0.9607843137254902,C.p)
 A.awB=new B.t(!0,A.aVP,null,null,null,null,13,null,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.eqG=new B.H("9 cap\xedtulos toc\xe1veis, 1 min 49: pesquisar lei e artigo, grifar, favoritar, compartilhar, Lei Seca com transcri\xe7\xe3o e mais.",null,A.awB,null,null,null,null,null,null,null,null)
-A.cWw=w([A.er5,C.aa,A.eqG],x.p)
+A.eqF=new B.H("9 cap\xedtulos toc\xe1veis, 1 min 49: pesquisar lei e artigo, grifar, favoritar, compartilhar, Lei Seca com transcri\xe7\xe3o e mais.",null,A.awB,null,null,null,null,null,null,null,null)
+A.cWw=w([A.er4,C.aa,A.eqF],x.p)
 A.b02=new B.eb(C.C,C.d,C.e,C.n,null,C.j,null,0,A.cWw,null)
 A.bb5=new B.aN(1,C.P,A.b02,null)
 A.cGz=w([A.aSm,C.cd,A.bb5,H.Pi],x.p)
@@ -1170,4 +1170,4 @@ A.fkI=new B.z("tutoriais-titulo-segunda-linha",x.O)
 A.flZ=new B.z("tutorial-vade-mecum-capa",x.O)
 A.fks=new B.z("tutoriais-painel-azul",x.O)
 A.ftu=new D.aV9(A.fks)})()};
-(a=>{a["8m5COMK6u+MSCtj+KMUrDf8razk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["EH/JaXFhJnnfMqb+cjZh8FInHBY="]=a.current})($__dart_deferred_initializers__);

@@ -1646,7 +1646,7 @@ q=q?C.f:C.a6
 d.push(new A.aN(1,C.P,A.aG(!1,new A.aC(r,r,r,r),!0,A.u(l,A.F(A.a([n,C.aW,A.d(t.b,l,l,l,l,l,new A.t(!0,q,l,l,l,l,12,C.q,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l),l,l,l)],i),C.i,l,C.aq,C.e,0,l),C.h,l,l,new A.r(p,l,l,new A.aC(o,o,o,o),l,l,C.l),l,l,l,l,AG.k6,l,l,l),l,!0,l,l,l,l,l,l,l,l,l,l,l,new B.cmN(u,m),l,l,l,l,l,l,l),l))}g=A.u(l,A.F(d,C.i,l,C.d,C.e,0,l),C.h,l,l,new A.r(g,l,e,f,l,l,C.l),l,l,l,l,C.f3,l,l,l)
 return new A.aa(l,k.a.b*0.9,A.w(A.a([j,new A.B(D.b8i,h,l),A8.k4,new A.B(A2.a1z,g,l),A.a1(m.d?m.bcx():m.bcC(),1),A.u(l,new A.aa(1/0,44,A.cM(D.efD,l,new B.cmO(a0),A.c_(C.o,l,l,l,l,C.f,l,l,l,l,new A.bi(A.q(16),C.A),l,l,l)),l),C.h,l,l,Ao.oE,l,l,l,l,C.ad,l,l,l)],i),C.i,l,C.d,C.e,0,C.j),l)},
 bcC(){var x,w,v,u,t,s,r,q,p,o,n,m=this,l=null
-if(m.gkM().length===0)return A.aR(A.w(A.a([A.am(C.aV,C.f.j(0.3),l,l,l,40),C.L,D.eqe,C.L,At.dd(D.bBb,l,D.ehw,new B.cmB(m),A.c_(C.o.j(0.2),l,l,l,l,C.bV,l,l,l,l,l,l,l,l))],y.p),C.i,l,C.d,C.F,0,C.j),l,l,l)
+if(m.gkM().length===0)return A.aR(A.w(A.a([A.am(C.aV,C.f.j(0.3),l,l,l,40),C.L,D.eqd,C.L,At.dd(D.bBb,l,D.ehw,new B.cmB(m),A.c_(C.o.j(0.2),l,l,l,l,C.bV,l,l,l,l,l,l,l,l))],y.p),C.i,l,C.d,C.F,0,C.j),l,l,l)
 x=y.p
 w=A.a([],x)
 for(v=0;v<m.gkM().length;v=r){u=C.f.j(0.04)
@@ -3599,8 +3599,8 @@ D.b5k=new A.eY(8,0,4,6)
 D.b5H=new A.P(0,52,0,0)
 D.b8i=new A.P(20,8,20,12)
 D.ehQ=new A.H("Organizar Minhas Leis",null,A3.lQ,null,null,null,null,null,null,null,null)
-D.eo2=new A.H("Reordene suas leis ou acrescente novas \xe0 sua lista",null,H.be,null,null,null,null,null,null,null,null)
-D.cJR=x([D.ehQ,C.aN,D.eo2],y.p)
+D.eo1=new A.H("Reordene suas leis ou acrescente novas \xe0 sua lista",null,H.be,null,null,null,null,null,null,null,null)
+D.cJR=x([D.ehQ,C.aN,D.eo1],y.p)
 D.b_X=new A.eb(C.C,C.d,C.e,C.n,null,C.j,null,0,D.cJR,null)
 D.bbr=new A.aN(1,C.P,D.b_X,null)
 D.dVC=new A.aa(null,38,null,null)
@@ -3650,8 +3650,8 @@ D.cSP=x([D.btb,C.aW,D.ev4],y.p)
 D.dOG=new A.dl(C.a9,C.d,C.F,C.i,null,C.j,null,0,D.cSP,null)
 D.bqs=new A.ai(58435,"MaterialIcons",!1)
 D.bAC=new A.a7(D.bqs,14,C.b8,null,null,null)
-D.erN=new A.H("Abrir lei completa",null,C.q3,null,null,null,null,null,null,null,null)
-D.cnX=x([D.bAC,C.aW,D.erN],y.p)
+D.erM=new A.H("Abrir lei completa",null,C.q3,null,null,null,null,null,null,null,null)
+D.cnX=x([D.bAC,C.aW,D.erM],y.p)
 D.dOW=new A.dl(C.a9,C.d,C.F,C.i,null,C.j,null,0,D.cnX,null)
 D.dU7=new A.al(328,270)
 D.dU8=new A.al(330,270)
@@ -3668,7 +3668,7 @@ D.e9A=new A.t(!0,null,null,"PlusJakartaSans",null,null,20,C.al,null,0.4,null,nul
 D.efD=new A.H("Concluir",null,C.kl,null,null,null,null,null,null,null,null)
 D.ehw=new A.H("Acrescentar leis",null,null,null,null,null,null,null,null,null,null)
 D.ejX=new A.H("Novo aviso",null,A3.lQ,null,null,null,null,null,null,null,null)
-D.eqe=new A.H("Nenhuma lei na sua lista ainda.",null,A0.hM,null,null,null,null,null,null,null,null)
+D.eqd=new A.H("Nenhuma lei na sua lista ainda.",null,A0.hM,null,null,null,null,null,null,null,null)
 D.fmn=new B.CM("Voc\xea ainda n\xe3o favoritou nenhuma jurisprud\xeancia. Toque no cora\xe7\xe3o dentro de uma decis\xe3o para salv\xe1-la aqui.",null,!0,null)
 D.fmo=new B.CM("Nenhum aviso agendado.","Crie lembretes para provas, tarefas e prazos.",!1,null)
 D.fmp=new B.CM("Voc\xea ainda n\xe3o favoritou nenhum artigo.","Toque no cora\xe7\xe3o em qualquer artigo para salv\xe1-lo aqui.",!1,null)
@@ -3679,4 +3679,4 @@ D.fmt=new B.CM("Voc\xea ainda n\xe3o salvou nenhuma lei.","Toque no cora\xe7\xe3
 D.fmR=new A.cm(C.bb,A.G("cm<hS>"))})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"fhz","ee8",()=>L.a05(0.1,C.js))
 x($,"fhA","ee9",()=>L.a05(0.24,C.jt))})()};
-(a=>{a["2pPrGiwJGkhQ/aL1uu6QU+UtYJU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["n5QZHmwFX2OqghIwRJ0VUrAP8C4="]=a.current})($__dart_deferred_initializers__);

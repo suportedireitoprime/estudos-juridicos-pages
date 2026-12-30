@@ -90,9 +90,9 @@ C.bbP=new B.aN(1,A.P,C.em9,null)
 C.a3g=new B.ai(58214,"MaterialIcons",!1)
 C.bAu=new B.a7(A.rn,20,A.o,null,null,null)
 C.e7H=new B.t(!0,F.Mg,null,null,null,null,12,A.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.eq6=new B.H("Abrir www.direitoprime.com.br",null,C.e7H,null,null,null,null,null,null,null,null)
+C.eq5=new B.H("Abrir www.direitoprime.com.br",null,C.e7H,null,null,null,null,null,null,null,null)
 C.bzd=new B.a7(H.hA,14,F.Mg,null,null,null)
-C.c8p=x([C.eq6,A.aW,C.bzd],y.e)
+C.c8p=x([C.eq5,A.aW,C.bzd],y.e)
 C.dNZ=new B.dl(A.a9,A.d,A.F,A.i,null,A.j,null,0,C.c8p,null)
 C.dlP=new B.B(A.yf,C.dNZ,null)
 C.bu4=new B.a7(C.a3g,14,A.o,null,null,null)
@@ -101,8 +101,8 @@ C.ek9=new B.H("ACESSE PELO NAVEGADOR DO COMPUTADOR",null,C.e7q,A.I,null,null,nul
 C.bd3=new B.bR(1,A.ap,C.ek9,null)
 C.crs=x([C.bu4,A.aW,C.bd3],y.e)
 C.dOT=new B.dl(A.a9,A.d,A.F,A.i,null,A.j,null,0,C.crs,null)
-C.eqL=new B.H("Endere\xe7o copiado",null,null,null,null,null,null,null,null,null,null)
-C.dWD=new B.eu(C.eqL,null,null,null,null,null,null,null,null,null,null,null,null,A.ab,!1,null,null,null,A.u,null)
+C.eqK=new B.H("Endere\xe7o copiado",null,null,null,null,null,null,null,null,null,null)
+C.dWD=new B.eu(C.eqK,null,null,null,null,null,null,null,null,null,null,null,null,A.ab,!1,null,null,null,A.u,null)
 C.e8T=new B.t(!0,A.nq,null,null,null,null,12,null,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)
 C.ece=new B.t(!0,A.o,null,"PlusJakartaSans",null,null,14,A.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["NTAD9gEKUmbuIFfTTUe7RbpH6vg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["a2JAIwZvjGhGi9C1JT7nqiQilwE="]=a.current})($__dart_deferred_initializers__);

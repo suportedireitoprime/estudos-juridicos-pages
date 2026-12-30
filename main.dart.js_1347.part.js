@@ -91,7 +91,7 @@ else x=B.ae(d,A.Y,x).w.a.a>=640?32:24
 v=y.u
 n=B.a([q.aDx(d,"Destaques",n),A.bp],v)
 if(!q.d){s=B.hf(p,p,p,p,p,p,p,p,p,A.f,p,S.TD,p,p,new B.bi(B.q(14),A.A),A.bo,p,p,p,p)
-n.push(new B.aa(1/0,p,B.fA(H.EO,D.fda,B.d("Mais ferramentas ("+r.length+")",p,p,p,p,p,p,p,p,p),new C.dd3(q),s),p))}else A.c.v(n,B.a([q.aDx(d,"Mais ferramentas",r),A.z,B.n5(D.btv,D.fi9,D.epn,new C.dcW(q),B.hE(p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.iA,p,p,p,p,p,p,p,p,p,p))],v))
+n.push(new B.aa(1/0,p,B.fA(H.EO,D.fda,B.d("Mais ferramentas ("+r.length+")",p,p,p,p,p,p,p,p,p),new C.dd3(q),s),p))}else A.c.v(n,B.a([q.aDx(d,"Mais ferramentas",r),A.z,B.n5(D.btv,D.fi9,D.epm,new C.dcW(q),B.hE(p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.iA,p,p,p,p,p,p,p,p,p,p))],v))
 return B.bC(p,A.M,B.bv(!0,p,B.a([new C.aEO("Ferramentas","Recursos para potencializar seus estudos, tudo num lugar s\xf3.",A.ns,D.bqX,m,p),B.aR(new B.b6(T.BL,new B.B(new B.P(w,24,x,96),B.w(n,A.n,p,A.d,A.e,0,A.j),p),p),p,p,p)],v),p,p,A.W,p,p,A.C,!1),p,p,p)},
 aDx(d,e,f){var x,w,v,u,t,s,r=null,q=B.ae(d,A.Y,y.x).w.a.a
 if(q>=1280)x=4
@@ -237,8 +237,8 @@ D.dYa=new U.zm(null)
 D.dYb=new O.zn("",null)
 D.dYe=new P.zp(null,null)
 D.e6B=new B.t(!0,A.f,null,"PlayfairDisplay",null,null,14,A.q,null,null,null,null,1.25,null,null,null,null,null,null,null,null,null,A.zr,null,null,null)
-D.epn=new B.H("Mostrar menos",null,null,null,null,null,null,null,null,null,null)
+D.epm=new B.H("Mostrar menos",null,null,null,null,null,null,null,null,null,null)
 D.fcp=new B.z("painel-funcao-voltar",y.q)
 D.fda=new B.z("ferramentas-mais-botao",y.q)
 D.fi9=new B.z("ferramentas-menos-botao",y.q)})()};
-(a=>{a["pjjcSN7yP6985oo7e1Psd6oVwcQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["DbW/tq5MqMxm7mMBcpzqSSndxvk="]=a.current})($__dart_deferred_initializers__);

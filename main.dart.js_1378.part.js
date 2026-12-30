@@ -305,7 +305,7 @@ break}t.l(new B.dmx(t,d))
 case 1:return A.k(u,v)}})
 return A.l($async$a3_,v)},
 bMw(){var w,v,u,t,s,r,q,p=this,o=null,n=A.q(20),m=x.p,l=A.a([D.aR9,C.J,D.efn,C.L,D.esB,C.J,A.b5(o,o,o,A.d(p.CW,o,o,o,o,o,O.Vd,o,o,o),!1,o,o,o,o,!1,o,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,C.S,o)],m)
-if(p.z)C.c.v(l,A.a([C.z,D.eoF],m))
+if(p.z)C.c.v(l,A.a([C.z,D.eoE],m))
 l.push(C.J)
 w=p.y?o:new B.dmC(p)
 v=A.c_(C.o,o,o,o,o,o,o,o,C.ye,o,o,o,o,o)
@@ -319,9 +319,9 @@ v=A.a1(A.d3(o,C.t,!1,o,!0,C.u,o,A.d5(),w,o,o,o,o,o,2,D.bCf,C.E,!0,o,o,!0,o,!1,o,
 u=p.cy
 t=A.a([],x.I)
 for(s=x.r,r=0;r<27;++r){q=D.c8J[r]
-t.push(new L.mk(q,A.d(q,o,o,o,o,o,o,o,o,o),C.jh,o,s))}v=A.F(A.a([v,C.ag,new L.IF(t,u,D.eof,o,new B.dmH(p),o,o,8,C.bu,o,o,o,24,!1,!1,48,o,o,!1,C.y,o,o,o,C.jh,o,!0,o,o,!0,o,!1,o,x.k)],m),C.i,o,C.d,C.e,0,o)
+t.push(new L.mk(q,A.d(q,o,o,o,o,o,o,o,o,o),C.jh,o,s))}v=A.F(A.a([v,C.ag,new L.IF(t,u,D.eoe,o,new B.dmH(p),o,o,8,C.bu,o,o,o,24,!1,!1,48,o,o,!1,C.y,o,o,o,C.jh,o,!0,o,o,!0,o,!1,o,x.k)],m),C.i,o,C.d,C.e,0,o)
 w=C.b.p(w.a.a).length===0||p.cy==null?o:new B.dmI(p)
-C.c.v(l,A.a([C.L,D.es_,C.Z,v,C.z,new A.aa(1/0,o,A.cM(D.es0,o,w,A.c_(C.o,o,o,o,o,o,o,o,o,o,o,o,o,o)),o)],m))}return A.b3(!1,C.H,!0,o,new A.B(C.an,A.w(l,C.n,o,C.d,C.e,0,C.j),o),C.h,C.y,0,o,o,new A.bi(n,C.bo),o,o,C.U)},
+C.c.v(l,A.a([C.L,D.erZ,C.Z,v,C.z,new A.aa(1/0,o,A.cM(D.es_,o,w,A.c_(C.o,o,o,o,o,o,o,o,o,o,o,o,o,o)),o)],m))}return A.b3(!1,C.H,!0,o,new A.B(C.an,A.w(l,C.n,o,C.d,C.e,0,C.j),o),C.h,C.y,0,o,o,new A.bi(n,C.bo),o,o,C.U)},
 bmz(){var w,v,u,t,s=this,r=null,q=s.e,p=A.q(18),o=q!=null
 if(o)w="GPS ligado, voc\xea est\xe1 aqui"
 else{w=C.b.p(s.cx.a.a)
@@ -337,14 +337,14 @@ u=s.r
 if(u.length!==0){t=s.w
 o.push(t.length===0?u:u+", "+t)}if(s.f.length===0&&s.r.length===0)o.push("Mostrando do mais perto para o mais longe.")
 o=A.d(C.c.a5(o,"\n"),r,r,r,r,r,C.bQ,r,r,r)
-C.c.v(w,A.a([C.ai,o,C.Z,A.fA(U.iX,r,D.eqo,s.y?r:new B.dmt(s),r)],v))}else w.push(A.dr(D.eqs,r,r,r,new B.dmu(s),r,r))
+C.c.v(w,A.a([C.ai,o,C.Z,A.fA(U.iX,r,D.eqn,s.y?r:new B.dmt(s),r)],v))}else w.push(A.dr(D.eqr,r,r,r,new B.dmu(s),r,r))
 return A.b3(!1,C.H,!0,r,new A.B(C.ad,A.w(w,C.n,r,C.d,C.e,0,C.j),r),C.h,C.y,0,r,r,new A.bi(p,C.bo),r,r,C.U)},
 A(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=this,g=null
 if(!$.HM().a.VM("lugares_perto"))return D.dYi
 w=A.K(x.N,x.u)
 for(v=0;v<20;++v){u=D.chM[v]
 J.be(w.bv(0,u.c,new B.dmQ()),u)}t=I.dK(d)?64:g
-t=A.eT(g,C.M,g,g,g,C.f,g,I.dK(d)?A.f6(g,new B.dmR(d)):g,t,g,D.eqn,g)
+t=A.eT(g,C.M,g,g,g,C.f,g,I.dK(d)?A.f6(g,new B.dmR(d)):g,t,g,D.eqm,g)
 s=A.tB(d).UI(!1)
 r=x.p
 q=A.a([],r)
@@ -375,7 +375,7 @@ C.c.v(p,o)}p.push(C.z)
 p.push(D.eli)
 for(o=new A.bw(w,w.$ti.i("bw<1,2>")).gU(0);o.t();){j=o.d
 C.c.v(p,A.a([C.aR,A.d(j.a,g,g,g,g,g,S.cK,g,g,g),C.Z,new A.q1(new B.dmU(h,j),g)],r))}p.push(C.aR)
-p.push(F.dd(D.bAp,g,D.eo6,new B.dmV(h),A.c_(C.o,g,g,g,g,g,g,g,C.ih,g,g,g,g,g)))
+p.push(F.dd(D.bAp,g,D.eo5,new B.dmV(h),A.c_(C.o,g,g,g,g,g,g,g,C.ih,g,g,g,g,g)))
 p.push(C.Z)
 p.push(D.ekk)
 C.c.v(q,p)}return A.bC(t,C.M,A.aeC(s,A.aR(new A.b6(C.i7,A.bv(!0,g,q,g,g,E.DK,g,g,C.C,!1),g),g,g,g)),g,g,g)},
@@ -392,7 +392,7 @@ u=A.d(C.c.a5(u,"  \u2022  "),r,r,r,r,r,C.q7,r,r,r)
 v=A.a([d.c],v)
 t=d.r
 if(t.length!==0){s=d.w
-v.push(s.length===0?t:t+", "+s)}o.push(new A.B(C.b9,A.w(A.a([w,C.aa,u,C.aa,A.d(new A.W(v,new B.dmp(),x.U).a5(0,"\n"),r,r,r,r,r,C.bQ,r,r,r),C.z,A.F(A.a([A.a1(F.dd(D.buT,r,D.eoG,new B.dmq(this,d),A.c_(C.o,r,r,r,r,r,r,r,r,r,r,r,r,r)),1),C.ag,A.a1(A.fA(M.a4J,r,D.eh9,new B.dmr(d),r),1)],p),C.i,r,C.d,C.e,0,r)],p),C.n,r,C.d,C.e,0,C.j),r))
+v.push(s.length===0?t:t+", "+s)}o.push(new A.B(C.b9,A.w(A.a([w,C.aa,u,C.aa,A.d(new A.W(v,new B.dmp(),x.U).a5(0,"\n"),r,r,r,r,r,C.bQ,r,r,r),C.z,A.F(A.a([A.a1(F.dd(D.buT,r,D.eoF,new B.dmq(this,d),A.c_(C.o,r,r,r,r,r,r,r,r,r,r,r,r,r)),1),C.ag,A.a1(A.fA(M.a4J,r,D.eh9,new B.dmr(d),r),1)],p),C.i,r,C.d,C.e,0,r)],p),C.n,r,C.d,C.e,0,C.j),r))
 return A.b3(!1,C.H,!0,r,A.w(o,C.n,r,C.d,C.e,0,C.j),C.a1,C.y,0,r,r,new A.bi(q,C.bo),r,r,C.U)}}
 B.btT.prototype={
 aJ(){return A.a6(["accuracy",this.a.a,"distanceFilter",this.b],x.N,x.z)}}
@@ -662,14 +662,14 @@ D.ekC=new A.H("Nenhum lugar deste grupo nesta lista. Toque em Todos ou escolha u
 D.ekZ=new A.H("Ligar o GPS nas configura\xe7\xf5es",null,null,null,null,null,null,null,null,null,null)
 D.eli=new A.H("Ver por categoria",null,H.fF,null,null,null,null,null,null,null,null)
 D.em2=new A.H("Delegacia, f\xf3rum, biblioteca e mais, perto de voc\xea, com foto, endere\xe7o e rota.",null,Z.aya,null,null,null,null,null,null,null,null)
-D.eo6=new A.H("Abrir no Google Maps",null,null,null,null,null,null,null,null,null,null)
-D.eof=new A.H("Estado",null,C.bQ,null,null,null,null,null,null,null,null)
-D.eoF=new A.H("Passo a passo para liberar:\n1. Toque em Autorizar nas configura\xe7\xf5es.\n2. Toque em Permiss\xf5es.\n3. Toque em Localiza\xe7\xe3o.\n4. Escolha Permitir s\xf3 com o aplicativo em uso.\n5. Volte aqui e toque em Tentar de novo.",null,E.wy,null,null,null,null,null,null,null,null)
-D.eoG=new A.H("Rota",null,null,null,null,null,null,null,null,null,null)
-D.eqn=new A.H("Locais Jur\xeddicos",null,null,null,null,null,null,null,null,null,null)
-D.eqo=new A.H("Atualizar localiza\xe7\xe3o",null,null,null,null,null,null,null,null,null,null)
-D.eqs=new A.H("Trocar de cidade ou usar o GPS",null,null,null,null,null,null,null,null,null,null)
-D.es_=new A.H("Buscar por cidade",null,G.bY,null,null,null,null,null,null,null,null)
-D.es0=new A.H("Ver lugares nesta cidade",null,null,null,null,null,null,null,null,null,null)
+D.eo5=new A.H("Abrir no Google Maps",null,null,null,null,null,null,null,null,null,null)
+D.eoe=new A.H("Estado",null,C.bQ,null,null,null,null,null,null,null,null)
+D.eoE=new A.H("Passo a passo para liberar:\n1. Toque em Autorizar nas configura\xe7\xf5es.\n2. Toque em Permiss\xf5es.\n3. Toque em Localiza\xe7\xe3o.\n4. Escolha Permitir s\xf3 com o aplicativo em uso.\n5. Volte aqui e toque em Tentar de novo.",null,E.wy,null,null,null,null,null,null,null,null)
+D.eoF=new A.H("Rota",null,null,null,null,null,null,null,null,null,null)
+D.eqm=new A.H("Locais Jur\xeddicos",null,null,null,null,null,null,null,null,null,null)
+D.eqn=new A.H("Atualizar localiza\xe7\xe3o",null,null,null,null,null,null,null,null,null,null)
+D.eqr=new A.H("Trocar de cidade ou usar o GPS",null,null,null,null,null,null,null,null,null,null)
+D.erZ=new A.H("Buscar por cidade",null,G.bY,null,null,null,null,null,null,null,null)
+D.es_=new A.H("Ver lugares nesta cidade",null,null,null,null,null,null,null,null,null,null)
 D.esB=new A.H("Delegacia, f\xf3rum, defensoria, cart\xf3rio e biblioteca, do mais perto para o mais longe. O GPS \xe9 usado s\xf3 nesta tela, s\xf3 com o aplicativo em uso, para mostrar o mais perto. Nada \xe9 guardado e nada fica rastreando em segundo plano.",null,E.wy,null,null,null,null,null,null,null,null)})();(function staticFields(){$.dmn=A.K(x.N,A.G("N<aDw>"))})()};
-(a=>{a["2VoHJchynlC4gwn16R4G6eFLEuM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["J2pKJfB2sGXP3EMOVXVamr7RnAc="]=a.current})($__dart_deferred_initializers__);

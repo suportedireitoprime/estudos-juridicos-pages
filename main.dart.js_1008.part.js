@@ -1433,7 +1433,7 @@ bH1(d,e){var w=this,v=null,u=x.p,t=A.a([new A.B(Al.iR,w.aeX(),v),A.b9(v,A.bd(v,v
 t=A.a([new A.aa(v,48,new A.aK(C.aQ,v,C.X,C.u,t,v),v),r,C.z,q,C.ai,A.d(o?B.kv(p)+" flashcards \xb7 "+d.c+" compreendidos":"Flashcards desta \xe1rea no banco novo",v,v,v,v,v,C.ci,v,v,v)],u)
 if(o){r=d.gFE()
 q=L.vM(s)
-C.c.v(t,A.a([C.J,A.fR(C.a0,A.q(99),q,v,6,r,v),C.L,A.F(A.a([D.baM,C.N,A.d(B.b5F(d.gFE())+" ("+d.gAM()+"/"+p+")",v,v,v,v,v,A.ad(v,v,L.vM(s),v,v,v,v,v,v,v,v,v,v,v,C.q,v,v,!0,v,v,v,v,v,v,v,v),v,v,v)],u),C.i,v,C.d,C.e,0,v)],u))}if(s==="Outras \xe1reas")C.c.v(t,A.a([C.J,D.epj],u))
+C.c.v(t,A.a([C.J,A.fR(C.a0,A.q(99),q,v,6,r,v),C.L,A.F(A.a([D.baM,C.N,A.d(B.b5F(d.gFE())+" ("+d.gAM()+"/"+p+")",v,v,v,v,v,A.ad(v,v,L.vM(s),v,v,v,v,v,v,v,v,v,v,v,C.q,v,v,!0,v,v,v,v,v,v,v,v),v,v,v)],u),C.i,v,C.d,C.e,0,v)],u))}if(s==="Outras \xe1reas")C.c.v(t,A.a([C.J,D.epi],u))
 else C.c.v(t,A.a([C.bp,w.a33(P.a3G,L.vM(s),"Filtrar Assuntos","Escolha temas, tipos e quantidade",new B.cAi(w,d,e)),C.z,w.a33(Ap.lw,L.vM(s),"Trilhas","Assuntos em ordem, um passo de cada vez",new B.cAj(w,d,e))],u))
 w.ahE(A.w(t,C.i,v,C.d,C.F,0,C.j))},
 a33(d,e,f,g,h){var w=null,v=A.q(16),u=A.q(16),t=A.ah(C.a0,1),s=x.p
@@ -2892,8 +2892,8 @@ D.e7X=new A.t(!0,A5.Cp,null,null,null,null,20,C.uU,null,null,null,null,null,null
 D.e_O=new A.bn("INTERATIVOS",null,null,C.a3,null,null,null,null,null,null,D.e7X)
 D.c6x=w([D.e__,D.e_O],A.G("o<fQ>"))
 D.e_Q=new A.bn(null,D.c6x,null,C.a3,null,null,null,null,null,null,null)
-D.erj=new A.H(null,D.e_Q,null,null,null,null,null,null,null,null,null)
-D.bcN=new A.cJ(C.aU,C.a2,C.h,D.erj,null)
+D.eri=new A.H(null,D.e_Q,null,null,null,null,null,null,null,null,null)
+D.bcN=new A.cJ(C.aU,C.a2,C.h,D.eri,null)
 D.a4N=new A.a7(AH.jA,null,C.cV,null,null,null)
 D.bsF=new A.ai(983640,"MaterialIcons",!1)
 D.bAI=new A.a7(D.bsF,18,null,null,null,null)
@@ -3030,7 +3030,7 @@ D.emI=new A.H("FLASHCARDS",null,O.Vn,null,null,null,null,null,null,null,null)
 D.emS=new A.H("Confirmar sele\xe7\xe3o",null,C.dp,null,null,null,null,null,null,null,null)
 D.enx=new A.H("Criar Novo Deck",null,C.kl,null,null,null,null,null,null,null,null)
 D.enK=new A.H("Volte no que errou e fixe de vez.",null,C.j8,null,null,null,null,null,null,null,null)
-D.epj=new A.H("Soma das demais \xe1reas na reserva conferida. A lista completa entra quando o banco responder.",null,C.ci,C.I,null,null,null,null,null,null,null)
+D.epi=new A.H("Soma das demais \xe1reas na reserva conferida. A lista completa entra quando o banco responder.",null,C.ci,C.I,null,null,null,null,null,null,null)
 D.esV=new A.H("Temas cr\xedticos",null,C.hm,null,null,null,null,null,null,null,null)
 D.etb=new A.H("Criar Novo Deck",null,C.jT,null,null,null,null,null,null,null,null)
 D.euw=new A.H("Trilhas montadas",null,A0.jS,null,null,null,null,null,null,null,null)
@@ -3063,4 +3063,4 @@ D.fs2=new B.xb("check",20,C.f,null)
 D.fs3=new B.xb("decks",26,C.cO,null)
 D.fs4=new B.xb("check",16,C.f,null)
 D.fs5=new B.xb("fechar",22,C.f,null)})()};
-(a=>{a["cfZdHntMhMxYR3wxPvr8qPHdsoI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Brjbw0a02Q6qG1wScKaeNnwg3iY="]=a.current})($__dart_deferred_initializers__);

@@ -134,11 +134,11 @@ D.fi6=new A.z("copiar",y.q)
 D.bvr=new A.a7(L.mo,16,B.a5,null,null,D.fi6)
 D.fi5=new A.z("copiado",y.q)
 D.byo=new A.a7(B.dI,16,B.o,null,null,D.fi5)
-D.er9=new A.H("Nenhum conte\xfado recebido.",null,H.hM,B.I,null,null,null,null,null,null,null)
+D.er8=new A.H("Nenhum conte\xfado recebido.",null,H.hM,B.I,null,null,null,null,null,null,null)
 D.etv=new A.H('Selecione um texto em outro app e escolha "Estudos Jur\xeddicos" no menu de compartilhar.',null,M.be,B.I,null,null,null,null,null,null,null)
-D.c8T=x([D.er9,B.L,D.etv],y.u)
+D.c8T=x([D.er8,B.L,D.etv],y.u)
 D.b_H=new A.eb(B.C,B.d,B.e,B.i,null,B.j,null,0,D.c8T,null)
 D.dkw=new A.B(I.qZ,D.b_H,null)
 D.e9V=new A.t(!0,B.a6,null,null,null,null,12,null,null,0.6,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.ev2=new A.H("CONTE\xdaDO RECEBIDO",null,D.e9V,null,null,null,null,null,null,null,null)})()};
-(a=>{a["nq9Kz2nvcwTQErw2ysW4kDM/1/I="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["FjeBYuJyv14Q2caGokPNuUjtGII="]=a.current})($__dart_deferred_initializers__);

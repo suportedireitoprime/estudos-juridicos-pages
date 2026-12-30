@@ -672,7 +672,7 @@ t=A.ae(d,B.fp,t).w
 x=this.a
 w=x.ay.length
 v=y.p
-return new A.aa(u,s.a.b*0.7,new A.B(new A.P(16,16,16,16+t.f.d),A.w(A.a([D.ep4,B.z,A.a1(w===0?D.efo:L.fX(!0,u,u,new C.cSN(x),w,u,u,u,u,B.C,new C.cSO(),!1),1),B.z,A.F(A.a([A.a1(A.d3(u,B.t,!1,u,!0,B.u,u,A.d5(),x.e,u,u,u,u,u,2,A.em(u,new A.cc(4,A.q(12),B.KA),u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,B.bQ,"Escreva um coment\xe1rio\u2026",u,u,u,u,u,u,u,u,u,u,!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u),B.E,!0,u,u,!0,u,!1,u,B.aT,u,u,u,u,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,B.an,u,u,u,u,u,u,u,u,u,u,u,B.bu,!0,B.ah,u,B.b1,u,u,u,u),1),B.N,F.yj(u,D.bvC,u,new C.cSP(x,e),A.ih(u,B.o,u,u,u,u,u,u,u,u,u,u,u,u,E.wh,u,u,u,u,u),"Enviar coment\xe1rio")],v),B.i,u,B.d,B.e,0,u)],v),B.n,u,B.d,B.e,0,B.j),u),u)},
+return new A.aa(u,s.a.b*0.7,new A.B(new A.P(16,16,16,16+t.f.d),A.w(A.a([D.ep3,B.z,A.a1(w===0?D.efo:L.fX(!0,u,u,new C.cSN(x),w,u,u,u,u,B.C,new C.cSO(),!1),1),B.z,A.F(A.a([A.a1(A.d3(u,B.t,!1,u,!0,B.u,u,A.d5(),x.e,u,u,u,u,u,2,A.em(u,new A.cc(4,A.q(12),B.KA),u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,B.bQ,"Escreva um coment\xe1rio\u2026",u,u,u,u,u,u,u,u,u,u,!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u),B.E,!0,u,u,!0,u,!1,u,B.aT,u,u,u,u,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,B.an,u,u,u,u,u,u,u,u,u,u,u,B.bu,!0,B.ah,u,B.b1,u,u,u,u),1),B.N,F.yj(u,D.bvC,u,new C.cSP(x,e),A.ih(u,B.o,u,u,u,u,u,u,u,u,u,u,u,u,E.wh,u,u,u,u,u),"Enviar coment\xe1rio")],v),B.i,u,B.d,B.e,0,u)],v),B.n,u,B.d,B.e,0,B.j),u),u)},
 $S:629}
 C.cSO.prototype={
 $2(d,e){return B.z},
@@ -764,6 +764,6 @@ D.J5=new A.t(!0,B.nq,null,null,null,null,11,null,null,null,null,null,null,null,n
 D.axz=new A.t(!0,B.m6,null,null,null,null,10,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.efo=new A.H("Seja o primeiro a comentar.",null,B.fb,null,null,null,null,null,null,null,null)
 D.ehS=new A.H("Apresenta\xe7\xe3o indispon\xedvel.",null,B.j8,null,null,null,null,null,null,null,null)
-D.ep4=new A.H("Coment\xe1rios",null,P.Jh,null,null,null,null,null,null,null,null)
+D.ep3=new A.H("Coment\xe1rios",null,P.Jh,null,null,null,null,null,null,null,null)
 D.fjV=new A.z("apresentacao-play",y.O)})()};
-(a=>{a["H5jTUUe/QhtyUui4JvbETIAWdO0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["UBbQb1Tz2LBB40pF8j/279dkC8k="]=a.current})($__dart_deferred_initializers__);

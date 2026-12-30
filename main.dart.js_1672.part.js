@@ -327,7 +327,7 @@ A0=c[285]
 K=c[226]
 B.Se.prototype={
 A(d){var w=null,v=E.dK(d)?64:w,u=x.B
-return A.bC(A.eT(w,C.M,w,w,w,C.f,w,E.dK(d)?A.f6(w,new B.bVp(d)):w,v,w,D.ekQ,w),C.M,A.aR(new A.b6(H.qp,A.bv(!0,w,A.a([D.epB,C.J,B.auf(L.EB,new B.bVq(d),"Encontre lugares jur\xeddicos perto de voc\xea no Maps.","F\xf3runs, bibliotecas e delegacias perto"),C.z,B.auf(S.OT,new B.bVr(d),"Texto de documento ou livro, tradu\xe7\xe3o, voz e leitura.","Ler foto e traduzir"),C.z,B.auf(D.br2,new B.bVs(d),"Progresso, grifos e favoritos em arquivo do app no Drive.","Salvar backup no Google Drive"),C.z,B.auf(C.mm,new B.bVt(d),"Traga progresso, grifos e favoritos deste Drive.","Restaurar backup do Drive"),C.z,B.auf(U.ms,new B.bVu(),"Envie o link do Estudos Jur\xeddicos para quem estuda.","Compartilhar o aplicativo"),C.z,B.auf(A_.yO,T.f4R(),"Sua avalia\xe7\xe3o ajuda outros estudantes. Sem recompensa.","Avaliar o aplicativo"),C.bp,D.epO,C.L,new A.f2($.avE(),new B.bVv(),w,w,x.W),new A.f2($.avF(),new B.bVw(),w,w,u),new A.f2($.avG(),new B.bVx(),w,w,u)],x.p),w,w,F.DK,w,w,C.C,!1),w),w,w,w),w,w,w)}}
+return A.bC(A.eT(w,C.M,w,w,w,C.f,w,E.dK(d)?A.f6(w,new B.bVp(d)):w,v,w,D.ekQ,w),C.M,A.aR(new A.b6(H.qp,A.bv(!0,w,A.a([D.epA,C.J,B.auf(L.EB,new B.bVq(d),"Encontre lugares jur\xeddicos perto de voc\xea no Maps.","F\xf3runs, bibliotecas e delegacias perto"),C.z,B.auf(S.OT,new B.bVr(d),"Texto de documento ou livro, tradu\xe7\xe3o, voz e leitura.","Ler foto e traduzir"),C.z,B.auf(D.br2,new B.bVs(d),"Progresso, grifos e favoritos em arquivo do app no Drive.","Salvar backup no Google Drive"),C.z,B.auf(C.mm,new B.bVt(d),"Traga progresso, grifos e favoritos deste Drive.","Restaurar backup do Drive"),C.z,B.auf(U.ms,new B.bVu(),"Envie o link do Estudos Jur\xeddicos para quem estuda.","Compartilhar o aplicativo"),C.z,B.auf(A_.yO,T.f4R(),"Sua avalia\xe7\xe3o ajuda outros estudantes. Sem recompensa.","Avaliar o aplicativo"),C.bp,D.epN,C.L,new A.f2($.avE(),new B.bVv(),w,w,x.W),new A.f2($.avF(),new B.bVw(),w,w,u),new A.f2($.avG(),new B.bVx(),w,w,u)],x.p),w,w,F.DK,w,w,C.C,!1),w),w,w,w),w,w,w)}}
 B.KZ.prototype={
 J(){return new B.b0j()}}
 B.b0j.prototype={
@@ -485,7 +485,7 @@ B.KE()},
 $S:48}
 B.bVw.prototype={
 $3(d,e,f){var w=null
-return K.RM(C.o,C.W,w,new B.bVk(),w,w,D.enE,w,D.er8,e)},
+return K.RM(C.o,C.W,w,new B.bVk(),w,w,D.enE,w,D.er7,e)},
 $S:z+0}
 B.bVk.prototype={
 $1(d){$.avF().sB(0,d)
@@ -493,7 +493,7 @@ B.KE()},
 $S:7}
 B.bVx.prototype={
 $3(d,e,f){var w=null
-return K.RM(C.o,C.W,w,new B.bVj(),w,w,D.eow,w,D.efB,e)},
+return K.RM(C.o,C.W,w,new B.bVj(),w,w,D.eov,w,D.efB,e)},
 $S:z+0}
 B.bVj.prototype={
 $1(d){$.avG().sB(0,d)
@@ -524,7 +524,7 @@ k.push(P.dd(X.iX,s,D.egG,new B.cS2(r),s))
 k.push(C.Z)
 k.push(A.fA(D.bAb,s,D.egi,new B.cS3(d),s))
 k.push(C.Z)
-k.push(A.fA(D.bB6,s,D.eqj,new B.cS4(d),s))
+k.push(A.fA(D.bB6,s,D.eqi,new B.cS4(d),s))
 k.push(C.Z)
 k.push(A.fA(Z.ET,s,D.eh5,new B.cS5(),s))
 k.push(C.J)
@@ -591,10 +591,10 @@ D.eiU=new A.H("Fun\xe7\xf5es pelo Remote Config",null,V.cK,null,null,null,null,n
 D.ekQ=new A.H("Google e acessibilidade",null,null,null,null,null,null,null,null,null,null)
 D.elf=new A.H("Para ligar de verdade: google-services.json no Android, GoogleService-Info.plist no iOS, par\xe2metros versao_minima, versao_mais_nova, atualizacao_obrigatoria, manutencao e funcao_nome no Remote Config. Assinatura continua no Asaas, sem Play Billing.",null,C.bQ,null,null,null,null,null,null,null,null)
 D.enE=new A.H("Diminui anima\xe7\xf5es e transi\xe7\xf5es do aplicativo.",null,C.bQ,null,null,null,null,null,null,null,null)
-D.eow=new A.H("Deixa a leitura mais forte.",null,C.bQ,null,null,null,null,null,null,null,null)
-D.epB=new A.H("Recursos do aparelho e da sua conta Google",null,F.wy,null,null,null,null,null,null,null,null)
-D.epO=new A.H("Acessibilidade",null,W.fF,null,null,null,null,null,null,null,null)
-D.eqj=new A.H("Enviar erro de teste ao Crashlytics",null,null,null,null,null,null,null,null,null,null)
-D.er8=new A.H("Reduzir movimento",null,C.bu,null,null,null,null,null,null,null,null)})();(function lazyInitializers(){var w=a.lazyFinal
+D.eov=new A.H("Deixa a leitura mais forte.",null,C.bQ,null,null,null,null,null,null,null,null)
+D.epA=new A.H("Recursos do aparelho e da sua conta Google",null,F.wy,null,null,null,null,null,null,null,null)
+D.epN=new A.H("Acessibilidade",null,W.fF,null,null,null,null,null,null,null,null)
+D.eqi=new A.H("Enviar erro de teste ao Crashlytics",null,null,null,null,null,null,null,null,null,null)
+D.er7=new A.H("Reduzir movimento",null,C.bu,null,null,null,null,null,null,null,null)})();(function lazyInitializers(){var w=a.lazyFinal
 w($,"fdI","exH",()=>new B.aBE(A.elq(null,null,!1,A.G("aa5"))))})()};
-(a=>{a["10HD9z9HQFWNF/MuDnTGg7gem/E="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["mVIIPycKDJdGEBXRqSndFEx3lJ8="]=a.current})($__dart_deferred_initializers__);

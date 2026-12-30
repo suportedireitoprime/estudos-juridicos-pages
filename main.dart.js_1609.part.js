@@ -348,7 +348,7 @@ case 3:x=2
 break
 case 6:q=s.c
 if(q==null){x=1
-break}q.a0(y.q).f.aQ(A.cX(P.eln("Desfazer",new B.cSA(s,d,p)),null,null,null,null,C.u,null,D.erG,null,C.ab,null,null,null,null,null,null,null,null,null,null))
+break}q.a0(y.q).f.aQ(A.cX(P.eln("Desfazer",new B.cSA(s,d,p)),null,null,null,null,C.u,null,D.erF,null,C.ab,null,null,null,null,null,null,null,null,null,null))
 case 1:return A.k(v,w)
 case 2:return A.j(t.at(-1),w)}})
 return A.l($async$Om,w)},
@@ -457,7 +457,7 @@ v=A.a([],x)
 u=p.d
 if(u==="categoria"){u=A.a([],y.a)
 for(t=0;t<4;++t)u.push(new I.a0M(D.R7[t].b,C.ar,1))
-u=A.a([D.ern,C.z,I.efI(200,new B.cmg(p),38,C.Te,u),C.z],x)
+u=A.a([D.erm,C.z,I.efI(200,new B.cmg(p),38,C.Te,u),C.z],x)
 for(t=0;t<4;++t){s={}
 r=D.R7[t]
 s.a=null
@@ -465,7 +465,7 @@ s.a=r.a
 u.push(new A.B(C.cm,new A.xZ(o,o,C.W,A.iv(!1,o,o,o,!0,o,o,o,!0,o,o,o,o,o,o,o,new B.cmh(s,p),!1,o,o,o,o,o,o,o,A.d(r.b,o,o,o,o,o,o,o,o,o),o,o),o),o))}C.c.v(v,u)}else if(u==="lei"){u=A.a([D.eip,C.z],x)
 for(s=l.length,t=0;t<l.length;l.length===s||(0,A.J)(l),++t){q=l[t]
 r=A.d(q.e,o,o,o,o,o,C.c9,o,o,o)
-u.push(new A.B(C.cm,new A.xZ(o,o,C.W,A.iv(!1,o,o,o,!0,o,o,o,!0,o,o,o,o,o,o,o,new B.cmi(p,q),!1,o,o,o,o,o,A.d(q.a,o,o,o,o,o,Y.tt,o,o,o),o,r,o,o),o),o))}C.c.v(v,u)}else C.c.v(v,A.a([D.eoT,C.ai,A.d3(o,C.t,!1,o,!0,C.u,o,A.d5(),p.r,o,o,o,o,o,2,D.bC3,C.E,!0,o,o,!0,o,!1,o,C.aT,o,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.an,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.ah,o,C.b1,o,o,o,o),C.J,D.es4,C.ai,A.d3(o,C.t,!1,o,!0,C.u,o,A.d5(),p.w,o,o,o,o,o,2,D.bCA,C.E,!0,o,o,!0,o,!1,o,C.aT,o,o,o,o,o,o,o,o,o,8,5,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.an,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.ah,o,C.b1,o,o,o,o),C.J,X.dd(D.bu9,o,N.ayF,new B.cmj(p,d),o)],x))
+u.push(new A.B(C.cm,new A.xZ(o,o,C.W,A.iv(!1,o,o,o,!0,o,o,o,!0,o,o,o,o,o,o,o,new B.cmi(p,q),!1,o,o,o,o,o,A.d(q.a,o,o,o,o,o,Y.tt,o,o,o),o,r,o,o),o),o))}C.c.v(v,u)}else C.c.v(v,A.a([D.eoS,C.ai,A.d3(o,C.t,!1,o,!0,C.u,o,A.d5(),p.r,o,o,o,o,o,2,D.bC3,C.E,!0,o,o,!0,o,!1,o,C.aT,o,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.an,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.ah,o,C.b1,o,o,o,o),C.J,D.es3,C.ai,A.d3(o,C.t,!1,o,!0,C.u,o,A.d5(),p.w,o,o,o,o,o,2,D.bCA,C.E,!0,o,o,!0,o,!1,o,C.aT,o,o,o,o,o,o,o,o,o,8,5,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.an,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.ah,o,C.b1,o,o,o,o),C.J,X.dd(D.bu9,o,N.ayF,new B.cmj(p,d),o)],x))
 return A.u(o,A.cp(!0,A.w(A.a([new A.B(D.b9u,w,o),new A.bR(1,C.ap,A.bv(!0,o,v,o,o,new A.P(16,8,16,n.f.d+24),o,o,C.C,!1),o)],x),C.i,o,C.d,C.F,0,C.j),C.W,!1),C.h,o,new A.aE(0,1/0,0,m.a.b*0.92),D.aKn,o,o,o,o,o,o,o,o)}}
 B.acv.prototype={
 J(){return new B.aVc()},
@@ -838,12 +838,12 @@ D.dEu=new A.X("lei-especial","Outras Leis")
 D.R7=x([E.asI,E.asE,E.asJ,D.dEu],A.G("o<+(c,c)>"))
 D.dmf=new A.B(K.iS,R.jF,null)
 D.dUq=new A.al(78,108)
-D.eo0=new A.H("Entre na sua conta para salvar a anota\xe7\xe3o.",null,null,null,null,null,null,null,null,null,null)
-D.dW8=new A.eu(D.eo0,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
+D.eo_=new A.H("Entre na sua conta para salvar a anota\xe7\xe3o.",null,null,null,null,null,null,null,null,null,null)
+D.dW8=new A.eu(D.eo_,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
 D.etz=new A.H("Anota\xe7\xe3o salva!",null,null,null,null,null,null,null,null,null,null)
 D.dWE=new A.eu(D.etz,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
-D.eqH=new A.H("Digite sua anota\xe7\xe3o",null,null,null,null,null,null,null,null,null,null)
-D.dWG=new A.eu(D.eqH,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
+D.eqG=new A.H("Digite sua anota\xe7\xe3o",null,null,null,null,null,null,null,null,null,null)
+D.dWG=new A.eu(D.eqG,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
 D.ebx=new A.t(!0,C.a6,null,null,null,null,13,null,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.efp=new A.H("Suas anota\xe7\xf5es",null,C.bu,null,null,null,null,null,null,null,null)
 D.IT=new A.t(!0,C.a6,null,null,null,null,14,C.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -851,9 +851,9 @@ D.eip=new A.H("Selecione a lei",null,D.IT,null,null,null,null,null,null,null,nul
 D.ema=new A.H("Toque no \xedcone de anota\xe7\xe3o em qualquer artigo para come\xe7ar.",null,L.be,C.I,null,null,null,null,null,null,null)
 D.ene=new A.H("Minhas anota\xe7\xf5es",null,A7.jS,null,null,null,C.x,null,1,null,null)
 D.enX=new A.H("Nenhuma anota\xe7\xe3o ainda.",null,C.ci,null,null,null,null,null,null,null,null)
-D.eoT=new A.H("Artigo (Opcional)",null,D.IT,null,null,null,null,null,null,null,null)
-D.ern=new A.H("Escolha a categoria",null,D.IT,null,null,null,null,null,null,null,null)
-D.erG=new A.H("Anota\xe7\xe3o exclu\xedda.",null,null,null,null,null,null,null,null,null,null)
-D.es4=new A.H("Sua anota\xe7\xe3o",null,D.IT,null,null,null,null,null,null,null,null)
+D.eoS=new A.H("Artigo (Opcional)",null,D.IT,null,null,null,null,null,null,null,null)
+D.erm=new A.H("Escolha a categoria",null,D.IT,null,null,null,null,null,null,null,null)
+D.erF=new A.H("Anota\xe7\xe3o exclu\xedda.",null,null,null,null,null,null,null,null,null,null)
+D.es3=new A.H("Sua anota\xe7\xe3o",null,D.IT,null,null,null,null,null,null,null,null)
 D.fqN=new B.TR(null)})()};
-(a=>{a["HYNAmGAjRd1hif/TCinl4o+6D0k="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["amx0iSG/eLurZArqP9MB7FnA19Q="]=a.current})($__dart_deferred_initializers__);

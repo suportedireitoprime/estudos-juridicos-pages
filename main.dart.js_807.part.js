@@ -528,11 +528,11 @@ case 4:s=u.c
 if(s!=null)s.a0(y.q).f.aQ(D.dWm)
 case 1:return A.k(v,w)}})
 return A.l($async$T3,w)},
-bNz(){var x,w,v,u,t=this,s=null,r=y.p,q=A.a([D.erC,B.L,D.ekU,B.aR,A.cE(B.aG,A.a([C.Hn("Sortear",t.d.a==="sortear",new C.cI6(t)),C.Hn("Novas",t.d.a==="novas",new C.cI7(t)),C.Hn("Revisar erros",t.d.a==="revisar",new C.cI8(t))],r),B.aX,s,8,8),B.aR],r)
+bNz(){var x,w,v,u,t=this,s=null,r=y.p,q=A.a([D.erB,B.L,D.ekU,B.aR,A.cE(B.aG,A.a([C.Hn("Sortear",t.d.a==="sortear",new C.cI6(t)),C.Hn("Novas",t.d.a==="novas",new C.cI7(t)),C.Hn("Revisar erros",t.d.a==="revisar",new C.cI8(t))],r),B.aX,s,8,8),B.aR],r)
 if(J.c5(t.e)){x=A.a([],r)
 for(w=J.qN(t.e,18),v=w.$ti,w=new A.ba(w,w.gD(0),v.i("ba<au.E>")),v=v.i("au.E");w.t();){u=w.d
 if(u==null)u=v.a(u)
-x.push(C.Hn(u,t.d.b===u,new C.cI9(t,u)))}B.c.v(q,A.a([D.eoL,B.Z,A.cE(B.aG,x,B.aX,s,8,8),B.aR],r))}r=t.at
+x.push(C.Hn(u,t.d.b===u,new C.cI9(t,u)))}B.c.v(q,A.a([D.eoK,B.Z,A.cE(B.aG,x,B.aX,s,8,8),B.aR],r))}r=t.at
 x=r?s:new C.cIa(t)
 q.push(new A.aa(s,52,F.dd(Ag.ka,D.fdW,A.d(r?"Carregando":"Come\xe7ar quest\xf5es",s,s,s,s,s,s,s,s,s),x,s),s))
 q.push(B.z)
@@ -549,7 +549,7 @@ r=A.a([D.bxp,B.J,r,B.L,x,B.bp,A.cM(A.d(q?"Refazer simulado":"Novo bloco",u,u,u,u
 q=p.length
 if(q!==0)r.push(A.fv(A.d("Revisar "+q+" erros",u,u,u,u,u,u,u,u,u),u,new C.cIm(v,p),u))
 r.push(B.z)
-r.push(A.fv(D.eoQ,u,new C.cIn(v),u))
+r.push(A.fv(D.eoP,u,new C.cIn(v),u))
 return A.bv(!0,u,r,u,u,u,u,u,B.C,!1)},
 bOF(){this.l(new C.cIg(this))
 this.a2y()},
@@ -963,7 +963,7 @@ u=A.a([],n)
 for(t=0;t<3;++t){s=D.c5Q[t]
 u.push(C.Hn(""+s+" quest\xf5es",o.c===s,new C.cHV(o,e,s)))}u.push(C.Hn("Embaralhado",o.d,new C.cHW(o,e)))
 u.push(C.Hn("Original",!o.d,new C.cHX(o,e)))
-return A.cp(!0,new A.B(new A.P(20,20,20,20+p.f.d),A.dn(A.w(A.a([D.emi,B.J,m,B.J,l,B.z,k,B.z,x,B.z,w,B.z,v,B.J,A.cE(B.aG,u,B.aX,q,0,8),B.aR,new A.aa(1/0,q,A.cM(D.erR,q,new C.cHY(d),q),q)],n),B.n,q,B.d,B.e,0,B.j),q,B.E,q,q,q,q,!1,B.C),q),B.W,!0)},
+return A.cp(!0,new A.B(new A.P(20,20,20,20+p.f.d),A.dn(A.w(A.a([D.emi,B.J,m,B.J,l,B.z,k,B.z,x,B.z,w,B.z,v,B.J,A.cE(B.aG,u,B.aX,q,0,8),B.aR,new A.aa(1/0,q,A.cM(D.erQ,q,new C.cHY(d),q),q)],n),B.n,q,B.d,B.e,0,B.j),q,B.E,q,q,q,q,!1,B.C),q),B.W,!0)},
 $S:199}
 C.cHR.prototype={
 $0(){return this.b.$1(new C.cHQ(this.a))},
@@ -1105,7 +1105,7 @@ w.cy=new A.aL(Date.now(),0,!1)},
 $S:0}
 C.cIL.prototype={
 $1(d){var x=null
-return N.mJ(A.a([A.dr(D.elu,x,x,x,new C.cIJ(d),x,x),A.cM(D.ek0,x,new C.cIK(d),x)],y.p),x,D.eqf,x,x,D.etY)},
+return N.mJ(A.a([A.dr(D.elu,x,x,x,new C.cIJ(d),x,x),A.cM(D.ek0,x,new C.cIK(d),x)],y.p),x,D.eqe,x,x,D.etY)},
 $S:z+3}
 C.cIJ.prototype={
 $0(){A.af(this.a,!1).aK(!1)
@@ -1395,14 +1395,14 @@ D.aUp=new A.E(1,0.08627450980392157,0.1568627450980392,0.11764705882352941,B.p)
 D.aVZ=new A.E(1,0.06274509803921569,0.10196078431372549,0.0784313725490196,B.p)
 D.cPx=x([D.aUp,D.aVZ],y.W)
 D.djp=new A.x(0,0.22)
-D.erZ=new A.H("Segure para eliminar uma alternativa",null,B.hZ,B.I,null,null,null,null,null,null,null)
-D.dmD=new A.B(A2.iR,D.erZ,null)
+D.erY=new A.H("Segure para eliminar uma alternativa",null,B.hZ,B.I,null,null,null,null,null,null,null)
+D.dmD=new A.B(A2.iR,D.erY,null)
 D.TK=new A.aa(56,null,null,null)
 D.euk=new A.H("Imagem da quest\xe3o n\xe3o carregou agora.",null,B.ci,null,null,null,null,null,null,null,null)
 D.aRD=new A.cZ(B.v,null,null,D.euk,null)
 D.dUV=new A.aa(null,100,D.aRD,null)
-D.eq_=new A.H("Caderno salvo",null,null,null,null,null,null,null,null,null,null)
-D.dWm=new A.eu(D.eq_,null,null,null,null,null,null,null,null,null,null,null,null,B.ab,!1,null,null,null,B.u,null)
+D.epZ=new A.H("Caderno salvo",null,null,null,null,null,null,null,null,null,null)
+D.dWm=new A.eu(D.epZ,null,null,null,null,null,null,null,null,null,null,null,null,B.ab,!1,null,null,null,B.u,null)
 D.e_v=new A.bn("Assunto: ",null,null,B.a3,null,null,null,null,null,null,B.B1)
 D.e02=new A.t(!0,null,null,null,null,null,15,B.q,null,null,null,null,1.65,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.e4q=new A.t(!0,D.LQ,null,null,null,null,13.5,B.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -1432,11 +1432,11 @@ D.ekU=new A.H("Filtre por \xe1rea, disciplina, assunto, banca, ano e segmento. R
 D.elu=new A.H("Continuar Fazendo",null,null,null,null,null,null,null,null,null,null)
 D.emi=new A.H("Filtrar quest\xf5es",null,B.AR,null,null,null,null,null,null,null,null)
 D.enk=new A.H("Feedback",null,null,null,null,null,null,null,null,null,null)
-D.eoL=new A.H("\xc1reas",null,B.hm,null,null,null,null,null,null,null,null)
-D.eoQ=new A.H("Voltar aos filtros",null,null,null,null,null,null,null,null,null,null)
-D.eqf=new A.H("Seu progresso e respostas marcadas at\xe9 aqui foram salvos. Voc\xea pode retomar a qualquer momento.",null,null,null,null,null,null,null,null,null,null)
-D.erC=new A.H("Quest\xf5es do APP.PRIME",null,D.Vj,null,null,null,null,null,null,null,null)
-D.erR=new A.H("Aplicar e come\xe7ar",null,null,null,null,null,null,null,null,null,null)
+D.eoK=new A.H("\xc1reas",null,B.hm,null,null,null,null,null,null,null,null)
+D.eoP=new A.H("Voltar aos filtros",null,null,null,null,null,null,null,null,null,null)
+D.eqe=new A.H("Seu progresso e respostas marcadas at\xe9 aqui foram salvos. Voc\xea pode retomar a qualquer momento.",null,null,null,null,null,null,null,null,null,null)
+D.erB=new A.H("Quest\xf5es do APP.PRIME",null,D.Vj,null,null,null,null,null,null,null,null)
+D.erQ=new A.H("Aplicar e come\xe7ar",null,null,null,null,null,null,null,null,null,null)
 D.e4P=new A.t(!0,D.ZW,null,null,null,null,11,B.q,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.esG=new A.H("BASE LEGAL",null,D.e4P,null,null,null,null,null,null,null,null)
 D.etY=new A.H("Deseja pausar o simulado?",null,null,null,null,null,null,null,null,null,null)
@@ -1456,4 +1456,4 @@ D.fhM=new A.z("sessao-voltar",y.O)
 D.fij=new A.z("sessao-feedback",y.O)
 D.fjI=new A.z("comentario-proxima",y.O)
 D.flO=new A.z("sessao-escolha-alternativa",y.O)})()};
-(a=>{a["a/b1TGcExJUAdSxce+WwxXezICI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["CKEewlSnPBrz6YPT5hn8lIUC8zA="]=a.current})($__dart_deferred_initializers__);

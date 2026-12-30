@@ -764,7 +764,7 @@ if(this.e)w=C.hr
 else{w=x.p
 v=A.a([],w)
 if(t==null)v.push(D.aQe)
-else C.c.v(v,A.a([D.aRF,C.J,new B.xd(D.brT,"Este aparelho",t.b,"Atual",!0,u),new B.xd(C.es,"Autentica\xe7\xe3o",t.gas4(),u,!1,u),new B.xd(P.Ez,"\xdaltimo acesso",B.eu2(t.x),u,!1,u),C.z,A.fA(D.bzW,u,D.epe,new B.dEJ(this,d),u)],w))
+else C.c.v(v,A.a([D.aRF,C.J,new B.xd(D.brT,"Este aparelho",t.b,"Atual",!0,u),new B.xd(C.es,"Autentica\xe7\xe3o",t.gas4(),u,!1,u),new B.xd(P.Ez,"\xdaltimo acesso",B.eu2(t.x),u,!1,u),C.z,A.fA(D.bzW,u,D.epd,new B.dEJ(this,d),u)],w))
 w=A.bv(!0,u,v,u,u,G.hz,u,u,C.C,!1)}return A.bC(u,C.M,A.w(A.a([D.aPp,A.a1(w,1)],x.p),C.i,u,C.d,C.e,0,C.j),u,u,u)}}
 B.apQ.prototype={
 J(){return new B.b0V(Az.Vz)}}
@@ -1022,7 +1022,7 @@ if(d==null)return""
 w=d.hT()
 v=new B.c7E()
 return A.n(v.$1(A.dk(w)))+"/"+A.n(v.$1(A.cK(w)))+" \xe0s "+A.n(v.$1(A.jq(w)))+"h"+A.n(v.$1(A.kS(w)))},
-A(d){var w,v,u,t,s,r,q,p=this,o=null,n=p.e,m=A.a([D.ehT,C.aa,D.eoO,C.L],x.p)
+A(d){var w,v,u,t,s,r,q,p=this,o=null,n=p.e,m=A.a([D.ehT,C.aa,D.eoN,C.L],x.p)
 for(w=0;w<3;++w){v=D.cU4[w]
 u=v.f
 t=A.am(v.r,u,o,o,o,o)
@@ -1933,9 +1933,9 @@ D.aPr=new E.mQ("Sobre Estudos Jur\xeddicos",M.ik,"Vers\xe3o, contato e feedback"
 D.elj=new A.H("Entre com a sua conta para ver perfil e assinatura da mesma conta de Estudos Jur\xeddicos.",null,null,null,null,null,null,null,null,null,null)
 D.aQb=new E.ha(D.elj,null,null)
 D.ax2=new A.t(!0,null,null,"PlusJakartaSans",null,null,16,C.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eqb=new A.H("Esta a\xe7\xe3o \xe9 permanente",null,D.ax2,null,null,null,null,null,null,null,null)
+D.eqa=new A.H("Esta a\xe7\xe3o \xe9 permanente",null,D.ax2,null,null,null,null,null,null,null,null)
 D.ekY=new A.H("O que ser\xe1 exclu\xeddo: sua conta, anota\xe7\xf5es, grifos, favoritos e progresso. N\xe3o d\xe1 para desfazer.",null,R.mX,null,null,null,null,null,null,null,null)
-D.cG8=w([D.eqb,C.L,D.ekY],x.p)
+D.cG8=w([D.eqa,C.L,D.ekY],x.p)
 D.b07=new A.eb(C.C,C.d,C.e,C.n,null,C.j,null,0,D.cG8,null)
 D.aQc=new E.ha(D.b07,null,null)
 D.aQN=new B.a7z(null)
@@ -1951,13 +1951,13 @@ D.b1T=new A.hA(0.3,0,0.1,1)
 D.b1Z=new A.hA(0.25,0.46,0.45,0.94)
 D.b72=new A.P(16,18,16,32)
 D.ekd=new A.H("Ativar lembretes",null,null,null,null,null,null,null,null,null,null)
-D.eqO=new A.H("Notifica\xe7\xe3o recorrente pra te lembrar de estudar.",null,C.bx,null,null,null,null,null,null,null,null)
-D.cgb=w([D.ekd,D.eqO],x.p)
+D.eqN=new A.H("Notifica\xe7\xe3o recorrente pra te lembrar de estudar.",null,C.bx,null,null,null,null,null,null,null,null)
+D.cgb=w([D.ekd,D.eqN],x.p)
 D.b_o=new A.eb(C.C,C.d,C.e,C.n,null,C.j,null,0,D.cgb,null)
 D.bak=new A.aN(1,C.P,D.b_o,null)
-D.eo_=new A.H("Minha atua\xe7\xe3o",null,Q.lQ,null,null,null,null,null,null,null,null)
+D.enZ=new A.H("Minha atua\xe7\xe3o",null,Q.lQ,null,null,null,null,null,null,null,null)
 D.egD=new A.H("Personalize o app conforme seu momento.",null,C.bx,null,null,null,null,null,null,null,null)
-D.coY=w([D.eo_,C.aa,D.egD],x.p)
+D.coY=w([D.enZ,C.aa,D.egD],x.p)
 D.b_r=new A.eb(C.C,C.d,C.e,C.n,null,C.j,null,0,D.coY,null)
 D.bb6=new A.aN(1,C.P,D.b_r,null)
 D.bql=new A.ai(58062,"MaterialIcons",!1)
@@ -2007,11 +2007,11 @@ D.ehT=new A.H("Boletins",null,C.dp,null,null,null,null,null,null,null,null)
 D.ej7=new A.H("Excluir minha conta",null,null,null,null,null,null,null,null,null,null)
 D.emp=new A.H("O login do Google compartilha apenas nome, e-mail e foto de perfil. Telefone e outras informa\xe7\xf5es precisam ser preenchidas manualmente.",null,C.dG,C.I,null,null,null,null,null,null,null)
 D.enf=new A.H("Desenvolvido com carinho para a comunidade jur\xeddica brasileira. Estudos Jur\xeddicos, todos os direitos reservados.",null,R.mX,null,null,null,null,null,null,null,null)
-D.eoO=new A.H("Push com capa e chamada para ouvir assim que cada boletim ficar pronto, com o \xe1udio completo.",null,C.bx,null,null,null,null,null,null,null,null)
-D.epe=new A.H("Encerrar sess\xe3o neste aparelho",null,null,null,null,null,null,null,null,null,null)
+D.eoN=new A.H("Push com capa e chamada para ouvir assim que cada boletim ficar pronto, com o \xe1udio completo.",null,C.bx,null,null,null,null,null,null,null,null)
+D.epd=new A.H("Encerrar sess\xe3o neste aparelho",null,null,null,null,null,null,null,null,null,null)
 D.euc=new A.H("\xdaltimo push de boletim: nenhum enviado ainda.",null,U.tt,null,null,null,null,null,null,null,null)
 D.fnX=new B.ahQ(null)
 D.fuE=new B.apQ(null)
 D.fuV=new B.aqW("Leitura",null)
 D.fuW=new B.aqW("Conta e app",null)})()};
-(a=>{a["5XhH4ghqOtM8B8qUKhFTtbBEb9Q="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["428Iobwf3JwUielTbFDjYac4wxU="]=a.current})($__dart_deferred_initializers__);

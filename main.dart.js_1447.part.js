@@ -3551,7 +3551,7 @@ q.push(new A.B(B.bl,A.F(A.a([A.u(s,s,B.h,s,s,new A.r(B.cY,s,s,s,s,s,B.af),s,7,s,
 l.push(B.a7)
 l.push(t.alo(B.ic,G.xy,B.bg,A.a([A.d(r.r,s,s,s,s,s,D.q4,s,s,s),B.Z,A.d("Frase para guardar: "+r.w,s,s,s,s,s,D.e4y,s,s,s)],i),"S\xedntese Cornell"))
 return A.bC(n,B.M,A.dn(A.aR(new A.b6(B.i7,A.u(s,A.w(A.a([o,new A.B(B.an,A.w(l,B.n,s,B.d,B.e,0,B.j),s)],i),B.n,s,B.d,B.e,0,B.j),B.a1,s,s,new A.r(B.y,s,s,p,D.R0,s,B.l),s,s,new A.z("cornell-cp-folha-"+k,j),s,s,s,s,s),s),s,s,s),s,B.E,s,B.ad,s,s,!1,B.C),s,s,s)},
-aJx(d){var w,v,u,t=null,s=x.p,r=A.a([D.eoI,B.Z],s)
+aJx(d){var w,v,u,t=null,s=x.p,r=A.a([D.eoH,B.Z],s)
 for(w=d.d,v=0;v<w.length;v=u){u=v+1
 B.c.v(r,A.a([A.d(""+u+". "+w[v],t,t,t,t,t,D.edA,t,t,t),B.z],s))}return A.w(r,B.n,t,B.d,B.e,0,B.j)},
 axQ(d){var w,v,u,t,s,r,q=this,p=null,o=x.p,n=A.a([D.ekt,B.Z],o)
@@ -4574,7 +4574,7 @@ m.push(B.L)
 B.c.v(e,m)}s=l.x
 if(s.length!==0){r=A.q(14)
 q=A.ah(D.aZx,1)
-p=A.a([D.eoR,B.L],t)
+p=A.a([D.eoQ,B.L],t)
 for(n=s.length,o=0;o<s.length;s.length===n||(0,A.J)(s),++o)B.c.v(p,A.a([A.d(s[o],k,k,k,k,k,D.axl,k,k,k),B.ai],t))
 B.c.v(e,A.a([A.u(k,A.w(p,B.n,k,B.d,B.e,0,B.j),B.h,k,k,new A.r(Am.ZT,k,q,r,k,k,B.l),k,k,k,k,B.b9,k,k,1/0),B.J],t))}s=l.y
 if(s.length!==0){r=i.j(0.14)
@@ -5332,7 +5332,7 @@ m=p.a=o.b
 o=m.d
 if(o==null||o.length===0)o=m.c
 B.c.v(t,A.a([new I.nz(o,m.b+" \xb7 "+A.n(J.v(n,"aberturas"))+" aberturas",B.ar,!0,!1,k,new C.dDq(p,v,r),k,k,"Abrir",B.dX,k,new A.z("resumos-em-alta-"+m.a,q),k,56,k),Z.f9],u))}t.push(B.ai)
-t.push(D.eop)
+t.push(D.eoo)
 return A.w(t,B.as,k,B.d,B.e,0,B.j)},
 $S:1664}
 C.dDq.prototype={
@@ -5648,7 +5648,7 @@ p=A.d(r.b,n,n,n,n,n,B.bu,n,n,n)
 o=r.x
 w.push(A.iv(!1,n,n,n,!0,n,n,n,!0,n,new A.z("fluxograma-cp-busca-artigo-"+s,u),new Bk.un(q,B.dQ,n,n,n,n),n,n,n,n,new C.ckV(d,r),!1,n,n,n,n,n,A.d("Codigo Penal, "+(o==null?"Art. "+s+"\xba":o),n,n,n,n,n,Ae.lO,n,n,n),n,p,n,n))}if(s===0)w.push(D.dlM)
 m=A.w(A.a([m,B.z,new A.bR(1,B.ap,A.bv(!0,n,w,n,n,n,n,n,B.C,!0),n)],l),B.i,n,B.d,B.F,0,B.j)
-return Ac.mJ(A.a([A.dr(D.eqK,n,n,n,new C.ckW(d),n,n)],l),B.y,new A.aa(420,n,m,n),n,n,D.esY)},
+return Ac.mJ(A.a([A.dr(D.eqJ,n,n,n,new C.ckW(d),n,n)],l),B.y,new A.aa(420,n,m,n),n,n,D.esY)},
 $S:z+35}
 C.ckT.prototype={
 $1(d){var w=this.a
@@ -5971,8 +5971,8 @@ D.aJT=new A.r(B.ao,null,null,null,null,null,B.af)
 D.aL3=new A.r(B.y,null,P.tS,B.Kx,null,null,B.l)
 D.aL8=new A.r(B.y,null,P.tS,AY.Kw,null,null,B.l)
 D.aLG=new A.r(B.y,null,P.tS,null,null,null,B.l)
-D.eod=new A.H("Carregando o resumo do artigo...",null,B.hZ,null,null,null,null,null,null,null,null)
-D.cBJ=w([AH.Lb,B.a7,D.eod],x.p)
+D.eoc=new A.H("Carregando o resumo do artigo...",null,B.hZ,null,null,null,null,null,null,null,null)
+D.cBJ=w([AH.Lb,B.a7,D.eoc],x.p)
 D.b0b=new A.eb(B.C,B.d,B.F,B.i,null,B.j,null,0,D.cBJ,null)
 D.aRn=new A.cZ(B.v,null,null,D.b0b,null)
 D.ne=new A.E(1,0.6392156862745098,0.9019607843137255,0.20784313725490197,B.p)
@@ -6360,8 +6360,8 @@ D.bcT=new O.a9F(2)
 D.d6o=new A.dy([0,A5.uS,1,D.bcT],A.G("dy<p,zb>"))
 D.ddn=new C.YV(null,null)
 D.dkx=new A.B(B.ju,D.y8,null)
-D.eqg=new A.H("Sem conte\xfado neste t\xf3pico.",null,B.fb,null,null,null,null,null,null,null,null)
-D.dkY=new A.B(Be.jv,D.eqg,null)
+D.eqf=new A.H("Sem conte\xfado neste t\xf3pico.",null,B.fb,null,null,null,null,null,null,null,null)
+D.dkY=new A.B(Be.jv,D.eqf,null)
 D.fhK=new A.z("resumos-lei-seca-lei-vazia",x.O)
 D.eiM=new A.H("Nenhuma lei com esse nome no cat\xe1logo.",null,B.hZ,null,null,null,null,null,null,null,D.fhK)
 D.dlf=new A.B(BB.N0,D.eiM,null)
@@ -6371,8 +6371,8 @@ D.enS=new A.H("Nenhum fluxograma encontrado.",null,Ae.lO,null,null,null,null,nul
 D.dlM=new A.B(B.ih,D.enS,null)
 D.eeP=new A.H("Modo revis\xe3o: responda de cabe\xe7a e toque para conferir.",null,Q.be,null,null,null,null,null,null,null,null)
 D.dlN=new A.B(AF.mi,D.eeP,null)
-D.erB=new A.H("Carregando os artigos publicados...",null,B.hZ,null,null,null,null,null,null,null,null)
-D.cpE=w([AH.Lb,B.a7,D.erB],x.p)
+D.erA=new A.H("Carregando os artigos publicados...",null,B.hZ,null,null,null,null,null,null,null,null)
+D.cpE=w([AH.Lb,B.a7,D.erA],x.p)
 D.b_t=new A.eb(B.C,B.d,B.e,B.i,null,B.j,null,0,D.cpE,null)
 D.dm6=new A.B(AA.qY,D.b_t,null)
 D.byY=new A.a7(AG.pg,26,B.ao,null,null,null)
@@ -6490,12 +6490,12 @@ D.awC=new A.t(!0,B.bk,null,null,null,null,13,B.T,null,1,null,null,null,null,null
 D.ekt=new A.H("Anota\xe7\xf5es",null,D.awC,null,null,null,null,null,null,null,null)
 D.elt=new A.H("Abrindo o resumo...",null,Ax.mX,null,null,null,null,null,null,null,null)
 D.enI=new A.H("N\xe3o foi poss\xedvel abrir",null,Ay.bY,null,null,null,null,null,null,null,null)
-D.eop=new A.H("Disciplinas fundamentais para estudo di\xe1rio:",null,Y.fa,null,null,null,null,null,null,null,null)
-D.eoI=new A.H("Perguntas",null,D.awC,null,null,null,null,null,null,null,null)
+D.eoo=new A.H("Disciplinas fundamentais para estudo di\xe1rio:",null,Y.fa,null,null,null,null,null,null,null,null)
+D.eoH=new A.H("Perguntas",null,D.awC,null,null,null,null,null,null,null,null)
 D.e_V=new A.t(!0,A0.m9,null,null,null,null,11,B.T,null,1.1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eoR=new A.H("PEGADINHAS",null,D.e_V,null,null,null,null,null,null,null,null)
+D.eoQ=new A.H("PEGADINHAS",null,D.e_V,null,null,null,null,null,null,null,null)
 D.eaA=new A.t(!0,D.ne,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eqK=new A.H("Fechar",null,D.eaA,null,null,null,null,null,null,null,null)
+D.eqJ=new A.H("Fechar",null,D.eaA,null,null,null,null,null,null,null,null)
 D.esY=new A.H("Pesquisar fluxograma",null,B.bu,null,null,null,null,null,null,null,null)
 D.aU2=new A.E(1,0.8588235294117647,0.9176470588235294,0.996078431372549,B.p)
 D.e1C=new A.t(!0,D.aU2,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -6549,4 +6549,4 @@ D.fmD=new Au.T_(32,B.a0,null)})();(function staticFields(){$.a4I=A.K(x.N,A.G("lO
 $.eaC=A.K(x.N,A.G("a9<lO?>"))
 $.el2=A.K(x.N,A.G("+(aL,N<ms>)"))
 $.el1=A.K(x.N,A.G("+(aL,ms)"))})()};
-(a=>{a["9UnKdiOLIhEk2Dt9esCgqur+t9Y="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["z8HZn8ccrdMtfPH2eGNFPI3gm0I="]=a.current})($__dart_deferred_initializers__);

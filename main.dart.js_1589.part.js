@@ -1036,7 +1036,7 @@ v.push(new E.dh(new B.B(new B.P(t,t,t,t),B.fv(B.d("Mostrar mais ("+p.ay+" de "+w
 r=p.gQ3()
 w=x.p
 v=B.a([p.bih("Em alta",A6.re,"As mais ouvidas por todos os alunos")],w)
-if(r.length===0)v.push(new B.B(new B.P(p.gk_(),0,p.gk_(),8),D.eqk,o))
+if(r.length===0)v.push(new B.B(new B.P(p.gk_(),0,p.gk_(),8),D.eqj,o))
 else{t=p.gk_()
 q=r.length
 if(q>12)q=12
@@ -2106,8 +2106,8 @@ D.ekg=new B.H("Relev\xe2ncia",null,C.bu,null,null,null,null,null,null,null,null)
 D.dy7=new F.wN("relevancia",D.ekg,null,x._)
 D.ess=new B.H("T\xedtulo de A a Z",null,C.bu,null,null,null,null,null,null,null,null)
 D.dy8=new F.wN("titulo",D.ess,null,x._)
-D.eq3=new B.H("\xc1rea e mat\xe9ria",null,C.bu,null,null,null,null,null,null,null,null)
-D.dyc=new F.wN("area",D.eq3,null,x._)
+D.eq2=new B.H("\xc1rea e mat\xe9ria",null,C.bu,null,null,null,null,null,null,null,null)
+D.dyc=new F.wN("area",D.eq2,null,x._)
 D.cma=w([D.dy7,D.dy8,D.dyc],x.P)
 D.dEz=new B.X("favoritas","Favoritas")
 D.dDR=new B.X("baixadas","Baixadas")
@@ -2153,8 +2153,8 @@ D.dhv={"\xe1":0,"\xe0":1,"\xe2":2,"\xe3":3,"\xe4":4,"\xe9":5,"\xe8":6,"\xea":7,"
 D.d0t=new B.a4(D.dhv,["a","a","a","a","a","e","e","e","e","i","i","i","o","o","o","o","o","u","u","u","u","c","n","",""],B.G("a4<c,c>"))
 D.emE=new B.H("Ouvir a seguir",null,C.bu,null,null,null,null,null,null,null,null)
 D.dy9=new F.wN("proxima",D.emE,null,x._)
-D.eq0=new B.H("Adicionar ao fim da fila",null,C.bu,null,null,null,null,null,null,null,null)
-D.dya=new F.wN("fila",D.eq0,null,x._)
+D.eq_=new B.H("Adicionar ao fim da fila",null,C.bu,null,null,null,null,null,null,null,null)
+D.dya=new F.wN("fila",D.eq_,null,x._)
 D.ejm=new B.H("Detalhes da aula",null,C.bu,null,null,null,null,null,null,null,null)
 D.dyb=new F.wN("detalhes",D.ejm,null,x._)
 D.cse=w([C.Jo,Aj.Pv],x.p)
@@ -2163,8 +2163,8 @@ D.ejY=new B.H("Removida de Baixados neste aparelho.",null,null,null,null,null,nu
 D.dWr=new B.eu(D.ejY,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
 D.efx=new B.H("Aula dispon\xedvel offline neste aparelho.",null,null,null,null,null,null,null,null,null,null)
 D.dWO=new B.eu(D.efx,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
-D.epf=new B.H("Baixando aula para offline\u2026",null,null,null,null,null,null,null,null,null,null)
-D.dX2=new B.eu(D.epf,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
+D.epe=new B.H("Baixando aula para offline\u2026",null,null,null,null,null,null,null,null,null,null)
+D.dX2=new B.eu(D.epe,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
 D.awG=new B.t(!0,C.ca,null,null,null,null,11,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.e4k=new B.t(!0,C.b8,null,null,null,null,null,null,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.e7F=new B.t(!0,C.ca,null,null,null,null,12.5,C.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -2176,7 +2176,7 @@ D.edb=new B.t(!0,C.f,null,null,null,null,17,C.al,null,0.7,null,null,1.02,null,nu
 D.ek4=new B.H("Ouvir a seguir",null,null,null,null,null,null,null,null,null,null)
 D.ekn=new B.H("O cat\xe1logo n\xe3o veio. Verifique sua conex\xe3o e tente de novo.",null,V.AQ,C.I,null,null,null,null,null,null,null)
 D.eei=new B.t(!0,C.ca,null,null,null,null,13,null,null,null,null,null,1.4,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eqk=new B.H("Ainda sem aulas ouvidas registradas. O Em Alta nasce das ouvidas de verdade.",null,D.eei,null,null,null,null,null,null,null,null)
+D.eqj=new B.H("Ainda sem aulas ouvidas registradas. O Em Alta nasce das ouvidas de verdade.",null,D.eei,null,null,null,null,null,null,null,null)
 D.etd=new B.H("N\xe3o foi poss\xedvel carregar as audioaulas",null,Q.cK,C.I,null,null,null,null,null,null,null)
 D.fcu=new B.z("fechar-todas-areas-audioaulas",x.O)
 D.fea=new B.z("mini-player-tocar",x.O)
@@ -2185,4 +2185,4 @@ D.fgm=new B.z("voltar-topo-audioaulas",x.O)
 D.fgQ=new B.z("mini-player-audio",x.O)
 D.fic=new B.z("audioaulas-filtros-busca",x.O)})();(function staticFields(){$.e5i=null})();(function lazyInitializers(){var w=a.lazyFinal
 w($,"fcq","ex9",()=>B.ls(null))})()};
-(a=>{a["HXpb9Gp8mWJUyQpA11el9ePPDIA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["WP2C/rkBw966kBolDOpvNJxyZQ0="]=a.current})($__dart_deferred_initializers__);

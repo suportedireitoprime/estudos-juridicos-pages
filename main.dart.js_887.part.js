@@ -2028,7 +2028,7 @@ return A.b(A.af(i,!1).al(A.bm(new B.cwW(b0,s,b3,r),null,y.z)),$async$y0)
 case 8:case 1:return A.k(v,w)
 case 2:return A.j(t.at(-1),w)}})
 return A.l($async$y0,w)},
-bND(){var x,w=this,v=null,u=B.f5(J.v(w.CW,"total")),t=B.f5(J.v(w.CW,"acertos")),s=u===0?0:C.k.a6(C.m.K(t,0,u)*100/u),r=new B.czx(),q=""+s+"%",p=y.p,o=A.a([A.cN(0,new A.bM(C.aE,v,v,A.r0(C.v,A.dY("assets/images/praticar/praticar-questoes.webp",C.b2,v,360,v,v,new B.czw(),!1,C.b5,C.cT,!0,v,v,v,v,v),v,0.44),v),v,0,0,0),new A.B(N.Nt,A.F(A.a([new A.aa(72,72,new A.aK(C.v,v,C.X,C.u,A.a([new A.aa(64,64,A.a7E(Y.dR,C.f,v,v,v,v,v,4.5,s/100,v),v),A.w(A.a([A.d(q,v,v,v,v,v,C.c9,v,v,v),D.eoC],p),C.i,v,C.aq,C.e,0,C.j)],p),v),v),C.cd,A.a1(new A.B(Ar.DA,A.w(A.a([D.bcI,D.bcP,C.aa,D.egr],p),C.n,v,C.d,C.e,0,C.j),v),1)],p),C.i,v,C.d,C.e,0,v),v)],p),n=w.w?B.rO(u):"..."
+bND(){var x,w=this,v=null,u=B.f5(J.v(w.CW,"total")),t=B.f5(J.v(w.CW,"acertos")),s=u===0?0:C.k.a6(C.m.K(t,0,u)*100/u),r=new B.czx(),q=""+s+"%",p=y.p,o=A.a([A.cN(0,new A.bM(C.aE,v,v,A.r0(C.v,A.dY("assets/images/praticar/praticar-questoes.webp",C.b2,v,360,v,v,new B.czw(),!1,C.b5,C.cT,!0,v,v,v,v,v),v,0.44),v),v,0,0,0),new A.B(N.Nt,A.F(A.a([new A.aa(72,72,new A.aK(C.v,v,C.X,C.u,A.a([new A.aa(64,64,A.a7E(Y.dR,C.f,v,v,v,v,v,4.5,s/100,v),v),A.w(A.a([A.d(q,v,v,v,v,v,C.c9,v,v,v),D.eoB],p),C.i,v,C.aq,C.e,0,C.j)],p),v),v),C.cd,A.a1(new A.B(Ar.DA,A.w(A.a([D.bcI,D.bcP,C.aa,D.egr],p),C.n,v,C.d,C.e,0,C.j),v),1)],p),C.i,v,C.d,C.e,0,v),v)],p),n=w.w?B.rO(u):"..."
 n=r.$3("RESPONDIDAS",n,B.enD(w))
 q=w.w?q:"..."
 q=r.$4$cor("TAXA DE ACERTO",q,B.e8A(w),C.cV)
@@ -2243,7 +2243,7 @@ q=A.dm(q,g,0)}else q=!0
 if(q)t.push(r)}w=A.q(22)
 s=A.ah(C.a0,1)
 r=y.p
-w=A.a([D.eht,C.a7,A.u(k,A.w(A.a([D.ei4,D.ers,C.z,A.d3(k,C.t,!1,k,!0,C.u,k,A.d5(),h,k,k,k,k,k,2,D.bC_,C.E,!0,k,k,!0,k,!1,k,C.aT,k,k,k,k,k,k,k,k,k,1,k,k,!1,"\u2022",k,k,k,k,k,!1,k,k,!1,k,!0,k,C.an,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.ah,k,C.b1,k,k,k,k),C.z,new A.aa(1/0,50,S.dd(AR.EP,k,D.eoD,new B.cx4(l,h,e),k),k)],r),C.n,k,C.d,C.e,0,C.j),C.h,k,k,new A.r(C.y,k,s,w,k,k,C.l),k,k,k,k,C.ad,k,k,k),C.cS,D.etS,C.Z],r)
+w=A.a([D.eht,C.a7,A.u(k,A.w(A.a([D.ei4,D.err,C.z,A.d3(k,C.t,!1,k,!0,C.u,k,A.d5(),h,k,k,k,k,k,2,D.bC_,C.E,!0,k,k,!0,k,!1,k,C.aT,k,k,k,k,k,k,k,k,k,1,k,k,!1,"\u2022",k,k,k,k,k,!1,k,k,!1,k,!0,k,C.an,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.ah,k,C.b1,k,k,k,k),C.z,new A.aa(1/0,50,S.dd(AR.EP,k,D.eoC,new B.cx4(l,h,e),k),k)],r),C.n,k,C.d,C.e,0,C.j),C.h,k,k,new A.r(C.y,k,s,w,k,k,C.l),k,k,k,k,C.ad,k,k,k),C.cS,D.etS,C.Z],r)
 if(f.length===0&&t.length===0)w.push(new G.lc(x?i:"Nenhum caderno ou modelo encontrado para essa busca.",C.pk,k))
 else{x=A.a([],r)
 for(s=f.length,v=0;v<f.length;f.length===s||(0,A.J)(f),++v){u=f[v]
@@ -2295,7 +2295,7 @@ a3=A.I(a3,a3.$ti.i("L.E"))
 q=a3}}a3=y.p
 x=A.a([],a3)
 for(w=A.a([D.dFI],y.I),v=a4.$ti.i("bw<1,2>"),C.c.v(w,A.eQ(new A.bw(a4,v),new B.cyV(),v.i("L.E"),y.B)),w.push(D.dE5),v=w.length,p=0;p<w.length;w.length===v||(0,A.J)(w),++p){o=w[p]
-x.push(new A.B(An.iQ,new K.WV(o.b,g.dx===o.a,C.o,new B.cyW(g,o),f),f))}x=A.a([D.ekM,D.eok,C.a7,A.dn(A.F(x,C.i,f,C.d,C.e,0,f),f,C.E,f,f,f,f,!1,C.a9),C.J],a3)
+x.push(new A.B(An.iQ,new K.WV(o.b,g.dx===o.a,C.o,new B.cyW(g,o),f),f))}x=A.a([D.ekM,D.eoj,C.a7,A.dn(A.F(x,C.i,f,C.d,C.e,0,f),f,C.E,f,f,f,f,!1,C.a9),C.J],a3)
 if(q.length===0)x.push(A.d(g.dx==="conquistas"?"Nenhuma medalha ainda. Conclua um desafio para ver sua primeira conquista aqui.":"Nenhum desafio dispon\xedvel agora. Entre na conta para carregar suas trilhas.",f,f,f,f,f,C.j9,f,f,f))
 for(w=q.length,p=0;p<q.length;q.length===w||(0,A.J)(q),++p){n=q[p]
 v=new A.ao(22,22)
@@ -2559,7 +2559,7 @@ d=A.q(26)
 if(e>0){x=e===1?"quest\xe3o para revisar":"quest\xf5es para revisar"
 x=""+e+" "+x}else x="Sua revis\xe3o est\xe1 em dia!"
 w=y.p
-w=A.a([A.u(g,A.w(A.a([D.bA7,C.Z,A.d(x,g,g,g,g,g,C.km,g,g,g),C.ai,D.eoY,C.J,new A.aa(1/0,52,A.cM(M.ayI,g,new B.cAQ(k,a2),A.c_(C.f,g,g,g,g,C.eZ,g,g,g,g,g,g,g,g)),g)],w),C.n,g,C.d,C.e,0,C.j),C.h,g,g,new A.r(g,g,g,d,g,D.c3l,C.l),g,g,g,g,C.an,g,g,g),C.cS,D.elo,C.z],w)
+w=A.a([A.u(g,A.w(A.a([D.bA7,C.Z,A.d(x,g,g,g,g,g,C.km,g,g,g),C.ai,D.eoX,C.J,new A.aa(1/0,52,A.cM(M.ayI,g,new B.cAQ(k,a2),A.c_(C.f,g,g,g,g,C.eZ,g,g,g,g,g,g,g,g)),g)],w),C.n,g,C.d,C.e,0,C.j),C.h,g,g,new A.r(g,g,g,d,g,D.c3l,C.l),g,g,g,g,C.an,g,g,g),C.cS,D.elo,C.z],w)
 d=m.length
 if(d===0){if(a0.a===0)d="Responda algumas quest\xf5es e os erros para revisar aparecem aqui por \xe1rea."
 else d=n.length===0?"Nenhum erro registrado por \xe1rea. Sua revis\xe3o est\xe1 em dia.":"Nenhuma \xe1rea com erros encontrada para essa busca."
@@ -4184,7 +4184,7 @@ return A.l($async$$0,w)},
 $S:3}
 B.cA8.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q,p,o=null,n=A.q(20),m=this.a,l=m.b
-n=AU.RM(o,o,o,new B.cA2(m,e),o,new A.bi(n,C.bo),A.d("Todos os dias selecionados \xe0s "+l,o,o,o,o,o,o,o,o,o),C.y,D.eoy,m.a)
+n=AU.RM(o,o,o,new B.cA2(m,e),o,new A.bi(n,C.bo),A.d("Todos os dias selecionados \xe0s "+l,o,o,o,o,o,o,o,o,o),C.y,D.eox,m.a)
 l=A.iv(!1,o,o,o,!0,o,o,o,!0,o,o,A7.a4x,o,o,o,o,new B.cA3(m,d,e),!1,o,o,new A.bi(A.q(20),C.bo),o,o,o,C.y,A8.ayt,A.d(l,o,o,o,o,o,C.hm,o,o,o),o)
 x=y.p
 w=A.a([],x)
@@ -4193,7 +4193,7 @@ w.push(AP.ehI(o,o,A.d(u.b,o,o,o,o,o,o,o,o,o),o,new B.cA4(m,e,u),m.c.k(0,u.a),o,o
 t=A.a([],x)
 for(v=0;v<4;++v){s=D.c5P[v]
 t.push(Am.km(o,o,A.d(""+s+" quest\xf5es",o,o,o,o,o,o,o,o,o),o,o,new B.cA5(m,e,s),o,m.d===s,C.o,o,o,o))}r=this.b
-m=A.a([D.ei8,D.eqQ,C.bz,n,C.a7,l,C.J,D.ena,C.L,w,C.J,D.efb,C.L,A.cE(C.aG,t,C.aX,o,0,8),C.aR,A.cM(D.emP,o,new B.cA6(m,r,d),o)],x)
+m=A.a([D.ei8,D.eqP,C.bz,n,C.a7,l,C.J,D.ena,C.L,w,C.J,D.efb,C.L,A.cE(C.aG,t,C.aX,o,0,8),C.aR,A.cM(D.emP,o,new B.cA6(m,r,d),o)],x)
 if(J.c5(r.fr)){n=A.a([C.bp,D.ehV],x)
 for(l=J.ag(r.fr);l.t();){x=l.gC(l)
 w=J.R(x)
@@ -4436,8 +4436,8 @@ D.aSs=new A.i4(2,null,null,null,null,C.a6,null,null,null,null)
 D.dV_=new A.aa(16,16,D.aSs,null)
 D.fdm=new A.z("sem-passo",y.O)
 D.dVr=new A.aa(0,0,null,D.fdm)
-D.eor=new A.H("N\xe3o excluiu o caderno na conta agora. Tente de novo.",null,null,null,null,null,null,null,null,null,null)
-D.dWp=new A.eu(D.eor,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
+D.eoq=new A.H("N\xe3o excluiu o caderno na conta agora. Tente de novo.",null,null,null,null,null,null,null,null,null,null)
+D.dWp=new A.eu(D.eoq,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
 D.euO=new A.H("Lembrete salvo",null,null,null,null,null,null,null,null,null,null)
 D.dWs=new A.eu(D.euO,null,null,null,null,null,null,null,null,null,null,null,null,C.ab,!1,null,null,null,C.u,null)
 D.emM=new A.H("N\xe3o excluiu a sess\xe3o na conta agora. Tente de novo.",null,null,null,null,null,null,null,null,null,null)
@@ -4464,14 +4464,14 @@ D.edW=new A.t(!0,C.cr,null,null,null,null,null,C.q,null,null,null,null,null,null
 D.ayv=new A.H("Limpar",null,D.edW,null,null,null,null,null,null,null,null)
 D.ena=new A.H("Dias da semana",null,C.bj,null,null,null,null,null,null,null,null)
 D.enn=new A.H("Recomendado",null,AG.axQ,null,null,null,null,null,null,null,null)
-D.eok=new A.H("Const\xe2ncia vale mais que pressa",null,C.ci,null,null,null,null,null,null,null,null)
-D.eoy=new A.H("Lembrete por hor\xe1rio",null,C.bj,null,null,null,null,null,null,null,null)
+D.eoj=new A.H("Const\xe2ncia vale mais que pressa",null,C.ci,null,null,null,null,null,null,null,null)
+D.eox=new A.H("Lembrete por hor\xe1rio",null,C.bj,null,null,null,null,null,null,null,null)
 D.eat=new A.t(!0,A2.ur,null,null,null,null,7,C.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eoC=new A.H("ACERTO",null,D.eat,null,null,null,null,null,null,null,null)
-D.eoD=new A.H("Escolher filtros e salvar",null,null,null,null,null,C.x,null,1,null,null)
-D.eoY=new A.H("Volte no que voc\xea errou e fixe de vez.",null,C.j8,null,null,null,null,null,null,null,null)
-D.eqQ=new A.H("Hora de praticar quest\xf5es",null,C.ci,null,null,null,null,null,null,null,null)
-D.ers=new A.H("D\xea um nome e escolha os filtros.",null,R.be,null,null,null,null,null,null,null,null)
+D.eoB=new A.H("ACERTO",null,D.eat,null,null,null,null,null,null,null,null)
+D.eoC=new A.H("Escolher filtros e salvar",null,null,null,null,null,C.x,null,1,null,null)
+D.eoX=new A.H("Volte no que voc\xea errou e fixe de vez.",null,C.j8,null,null,null,null,null,null,null,null)
+D.eqP=new A.H("Hora de praticar quest\xf5es",null,C.ci,null,null,null,null,null,null,null,null)
+D.err=new A.H("D\xea um nome e escolha os filtros.",null,R.be,null,null,null,null,null,null,null,null)
 D.etS=new A.H("Modelos",null,C.jT,null,null,null,null,null,null,null,null)
 D.euR=new A.H("Ordem",null,C.dp,null,null,null,null,null,null,null,null)
 D.ewb=new K.Gz("LEIS MAIS COBRADAS",C.cr,"OAB e concurso",null)
@@ -4492,4 +4492,4 @@ D.fjT=new A.z("filtro-questoes-assuntos-estado",y.O)
 D.fk5=new A.z("filtro-questoes-titulo",y.O)
 D.fml=new G.lc("Sem quest\xf5es nesta categoria ainda.",A3.yT,null)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"fji","eeo",()=>A.ls("linhasContagemQuestoes"))})()};
-(a=>{a["yuEunEocbYZybInVtdKXzeDY9lA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["RUj+7A9z70nBgCNUwrsLVMDJo8Q="]=a.current})($__dart_deferred_initializers__);

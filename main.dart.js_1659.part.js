@@ -128,8 +128,8 @@ case 3:x=1
 break
 case 1:return C.k(v,w)}})
 return C.l($async$ZH,w)},
-A(d){var x,w,v=this,u=null,t=v.f===B.Jt,s=C.eT(u,D.K,u,u,0,u,u,u,u,u,B.epd,u),r=y.u
-r=C.a([new C.B(B.a1m,C.F(C.a([E.km(u,B.fhB,G.ayB,u,u,new A.cdu(v),u,!t,u,u,u,u),D.N,E.km(u,B.fm3,B.eqI,u,u,new A.cdv(v),u,t,u,u,u,u)],r),D.i,u,D.d,D.e,0,u),u)],r)
+A(d){var x,w,v=this,u=null,t=v.f===B.Jt,s=C.eT(u,D.K,u,u,0,u,u,u,u,u,B.epc,u),r=y.u
+r=C.a([new C.B(B.a1m,C.F(C.a([E.km(u,B.fhB,G.ayB,u,u,new A.cdu(v),u,!t,u,u,u,u),D.N,E.km(u,B.fm3,B.eqH,u,u,new A.cdv(v),u,t,u,u,u,u)],r),D.i,u,D.d,D.e,0,u),u)],r)
 if(t)r.push(new C.aa(u,42,H.fX(!0,u,u,new A.cdw(v),9,u,D.cg,u,u,D.a9,new A.cdx(),!1),u))
 x=t?"Pesquisar mat\xe9ria, tema ou artigo, exemplo Penal artigo 5":"Pesquisar lei e artigo, exemplo artigo 5 do C\xf3digo Penal"
 w=C.bd(u,u,u,u,B.bwX,u,u,v.gbM8(),u,u,u,"Pesquisar",u)
@@ -300,11 +300,11 @@ B.ceT=x(["tribut\xe1rio","tributo","imposto","ctn"],y.x)
 B.dc_=new A.wz("Tribut\xe1rio","ctn",1,B.ceT)
 B.Gu=x([B.dc3,B.dc5,B.dc6,B.dc2,B.dc1,B.dc4,B.dc7,B.dc0,B.dc_],C.G("o<wz>"))
 B.e6f=new C.t(!0,D.m6,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.epd=new C.H("Atlas Jur\xeddico",null,null,null,null,null,null,null,null,null,null)
-B.eqI=new C.H("Mat\xe9rias",null,null,null,null,null,null,null,null,null,null)
+B.epc=new C.H("Atlas Jur\xeddico",null,null,null,null,null,null,null,null,null,null)
+B.eqH=new C.H("Mat\xe9rias",null,null,null,null,null,null,null,null,null,null)
 B.az1=new A.aKx(0,"leis")
 B.Jt=new A.aKx(1,"materias")
 B.fhl=new C.z("atlas-busca",y.q)
 B.fhB=new C.z("atlas-busca-leis",y.q)
 B.fm3=new C.z("atlas-busca-materias",y.q)})()};
-(a=>{a["muUC77/KbflkssGRb+5ZtScBwCw="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["pZIPcKCxhz9rgtGmBjaGDATJ+hE="]=a.current})($__dart_deferred_initializers__);

@@ -684,7 +684,7 @@ o=B.f.j(0.25)
 b6=new A.aK(B.Q,b8,B.X,B.u,A.a([b5,c1,A.b9(c4,new A.dS(!u,A.qR(Q.NW(A.b3(!1,B.H,!0,b8,A.aG(!1,b8,!0,Ae.auU,B.bb,!0,b8,b8,b8,b8,D.fd7,b8,b8,b8,b8,b8,b8,new C.dgn(b7),b8,b8,b8,b8,b8,b8,b8),B.h,B.o,10,b8,b8,new A.hz(0,new A.at(o,1,B.B,-1)),b8,b8,B.U),B.ac,B.cR,p),B.ac,B.cR,t),b8),b8,b8,b8,c3,b8,b8)],f),b8)
 if(!k)return A.bC(b8,b8,b6,b8,b8,b8)
 c1=l>=1280?360:340
-return A.bC(b8,b8,A.F(A.a([new C.acs(b9,B.o,c1,b7.gbDr(),b8),A.a1(A.w(A.a([A.u(b8,A.F(A.a([A.dr(D.elO,b8,b8,b8,new C.dgo(c6),b8,b8),N.jF,A.dr(A7.ayB,b8,b8,b8,new C.dgp(c6),b8,b8),N.jF,A.a1(A.d(b7.a.c.a,b8,1,B.x,b8,b8,D.ebO,b8,b8,b8),1),A8.dd(D.bxF,b8,D.eqr,new C.dgq(c6),A.c_(b8,b8,b8,b8,b8,b8,b8,E.auF,B.cg,b8,b8,b8,b8,b8))],f),B.i,b8,B.d,B.e,0,b8),B.h,b8,b8,D.aKr,b8,52,b8,b8,B.lp,b8,b8,b8),A.a1(b6,1)],f),B.i,b8,B.d,B.e,0,B.j),1)],f),B.i,b8,B.d,B.e,0,b8),b8,b8,b8)}}
+return A.bC(b8,b8,A.F(A.a([new C.acs(b9,B.o,c1,b7.gbDr(),b8),A.a1(A.w(A.a([A.u(b8,A.F(A.a([A.dr(D.elO,b8,b8,b8,new C.dgo(c6),b8,b8),N.jF,A.dr(A7.ayB,b8,b8,b8,new C.dgp(c6),b8,b8),N.jF,A.a1(A.d(b7.a.c.a,b8,1,B.x,b8,b8,D.ebO,b8,b8,b8),1),A8.dd(D.bxF,b8,D.eqq,new C.dgq(c6),A.c_(b8,b8,b8,b8,b8,b8,b8,E.auF,B.cg,b8,b8,b8,b8,b8))],f),B.i,b8,B.d,B.e,0,b8),B.h,b8,b8,D.aKr,b8,52,b8,b8,B.lp,b8,b8,b8),A.a1(b6,1)],f),B.i,b8,B.d,B.e,0,B.j),1)],f),B.i,b8,B.d,B.e,0,b8),b8,b8,b8)}}
 var z=a.updateTypes(["C(zO)","p(p,zO)","C(EB)","Lb()","a9<~>(EB)","a9<~>()","a0q(A,c8<O>,c8<O>)"])
 C.dQ9.prototype={
 $0(){var w,v,u,t=this.a
@@ -1247,8 +1247,8 @@ D.edg=new A.t(!0,B.cY,null,null,null,null,12,B.T,null,0.4,null,null,null,null,nu
 D.elO=new A.H("In\xedcio",null,null,null,null,null,null,null,null,null,null)
 D.e8N=new A.t(!0,B.f,null,null,null,null,12,B.T,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.emR=new A.H("PESQUISAR",null,D.e8N,null,null,null,null,null,null,null,null)
-D.eqr=new A.H("Voltar para o in\xedcio",null,null,null,null,null,null,null,null,null,null)
+D.eqq=new A.H("Voltar para o in\xedcio",null,null,null,null,null,null,null,null,null,null)
 D.fd7=new A.z("voltar-topo-lei",x.O)
 D.fhO=new A.z("barra-busca-lei",x.O)
 D.fiy=new A.z("busca-flutuante-lei",x.O)})();(function staticFields(){$.UQ=0})()};
-(a=>{a["yUMZUKk2o/NytivSHo/ohBJC2aQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["gJQiF2NggrvIIKe9V1gxhv1nYBw="]=a.current})($__dart_deferred_initializers__);

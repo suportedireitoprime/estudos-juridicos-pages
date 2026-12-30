@@ -1575,7 +1575,7 @@ k=l===1?"dia":"dias"
 j=g.e
 i=j>=6?", feito":", pendente"
 h=x.p
-r=A.a([A.u(f,A.w(A.a([m,C.ai,A.d(""+v+" desafios feitos \xb7 sequ\xeancia de "+l+" "+k+" \xb7 hoje "+j+" de 6 etapas"+i,f,f,f,f,f,D.e8j,f,f,f),C.ai,D.eeT,C.z,Ai.dd(Ay.ka,D.fee,D.epM,g.r,A.c_(C.h7,f,f,f,f,C.f,f,f,f,f,f,f,f,f))],h),C.n,f,C.d,C.e,0,C.j),C.h,f,f,n,f,f,f,f,C.ad,f,f,f),new B.Nb(C.jG[A.cK(u)-1]+" de "+A.cO(u),f),A.oi(f,C.E,D.dVO,new B.d8R(g,p,e),p+A.dk(r),f,f,C.d6,!0),D.fuZ],h)
+r=A.a([A.u(f,A.w(A.a([m,C.ai,A.d(""+v+" desafios feitos \xb7 sequ\xeancia de "+l+" "+k+" \xb7 hoje "+j+" de 6 etapas"+i,f,f,f,f,f,D.e8j,f,f,f),C.ai,D.eeT,C.z,Ai.dd(Ay.ka,D.fee,D.epL,g.r,A.c_(C.h7,f,f,f,f,C.f,f,f,f,f,f,f,f,f))],h),C.n,f,C.d,C.e,0,C.j),C.h,f,f,n,f,f,f,f,C.ad,f,f,f),new B.Nb(C.jG[A.cK(u)-1]+" de "+A.cO(u),f),A.oi(f,C.E,D.dVO,new B.d8R(g,p,e),p+A.dk(r),f,f,C.d6,!0),D.fuZ],h)
 e=d.length
 if(e===0)r.push(D.fuN)
 else for(t=0;t<d.length;d.length===e||(0,A.J)(d),++t){s=d[t]
@@ -1687,7 +1687,7 @@ $1(d){return d.a===this.a.a-1},
 $S:z+2}
 B.dix.prototype={
 $1(d){var w=null,v=A.d("Voc\xea ainda n\xe3o concluiu a li\xe7\xe3o do "+this.a.gec()+". Quer abrir a do "+this.b.gec()+" mesmo assim?",w,w,w,w,w,w,w,w,w)
-return N.mJ(A.a([A.dr(C.lS,w,w,w,new B.diu(d),w,w),A.cM(Aq.B4,w,new B.div(d),w)],x.p),w,v,w,w,D.eqy)},
+return N.mJ(A.a([A.dr(C.lS,w,w,w,new B.diu(d),w,w),A.cM(Aq.B4,w,new B.div(d),w)],x.p),w,v,w,w,D.eqx)},
 $S:z+4}
 B.diu.prototype={
 $0(){A.af(this.a,!1).aK(!1)
@@ -1858,7 +1858,7 @@ $1(d){return new B.Sg(null)},
 $S:z+18}
 B.diY.prototype={
 $1(d){var w=null,v=this.a,u=this.b,t=A.d("N\xe3o consegui abrir "+v.a3A(u)+" agora. Confira a conex\xe3o e tente de novo.",w,w,w,w,w,w,w,w,w)
-return N.mJ(A.a([A.dr(C.lS,w,w,w,new B.diW(d),w,w),A.cM(C.cN,w,new B.diX(v,d,u),w)],x.p),w,t,D.ffx,w,D.eqx)},
+return N.mJ(A.a([A.dr(C.lS,w,w,w,new B.diW(d),w,w),A.cM(C.cN,w,new B.diX(v,d,u),w)],x.p),w,t,D.ffx,w,D.eqw)},
 $S:z+4}
 B.diW.prototype={
 $0(){A.af(this.a,!1).aK(null)
@@ -2544,8 +2544,8 @@ D.cNa=w(["Est\xe1 no artigo","N\xe3o est\xe1 no artigo"],x.s)
 D.afJ=w(["lei:cf","lei:cp","lei:cpc","lei:cc","lei:clt","lei:cpp","lei:ctn","lei:cdc"],x.s)
 D.amw=new A.a4(C.cI,[],A.G("a4<c,nI>"))
 D.d8K=new A.a4(C.an8,["A","A","A","A","A","E","E","E","E","I","I","I","I","O","O","O","O","O","U","U","U","U","C","N"],A.G("a4<c,c>"))
-D.es2=new A.H("Carregando t\xedtulos da lei",null,I.lO,C.I,null,null,null,null,null,null,null)
-D.cyw=w([D.La,C.a7,D.es2],x.p)
+D.es1=new A.H("Carregando t\xedtulos da lei",null,I.lO,C.I,null,null,null,null,null,null,null)
+D.cyw=w([D.La,C.a7,D.es1],x.p)
 D.b_x=new A.eb(C.C,C.d,C.e,C.i,null,C.j,null,0,D.cyw,null)
 D.dkB=new A.B(At.jx,D.b_x,null)
 D.dlK=new A.B(Z.kI,P.fN,null)
@@ -2554,12 +2554,12 @@ D.dlT=new A.B(C.c5,D.euv,null)
 D.egB=new A.H("Nenhum t\xedtulo com essa busca.",null,I.lO,C.I,null,null,null,null,null,null,null)
 D.dm4=new A.B(C.c5,D.egB,null)
 D.dm9=new A.B(T.pb,P.fN,null)
-D.erF=new A.H("Carregando artigos do t\xedtulo",null,I.lO,C.I,null,null,null,null,null,null,null)
-D.cQl=w([D.La,C.a7,D.erF],x.p)
+D.erE=new A.H("Carregando artigos do t\xedtulo",null,I.lO,C.I,null,null,null,null,null,null,null)
+D.cQl=w([D.La,C.a7,D.erE],x.p)
 D.b_D=new A.eb(C.C,C.d,C.e,C.i,null,C.j,null,0,D.cQl,null)
 D.dmh=new A.B(C.lq,D.b_D,null)
-D.erx=new A.H("C\xf3digo Penal, Parte Geral\nLei Seca, artigo por artigo",null,A2.axj,null,null,null,null,null,null,null,null)
-D.dmo=new A.B(AC.uC,D.erx,null)
+D.erw=new A.H("C\xf3digo Penal, Parte Geral\nLei Seca, artigo por artigo",null,A2.axj,null,null,null,null,null,null,null,null)
+D.dmo=new A.B(AC.uC,D.erw,null)
 D.fmm=new M.lc("Sem li\xe7\xf5es nesta categoria ainda.",AD.yT,null)
 D.dmr=new A.B(C.ad,D.fmm,null)
 D.dmv=new A.B(C.bM,H.Vr,null)
@@ -2567,8 +2567,8 @@ D.dAp=new A.X("Desempenho",C.f6)
 D.dFL=new A.X("Favoritos",C.d7)
 D.bA1=new A.a7(C.f6,24,F.eq,null,null,null)
 D.V9=new A.t(!0,C.f,null,null,null,null,18,C.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eqi=new A.H("Desempenho",null,D.V9,null,null,null,C.x,null,1,null,null)
-D.bbu=new A.aN(1,C.P,D.eqi,null)
+D.eqh=new A.H("Desempenho",null,D.V9,null,null,null,C.x,null,1,null,null)
+D.bbu=new A.aN(1,C.P,D.eqh,null)
 D.cYi=w([D.bA1,C.ag,D.bbu],x.p)
 D.dOl=new A.dl(C.a9,C.d,C.e,C.i,null,C.j,null,0,D.cYi,null)
 D.dfM={para:0,pela:1,pelo:2,pelas:3,pelos:4,como:5,quando:6,onde:7,sobre:8,entre:9,"ap\xf3s":10,antes:11,depois:12,desde:13,contra:14,sem:15,com:16,que:17,"n\xe3o":18,"ser\xe1":19,"ser\xe3o":20,"dever\xe1":21,"poder\xe1":22,pode:23,deve:24,art:25,artigo:26,"par\xe1grafo":27,inciso:28,"al\xednea":29,lei:30,forma:31,caso:32,casos:33,termos:34,disposto:35,seguinte:36,seguintes:37,respectivo:38,respectiva:39}
@@ -2600,9 +2600,9 @@ D.eeT=new A.H("Pontua\xe7\xe3o: 10 pontos por etapa e 50 por li\xe7\xe3o conclu\
 D.efe=new A.H("Todos os desafios",null,D.V9,null,null,null,null,null,null,null,null)
 D.egW=new A.H(y.h,null,D.awD,null,null,null,null,null,null,null,null)
 D.eh2=new A.H("Li\xe7\xe3o ainda sem texto aqui",null,null,null,null,null,null,null,null,null,null)
-D.epM=new A.H("Continuar desafio de hoje",null,null,null,null,null,null,null,null,null,null)
-D.eqx=new A.H("Li\xe7\xe3o n\xe3o carregou",null,null,null,null,null,null,null,null,null,null)
-D.eqy=new A.H("Pular a li\xe7\xe3o anterior?",null,null,null,null,null,null,null,null,null,null)
+D.epL=new A.H("Continuar desafio de hoje",null,null,null,null,null,null,null,null,null,null)
+D.eqw=new A.H("Li\xe7\xe3o n\xe3o carregou",null,null,null,null,null,null,null,null,null,null)
+D.eqx=new A.H("Pular a li\xe7\xe3o anterior?",null,null,null,null,null,null,null,null,null,null)
 D.etW=new A.H("N\xe3o foi poss\xedvel carregar os t\xedtulos agora.",null,I.lO,C.I,null,null,null,null,null,null,null)
 D.eu7=new A.H("N\xe3o foi poss\xedvel carregar os artigos agora.",null,I.lO,C.I,null,null,null,null,null,null,null)
 D.eya=new A9.oy("T\xedtulos",null,C.k7,F.eq,null)
@@ -2633,4 +2633,4 @@ D.fuZ=new B.Nb("Dias registrados",null)
 D.fv_=new B.Nb("Decks por categoria",null)
 D.fv0=new B.Nb("Leis mais cobradas",null)})();(function lazyInitializers(){var w=a.lazyFinal
 w($,"fk8","Am",()=>new B.cNe())})()};
-(a=>{a["NFk8UVK3HzrpDJL84iaMHn/mwek="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["RRj7AK/v4Aw65ob8yYzntjlEgvM="]=a.current})($__dart_deferred_initializers__);

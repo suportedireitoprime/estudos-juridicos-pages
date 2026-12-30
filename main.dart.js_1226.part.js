@@ -1176,7 +1176,7 @@ o=new A.ao(12,12)
 l.push(A.u(n,A.F(A.a([A.u(n,A.am(v.c,r,n,n,n,21),B.h,n,n,new A.r(q,n,new A.br(p,p,p,p),new A.aC(o,o,o,o),n,n,B.l),n,44,n,n,n,n,n,44),B.V,new A.aN(1,B.P,A.w(A.a([A.d(v.a,n,n,n,n,n,W.dM,n,n,n),B.cu,A.d(v.b,n,n,n,n,n,D.e91,n,n,n)],m),B.n,n,B.d,B.e,0,B.j),n)],m),B.n,n,B.d,B.e,0,n),B.h,n,n,new A.r(u,n,new A.br(t,t,t,t),new A.aC(s,s,s,s),n,n,B.l),n,n,n,Q.yl,B.ad,n,n,n))}u=H.eE.j(0.55)
 s=A.ah(B.a0,1)
 r=A.q(16)
-l.push(new A.B(D.b7p,A.u(n,A.w(A.a([D.dNX,B.z,D.er6],m),B.n,n,B.d,B.e,0,B.j),B.h,n,n,new A.r(u,n,s,r,n,n,B.l),n,n,n,n,B.an,n,n,n),n))
+l.push(new A.B(D.b7p,A.u(n,A.w(A.a([D.dNX,B.z,D.er5],m),B.n,n,B.d,B.e,0,B.j),B.h,n,n,new A.r(u,n,s,r,n,n,B.l),n,n,n,n,B.an,n,n,n),n))
 return A.w(l,B.n,n,B.d,B.e,0,B.j)},
 bfH(){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=this,i=null,h=j.e,g=x.p,f=A.a([j.afF("Central de avisos","Notifica\xe7\xf5es no WhatsApp","Escolha o que o Horus vai te avisar: leis novas, boletins, blog e atualiza\xe7\xf5es. Ative ou desative quando quiser.",B.iV)],g)
 if(!j.gzC()&&!j.f)f.push(new A.B(Ad.ym,A.u(i,D.dOS,B.h,i,i,new A.r(B.ar.j(0.1),i,A.ah(B.ar.j(0.45),1),A.q(16),i,i,B.l),i,i,i,i,B.b9,i,i,i),i))
@@ -1206,7 +1206,7 @@ else w=!1
 v=u.gaez()
 if(w){w=s.c
 w.toString
-m.push(A.F(A.a([A.a1(A.w(A.a([A.d(w,t,t,t,t,t,W.dM,t,t,t),D.em3],n),B.n,t,B.d,B.e,0,B.j),1),A.fA(Ae.Pp,t,D.epr,v,t)],n),B.i,t,B.d,B.e,0,t))}else m.push(new A.aa(1/0,44,A.cM(D.eiF,t,v,A.c_(E.fQ,t,t,t,t,B.f,t,t,t,t,t,t,t,t)),t))
+m.push(A.F(A.a([A.a1(A.w(A.a([A.d(w,t,t,t,t,t,W.dM,t,t,t),D.em3],n),B.n,t,B.d,B.e,0,B.j),1),A.fA(Ae.Pp,t,D.epq,v,t)],n),B.i,t,B.d,B.e,0,t))}else m.push(new A.aa(1/0,44,A.cM(D.eiF,t,v,A.c_(E.fQ,t,t,t,t,B.f,t,t,t,t,t,t,t,t)),t))
 return A.w(A.a([r,new A.B(B.cg,A.u(t,A.w(m,B.n,t,B.d,B.e,0,B.j),B.h,t,t,new A.r(q,t,p,o,t,t,B.l),t,t,t,t,B.ad,t,t,1/0),t)],n),B.n,t,B.d,B.e,0,B.j)},
 bfE(){return this.axC(!1)}}
 C.TW.prototype={
@@ -1406,7 +1406,7 @@ v=A.q(16)
 u=p.e
 t=p.f.a.a
 r=A.V("\\D",!0,!1,!1,!1)
-u=A.a([A.d(u.c+" "+A.a5(t,r,""),o,o,o,o,o,Al.cK,o,o,o),B.aa,D.ep5],w)
+u=A.a([A.d(u.c+" "+A.a5(t,r,""),o,o,o,o,o,Al.cK,o,o,o),B.aa,D.ep4],w)
 if(p.Q)B.c.v(u,A.a([B.L,D.ej6],w))
 B.c.v(j,A.a([A.u(o,A.w(u,B.i,o,B.d,B.e,0,B.j),B.h,o,o,new A.r(l,o,k,v,o,o,B.l),o,o,o,o,B.ad,o,o,o),B.aR,A.d3(o,B.t,!1,o,!0,B.u,o,A.d5(),p.r,o,o,o,o,o,2,p.aG8("Como o Horus deve te chamar?").c2i(""),B.E,!0,o,o,!0,o,!1,o,B.aT,o,o,o,D.ffM,o,o,o,40,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,B.an,o,o,o,o,o,o,o,o,o,o,o,B.bu,!0,B.ah,o,B.Uk,o,o,o,o),B.aR,new A.aa(o,52,A.cM(D.euY,D.feg,p.gbob(),A.c_(E.fQ,o,o,o,o,B.f,o,o,o,o,o,o,o,o)),o)],w))}return A.azq(o,B.y,new A.b6(B.oD,A.dn(A.w(j,B.as,o,B.d,B.F,0,B.j),o,B.E,o,B.c5,o,o,!1,B.C),o),o,o,o,D.b7d,o,B.HX,o,new A.bi(m,B.bo),o)}}
 C.a2D.prototype={
@@ -1415,7 +1415,7 @@ for(w=0;w<3;++w)s.push(new A.B(B.bl,A.F(A.a([D.btk,B.ag,new A.aN(1,B.P,A.d(D.cz8
 s.push(B.L)
 s.push(A8.e64(D.clc,v,B.b8,v,B.f,v,v,v,v,D.ejJ))
 s.push(B.z)
-s.push(new A.aa(1/0,52,A.cM(D.eqv,D.fbS,this.d,A.c_(B.o,v,v,v,v,B.f,v,v,v,v,v,v,v,v)),v))
+s.push(new A.aa(1/0,52,A.cM(D.equ,D.fbS,this.d,A.c_(B.o,v,v,v,v,B.f,v,v,v,v,v,v,v,v)),v))
 s.push(A.dr(T.Vt,v,v,v,new C.cns(d),v,v))
 return A.b3(!1,B.H,!0,B.jX,A.cp(!0,A.dn(A.w(s,B.i,v,B.d,B.F,0,B.j),v,B.E,v,D.b8z,v,v,!1,B.C),B.W,!1),B.a1,B.y,0,v,v,v,v,v,B.U)}}
 C.CS.prototype={
@@ -1465,7 +1465,7 @@ if(o.f){k=A.dY(m,B.v,n,540,n,n,n,!1,B.b5,B.cT,!1,180,n,n,n,180)
 w=B.b.p(o.r.a.a)
 k=A.w(A.a([k,B.aR,A.d(w.length===0?"Vamos come\xe7ar!":"Prazer, "+B.c.gN(w.split(" "))+"!",n,n,n,n,n,D.e7z,B.I,n,n)],i),B.i,n,B.aq,B.e,0,B.j)}else if(o.e){k=A.dY(m,B.v,n,450,n,n,n,!1,B.b5,B.cT,!1,150,n,n,n,150)
 w=B.f.j(0.06)
-w=A.w(A.a([k,B.aR,D.enM,B.aR,A.d3(n,B.t,!1,n,!0,B.u,n,A.d5(),o.r,n,n,n,n,n,2,A.em(n,new A.cc(4,A.q(16),B.bo),n,n,n,n,"",n,!0,new A.cc(4,A.q(16),B.bo),n,n,n,n,n,w,!0,n,n,n,n,new A.cc(4,A.q(16),D.aIg),n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,B.j8,"Seu nome",n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),B.E,!0,n,n,!0,n,!1,n,B.aT,n,n,n,D.fgx,n,n,n,40,n,1,n,n,!1,"\u2022",n,n,n,new C.cw1(o),n,!1,n,n,!1,n,!0,n,B.an,n,n,n,n,n,n,n,n,n,n,n,B.bu,!0,B.ah,n,B.Uk,n,n,n,n),B.J,new A.aa(n,52,A.cM(D.esc,D.feX,o.gbCd(),A.c_(D.oK,n,n,n,n,B.D,n,n,n,n,n,n,n,n)),n),A.dr(D.eoa,n,n,n,new C.cw2(o),n,n)],i),B.as,n,B.aq,B.e,0,B.j)
+w=A.w(A.a([k,B.aR,D.enM,B.aR,A.d3(n,B.t,!1,n,!0,B.u,n,A.d5(),o.r,n,n,n,n,n,2,A.em(n,new A.cc(4,A.q(16),B.bo),n,n,n,n,"",n,!0,new A.cc(4,A.q(16),B.bo),n,n,n,n,n,w,!0,n,n,n,n,new A.cc(4,A.q(16),D.aIg),n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,B.j8,"Seu nome",n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),B.E,!0,n,n,!0,n,!1,n,B.aT,n,n,n,D.fgx,n,n,n,40,n,1,n,n,!1,"\u2022",n,n,n,new C.cw1(o),n,!1,n,n,!1,n,!0,n,B.an,n,n,n,n,n,n,n,n,n,n,n,B.bu,!0,B.ah,n,B.Uk,n,n,n,n),B.J,new A.aa(n,52,A.cM(D.esc,D.feX,o.gbCd(),A.c_(D.oK,n,n,n,n,B.D,n,n,n,n,n,n,n,n)),n),A.dr(D.eo9,n,n,n,new C.cw2(o),n,n)],i),B.as,n,B.aq,B.e,0,B.j)
 k=w}else{w=A.ae(d,B.ak,x.w).w.ax?B.a_:B.er
 v=o.d
 u=A.a([new A.aK(B.v,n,B.X,B.u,A.a([A.u(n,n,B.h,n,n,new A.r(k.j(0.14),n,A.ah(k.j(0.35),1),n,n,n,B.af),n,220,n,n,n,n,n,220),A.dY(m,B.v,n,540,n,n,n,!1,B.b5,B.cT,!1,180,n,n,n,180),A.b9(18,A.u(n,A.am(l.d,B.D,n,n,n,n),B.h,n,n,new A.r(k,n,n,n,n,n,B.af),n,52,n,n,n,n,n,52),n,n,n,12,n,n)],i),n),Ai.lJ,A.d(l.a,n,n,n,n,n,D.e4I,B.I,n,n),B.z,A.d(l.b,n,n,n,n,n,D.eaK,B.I,n,n),B.aR],i)
@@ -2108,8 +2108,8 @@ D.b8d=new A.P(20,24,20,0)
 D.b8z=new A.P(24,12,24,24)
 D.b8E=new A.P(24,16,24,24)
 D.b8S=new A.P(24,8,24,28)
-D.epJ=new A.H("Ajustes do Horus",null,U.Jd,null,null,null,B.x,null,1,null,null)
-D.bbk=new A.aN(1,B.P,D.epJ,null)
+D.epI=new A.H("Ajustes do Horus",null,U.Jd,null,null,null,B.x,null,1,null,null)
+D.bbk=new A.aN(1,B.P,D.epI,null)
 D.dTZ=new A.al(210,44)
 D.bdh=new Aj.Pc(!0,Ak.a2g,D.oK,D.dTZ,null)
 D.bpR=new C.nx("Entre na sua conta primeiro.")
@@ -2212,8 +2212,8 @@ D.dUR=new A.aa(20,20,D.aSx,null)
 D.dlQ=new A.B(B.bc,D.dUR,null)
 D.dNT=new A.fB("/assinatura",null)
 D.buf=new A.a7(A_.lr,20,B.bg,null,null,null)
-D.eov=new A.H("Sobre",null,AK.IN,null,null,null,null,null,null,null,null)
-D.cpp=w([D.buf,B.N,D.eov],x.p)
+D.eou=new A.H("Sobre",null,AK.IN,null,null,null,null,null,null,null,null)
+D.cpp=w([D.buf,B.N,D.eou],x.p)
 D.dNX=new A.dl(B.a9,B.d,B.e,B.i,null,B.j,null,0,D.cpp,null)
 D.bAz=new A.a7(N.Er,18,Y.jo,null,null,null)
 D.ejN=new A.H("N\xfamero no WhatsApp",null,L.bY,null,null,null,null,null,null,null,null)
@@ -2221,8 +2221,8 @@ D.clx=w([D.bAz,B.N,D.ejN],x.p)
 D.dO4=new A.dl(B.a9,B.d,B.e,B.i,null,B.j,null,0,D.clx,null)
 D.bB7=new A.a7(D.a3I,null,B.bg,null,null,null)
 D.eau=new A.t(!0,O.li,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.eqU=new A.H("Verifique seu WhatsApp para come\xe7ar a receber estas notifica\xe7\xf5es.",null,D.eau,null,null,null,null,null,null,null,null)
-D.baN=new A.aN(1,B.P,D.eqU,null)
+D.eqT=new A.H("Verifique seu WhatsApp para come\xe7ar a receber estas notifica\xe7\xf5es.",null,D.eau,null,null,null,null,null,null,null,null)
+D.baN=new A.aN(1,B.P,D.eqT,null)
 D.clV=w([D.bB7,B.ag,D.baN],x.p)
 D.dOS=new A.dl(B.a9,B.d,B.e,B.i,null,B.j,null,0,D.clV,null)
 D.bqb=new A.ai(57684,"MaterialIcons",!1)
@@ -2276,12 +2276,12 @@ D.emK=new A.H("Voc\xea usou o tempo desta liga\xe7\xe3o. Assine o Premium para f
 D.emN=new A.H("Premium",null,AG.awM,null,null,null,null,null,null,null,null)
 D.e00=new A.t(!0,B.f,null,"PlusJakartaSans",null,null,28,B.ef,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.enM=new A.H("Como posso te chamar?",null,D.e00,B.I,null,null,null,null,null,null,null)
-D.eoa=new A.H("Pular apresenta\xe7\xe3o",null,null,null,null,null,null,null,null,null,null)
-D.ep5=new A.H("N\xfamero verificado com sucesso.",null,B.j8,null,null,null,null,null,null,null,null)
-D.epr=new A.H("Trocar",null,null,null,null,null,null,null,null,null,null)
-D.eqv=new A.H("Ver planos",null,B.kl,null,null,null,null,null,null,null,null)
+D.eo9=new A.H("Pular apresenta\xe7\xe3o",null,null,null,null,null,null,null,null,null,null)
+D.ep4=new A.H("N\xfamero verificado com sucesso.",null,B.j8,null,null,null,null,null,null,null,null)
+D.epq=new A.H("Trocar",null,null,null,null,null,null,null,null,null,null)
+D.equ=new A.H("Ver planos",null,B.kl,null,null,null,null,null,null,null,null)
 D.e8F=new A.t(!0,B.b8,null,null,null,null,14,B.q,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.er6=new A.H("O Horus \xe9 o assistente jur\xeddico do Estudos Jur\xeddicos. Ele nasceu para tirar o peso da burocracia do Direito e deixar o estudo mais leve, direto e produtivo.\n\nPara que serve?\n\nImagine ter um colega de Direito dispon\xedvel 24 horas por dia, que n\xe3o se cansa, n\xe3o julga e explica qualquer tema jur\xeddico como se voc\xea estivesse conversando com um amigo. \xc9 isso que o Horus faz:\n\n\u2022 Tira d\xfavidas sobre artigos, s\xfamulas, jurisprud\xeancia e conceitos jur\xeddicos.\n\u2022 L\xea PDFs de provas, artigos, trabalhos e peti\xe7\xf5es para resumir ou explicar pontos importantes.\n\u2022 Entende imagens de documentos, cadernos, provas e fotos de tela.\n\u2022 Responde \xe1udio para voc\xea poder estudar enquanto dirige, caminha ou descansa.\n\u2022 Envia alertas sobre novas leis, boletins jur\xeddicos e mudan\xe7as em artigos favoritados.\n\nComo ele funciona?\n\nO Horus usa intelig\xeancia artificial para interpretar sua pergunta, consultar bases jur\xeddicas e montar uma resposta did\xe1tica. Ele n\xe3o substitui um advogado, mas \xe9 um acelerador de estudo e um primeiro socorro para d\xfavidas do dia a dia.\n\nQuem pode usar?\n\nQualquer pessoa que tenha uma conta no Estudos Jur\xeddicos. Algumas fun\xe7\xf5es s\xe3o gratuitas e outras fazem parte do Premium, desbloqueando acesso ilimitado a PDFs, imagens e \xe1udios.\n\nDica: quanto mais espec\xedfica for a sua pergunta, melhor ser\xe1 a resposta. Tente incluir o artigo, a lei ou o contexto que voc\xea est\xe1 estudando.",null,D.e8F,null,null,null,null,null,null,null,null)
+D.er5=new A.H("O Horus \xe9 o assistente jur\xeddico do Estudos Jur\xeddicos. Ele nasceu para tirar o peso da burocracia do Direito e deixar o estudo mais leve, direto e produtivo.\n\nPara que serve?\n\nImagine ter um colega de Direito dispon\xedvel 24 horas por dia, que n\xe3o se cansa, n\xe3o julga e explica qualquer tema jur\xeddico como se voc\xea estivesse conversando com um amigo. \xc9 isso que o Horus faz:\n\n\u2022 Tira d\xfavidas sobre artigos, s\xfamulas, jurisprud\xeancia e conceitos jur\xeddicos.\n\u2022 L\xea PDFs de provas, artigos, trabalhos e peti\xe7\xf5es para resumir ou explicar pontos importantes.\n\u2022 Entende imagens de documentos, cadernos, provas e fotos de tela.\n\u2022 Responde \xe1udio para voc\xea poder estudar enquanto dirige, caminha ou descansa.\n\u2022 Envia alertas sobre novas leis, boletins jur\xeddicos e mudan\xe7as em artigos favoritados.\n\nComo ele funciona?\n\nO Horus usa intelig\xeancia artificial para interpretar sua pergunta, consultar bases jur\xeddicas e montar uma resposta did\xe1tica. Ele n\xe3o substitui um advogado, mas \xe9 um acelerador de estudo e um primeiro socorro para d\xfavidas do dia a dia.\n\nQuem pode usar?\n\nQualquer pessoa que tenha uma conta no Estudos Jur\xeddicos. Algumas fun\xe7\xf5es s\xe3o gratuitas e outras fazem parte do Premium, desbloqueando acesso ilimitado a PDFs, imagens e \xe1udios.\n\nDica: quanto mais espec\xedfica for a sua pergunta, melhor ser\xe1 a resposta. Tente incluir o artigo, a lei ou o contexto que voc\xea est\xe1 estudando.",null,D.e8F,null,null,null,null,null,null,null,null)
 D.esc=new A.H("Continuar",null,B.bj,null,null,null,null,null,null,null,null)
 D.edk=new A.t(!0,B.f,null,null,null,null,16,null,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.ete=new A.H("Seu assistente jur\xeddico 24h no WhatsApp. Tire d\xfavidas de Direito para seus estudos a qualquer momento, sem fila e sem complica\xe7\xe3o.",null,D.edk,null,null,null,null,null,null,null,null)
@@ -2306,4 +2306,4 @@ D.fm0=new A.z("horus-ligar",x.O)
 D.We=new C.amw(0,"telefone")
 D.JU=new C.amw(1,"codigo")
 D.aB3=new C.amw(2,"sucesso")})()};
-(a=>{a["n5k3sq0wg569eGr11DnlVj/clfk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["PcANZXp9bCZXm1EaAS1kxJn73Gg="]=a.current})($__dart_deferred_initializers__);

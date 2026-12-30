@@ -125,9 +125,9 @@ w(B.bA,[A.d4Q,A.d4V,A.d4Z,A.dTc,A.dTd])
 w(B.c7,[A.d4W,A.d4Y,A.d4U,A.d4T,A.d4S,A.d4R])
 w(B.cn,[A.d4X,A.d50,A.d5_,A.d52,A.d51])})()
 B.bl(b.typeUniverse,JSON.parse('{"Lc":{"Q":[],"h":[]},"b0C":{"Z":["Lc"]}}'))
-var y={e:B.G("o<h>"),h:B.G("o<O>"),k:B.G("aM<x>"),a:B.G("z<c>"),f:B.G("~")};(function constants(){D.epF=new B.H("Nenhuma lei nesta categoria com esse termo.",null,C.ci,C.I,null,null,null,null,null,null,null)
-D.dm_=new B.B(C.c5,D.epF,null)
+var y={e:B.G("o<h>"),h:B.G("o<O>"),k:B.G("aM<x>"),a:B.G("z<c>"),f:B.G("~")};(function constants(){D.epE=new B.H("Nenhuma lei nesta categoria com esse termo.",null,C.ci,C.I,null,null,null,null,null,null,null)
+D.dm_=new B.B(C.c5,D.epE,null)
 D.aS_=new B.cZ(C.v,null,null,D.dm_,null)
 D.b7b=new B.P(16,2,0,6)
 D.fir=new B.z("catalogo-completo-alternancia",y.a)})()};
-(a=>{a["SYdgPg+g6apldOIEvnq5A0QImZM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["/I0djCRl1g+bW/c/unUcMTQzE58="]=a.current})($__dart_deferred_initializers__);
