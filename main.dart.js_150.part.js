@@ -1,6 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C
 A=c[0]
-B=c[637]
-var z=a.updateTypes([]);(function constants(){B.kh=new A.al(1/0,44)})()};
-(a=>{a["z7vlWKiOTw7EvqOyElResrFioMU="]=a.current})($__dart_deferred_initializers__);
+B=c[2]
+C=c[699]
+var z=a.updateTypes([]);(function constants(){C.UI=new A.u(!0,null,null,"PlusJakartaSans",null,null,20,B.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["2Qd9QiLQyjzQC6oT2ycEH2m8rHM="]=a.current})($__dart_deferred_initializers__);

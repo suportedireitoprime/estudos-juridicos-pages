@@ -1,431 +1,277 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,L,M,N,O,P,Q,R,S,D,F,G,C={
-eO3(){return new C.KX(null)},
-KX:function KX(d){this.a=d},
-apb:function apb(d,e,f){var _=this
-_.d=d
-_.e=null
-_.f=e
-_.r=f
-_.w=0
-_.x=""
-_.y="todos"
-_.z=null
-_.Q=!0
-_.at=_.as=!1
-_.c=_.a=null},
-cRo:function cRo(d,e){this.a=d
-this.b=e},
-cRp:function cRp(d){this.a=d},
-cRq:function cRq(d){this.a=d},
-cRu:function cRu(d,e){this.a=d
-this.b=e},
-cRv:function cRv(d,e,f,g){var _=this
-_.a=d
-_.b=e
-_.c=f
-_.d=g},
-cRw:function cRw(d,e,f){this.a=d
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,F,G,H,I,K,L,D={aJS:function aJS(d,e){this.a=d
+this.b=e},XT:function XT(d,e,f){this.a=d
 this.b=e
-this.c=f},
-cRs:function cRs(){},
-cRt:function cRt(d,e){this.a=d
+this.c=f},bec:function bec(){},a7K:function a7K(d){this.a=d},aOa:function aOa(){this.c=this.a=this.d=null},c7L:function c7L(d){this.a=d},c7K:function c7K(d,e){this.a=d
+this.b=e},c7J:function c7J(){},
+eRK(d){return new D.M8(d,null)},
+f9K(){return"web"},
+eRI(d){return new D.M5(d,null)},
+ay_:function ay_(d,e,f,g,h){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.f=g
+_.a=h},
+bdo:function bdo(d,e){this.a=d
 this.b=e},
-cRr:function cRr(d,e){this.a=d
-this.b=e},
-cRn:function cRn(d,e){this.a=d
-this.b=e},
-cRE:function cRE(d){this.a=d},
-cRD:function cRD(d,e){this.a=d
-this.b=e},
-cRy:function cRy(d){this.a=d},
-cRx:function cRx(d){this.a=d},
-cRz:function cRz(d,e){this.a=d
-this.b=e},
-cRA:function cRA(d){this.a=d},
-cRB:function cRB(d,e,f){this.a=d
-this.b=e
-this.c=f},
-cRC:function cRC(d){this.a=d},
-ajy:function ajy(d,e){this.c=d
+M8:function M8(d,e){this.d=d
 this.a=e},
-aPL:function aPL(){this.d="categoria"
-this.c=this.a=null},
-ccF:function ccF(){},
-ccG:function ccG(d,e){this.a=d
+b1R:function b1R(d,e){var _=this
+_.d=d
+_.e=e
+_.f=!1
+_.c=_.a=null},
+M5:function M5(d,e){this.c=d
+this.a=e},
+aqJ:function aqJ(){var _=this
+_.e=_.d=!1
+_.c=_.a=null},
+dG6:function dG6(d){this.a=d},
+dG7:function dG7(d){this.a=d},
+dGb:function dGb(d){this.a=d},
+dG8:function dG8(d,e){this.a=d
 this.b=e},
-ccE:function ccE(d,e){this.a=d
-this.b=e},
-aNG:function aNG(d,e,f){this.c=d
-this.d=e
-this.a=f},
-c73:function c73(){},
-c74:function c74(){},
-c75:function c75(){}},E,I,T,U,K,H,V,W,X
-J=c[1]
+dG9:function dG9(d){this.a=d},
+dGa:function dGa(d){this.a=d}},C,M,N,O,P,Q,R,S,T,U,V,E
 A=c[0]
 B=c[2]
-L=c[240]
-M=c[320]
-N=c[318]
-O=c[161]
-P=c[323]
-Q=c[325]
-R=c[316]
-S=c[319]
-D=c[123]
-F=c[317]
-G=c[322]
-C=a.updateHolder(c[13],C)
-E=c[315]
-I=c[81]
-T=c[314]
-U=c[324]
-K=c[304]
-H=c[321]
-V=c[326]
-W=c[313]
-X=c[327]
-C.KX.prototype={
-J(){return new C.apb(new A.cq(B.b_,$.aB()),W.bd,B.bN)}}
-C.apb.prototype={
-gbMe(){var x=this.f,w=A.a3(x).i("W<1>")
-x=A.I(new A.W(x,this.gaBM(),w),w.i("L.E"))
-x.$flags=1
-return x},
-bpN(d){var x,w,v=J.R(d),u=D.fg(v.h(d,"provider"),"").toLowerCase()
-switch(this.y){case"online":x=v.h(d,"online_agora")
-w=J.fU(x)
-v=w.u(x,!0)||w.u(x,1)||A.n(x).toLowerCase()==="true"||D.e0W(v.h(d,"ultimo_sinal_em"),new A.aL(Date.now(),0,!1))
+F=c[1025]
+G=c[960]
+H=c[904]
+I=c[606]
+K=c[347]
+L=c[14]
+D=a.updateHolder(c[52],D)
+C=c[1024]
+M=c[373]
+N=c[389]
+O=c[197]
+P=c[738]
+Q=c[312]
+R=c[351]
+S=c[880]
+T=c[862]
+U=c[508]
+V=c[651]
+E=c[277]
+D.aJS.prototype={
+P(){return"StatusFaixaEtaria."+this.b}}
+D.XT.prototype={
+ged(){if(this.a===C.TX)return"Verifica\xe7\xe3o de idade pendente na Play Store"
+return"Faixa et\xe1ria n\xe3o compartilhada"},
+gcdT(){if(this.a===C.TX)return"Abra a Play Store e resolva a verifica\xe7\xe3o de idade para liberar a experi\xeancia completa."
+return"Usamos s\xf3 a faixa, nunca sua data de nascimento, para adaptar a experi\xeancia."}}
+D.bec.prototype={
+aoP(){var x=0,w=A.m(y.n),v
+var $async$aoP=A.i(function(d,e){if(d===1)return A.j(e,w)
+for(;;)switch(x){case 0:v=C.bc5
+x=1
 break
-case"premium":v=v.h(d,"premium")
-x=J.fU(v)
-v=x.u(v,!0)||x.u(v,1)||A.n(v).toLowerCase()==="true"
-break
-case"google":v=u==="google"
-break
-case"apple":v=u==="apple"
-break
-case"email":v=u.length===0||u==="email"
-break
-case"telefone":v=D.fg(v.h(d,"celular"),"").length!==0||D.fg(v.h(d,"whatsapp"),"").length!==0
-break
-case"banidos":v=D.Ho(v.h(d,"banido_ate"))
-v=v==null?null:v.hR(new A.aL(Date.now(),0,!1))
-v=v===!0
-break
-default:v=!0
-break}return v},
-a_9(d){return this.bhi(d)},
-bhi(d){var x=0,w=A.m(y.H),v,u=this,t,s,r,q,p
-var $async$a_9=A.i(function(e,f){if(e===1)return A.j(f,w)
-for(;;)switch(x){case 0:if(u.y===d){x=1
-break}u.l(new C.cRo(u,d))
-if(d==="todos"){x=1
-break}u.l(new C.cRp(u))
-t=u.gaBM()
-s=0
-case 3:if(u.c!=null){r=u.f
-q=A.a3(r).i("W<1>")
-r=A.I(new A.W(r,t,q),q.i("L.E"))
-r.$flags=1
-r=r.length<50&&u.f.length<u.w&&s<10}else r=!1
-if(!r){x=4
-break}p=u.f.length
-x=5
-return A.b(u.H_(!0),$async$a_9)
-case 5:++s
-if(u.f.length===p){x=4
-break}x=3
-break
-case 4:if(u.c!=null)u.l(new C.cRq(u))
 case 1:return A.k(v,w)}})
-return A.l($async$a_9,w)},
-gaxt(){var x,w,v,u
-this.a.toString
-try{v=$.b4().b
-v===$&&A.e()
-v=v.gaP().e.a
-v=v==null?null:v.r
-v=A.u6(v==null?null:v.z)
-return!v}catch(u){x=A.a2(u)
-w=A.ak(u)
-return!0}},
+return A.l($async$aoP,w)}}
+D.a7K.prototype={
+J(){return new D.aOa()}}
+D.aOa.prototype={
 a2(){this.a7()
-if(!this.gaxt())this.hs()},
-m(){var x=this.e
-if(x!=null)x.V(0)
-x=this.d
-x.a4$=$.aB()
-x.Y$=0
+this.a.toString
+C.aNI.aoP().b6(new D.c7L(this),y.F)},
+A(d){var x,w,v=null,u=this.d,t=A.q(16),s=A.ai(B.nf,1),r=u==null,q=r?v:u.ged()
+q=A.d(q==null?"Consultando faixa et\xe1ria...":q,v,v,v,v,v,C.e14,v,v,v)
+x=r?v:u.gcdT()
+w=y.u
+x=A.a([C.dO0,B.M,q,B.aa,A.d(x==null?"S\xf3 a faixa, nunca sua data de nascimento.":x,v,v,v,v,v,C.e41,v,v,v)],w)
+if((r?v:u.a)===C.TX)B.c.v(x,A.a([B.z,A.cE(C.etf,v,new D.c7J(),v)],w))
+return A.v(v,A.w(x,B.n,v,B.d,B.e,0,B.j),B.h,v,v,new A.t(B.y,v,s,t,v,v,B.l),v,v,C.fm7,v,B.ac,v,v,v)}}
+D.ay_.prototype={
+A(d){var x,w=this,v=null,u=A.ad(d,B.bz,y.x).w
+if(w.e)x=B.a0
+else x=w.f?B.a0.j(0.6):B.K
+return A.v(v,new A.b8(B.i6,A.G(A.a([R.RA,A.a1(new A.bL(B.a2,v,v,new A.dQ(new D.bdo(w,d),"Voltar",v),v),1),new A.bS(1,B.aq,A.d(w.c,v,1,B.x,v,v,C.edI,B.I,v,v),v),K.E0],y.u),B.i,v,B.d,B.e,0,v),v),B.h,v,v,new A.t(B.L,v,new A.br(B.A,B.A,new A.av(x,1,B.B,-1),B.A),v,v,v,B.l),v,v,v,v,new A.P(16,u.r.b,16,0),v,v,v)},
+gaq(){return this.c}}
+D.M8.prototype={
+J(){var x=$.aA()
+return new D.b1R(new A.cq(B.b_,x),new A.cq(B.b_,x))}}
+D.b1R.prototype={
+m(){var x=this.d,w=$.aA()
+x.a4$=w
+x.X$=0
+x=this.e
+x.a4$=w
+x.X$=0
 this.a_()},
-bfm(d,e,f){this.a.toString
-return D.V8("admin_cadastros_estudos",A.a6(["p_busca",d,"p_limite",e,"p_deslocamento",f],y.N,y.z))},
-H_(d){return this.blN(d)},
-hs(){return this.H_(!1)},
-blN(d){var x=0,w=A.m(y.H),v,u=2,t=[],s=this,r,q,p,o,n,m,l
-var $async$H_=A.i(function(e,f){if(e===1){t.push(f)
-x=u}for(;;)switch(x){case 0:if(d)n=s.as||s.f.length>=s.w
-else n=!1
-if(n){x=1
-break}if(s.c!=null)s.l(new C.cRu(s,d))
-u=4
-n=s.x
-x=7
-return A.b(s.bfm(n,50,d?s.f.length:0),$async$H_)
-case 7:r=f
-q=D.a4G(J.v(r,"itens"))
-if(s.c==null){x=1
-break}s.l(new C.cRv(s,d,q,r))
-u=2
+A(d){var x=L.e9N(!1,this.a.d)
+return x}}
+D.M5.prototype={
+J(){return new D.aqJ()}}
+D.aqJ.prototype={
+a1D(){var x=0,w=A.m(y.v),v=this,u,t
+var $async$a1D=A.i(function(d,e){if(d===1)return A.j(e,w)
+for(;;)switch(x){case 0:v.a.toString
+u=A.hV(2,"[Estudos Jur\xeddicos v1.62] Feedback / Problema",B.aZ,!1)
+t=D.f9K()
+x=2
+return A.b(A.ji(A.di("mailto:suporte@direitoprime.com.br?subject="+u+"&body="+A.hV(2,"Ol\xe1! Gostaria de compartilhar um feedback sobre Estudos Jur\xeddicos.\n\n---\nApp: Estudos Jur\xeddicos 1.62\nPlataforma: "+t+"\n---\n\n(Escreva sua mensagem abaixo)\n\n",B.aZ,!1),0,null),B.rt,null),$async$a1D)
+case 2:return A.k(null,w)}})
+return A.l($async$a1D,w)},
+a_l(){var x=0,w=A.m(y.v),v=1,u=[],t=[],s=this,r,q,p
+var $async$a_l=A.i(function(d,e){if(d===1){u.push(e)
+x=v}for(;;)switch(x){case 0:s.l(new D.dG6(s))
+v=3
+s.a.toString
+r=A.dq(null,y.v)
 x=6
+return A.b(r,$async$a_l)
+case 6:r=s.c
+if(r!=null)r.a0(y.r).f.aR(A.cX(null,null,null,null,null,B.u,null,A.d("Verifica\xe7\xe3o conclu\xedda. Se houver atualiza\xe7\xe3o, ser\xe1 baixada em segundo plano.",null,null,null,null,null,null,null,null,null),null,B.ab,null,null,null,null,null,null,null,null,null,null))
+t.push(5)
+x=4
 break
-case 4:u=3
-l=t.pop()
-p=A.a2(l)
-o=A.ak(l)
-if(s.c==null){x=1
-break}s.l(new C.cRw(s,d,p))
-if(d)s.c.a0(y.q).f.aQ(A.cX(null,null,null,null,null,B.u,null,A.d(D.dRu(p),null,null,null,null,null,null,null,null,null),null,B.ab,null,null,null,null,null,null,null,null,null,null))
-x=6
+case 3:v=2
+p=u.pop()
+r=s.c
+if(r!=null)r.a0(y.r).f.aR(A.cX(null,null,null,null,null,B.u,null,A.d("N\xe3o consegui verificar. Tente mais tarde.",null,null,null,null,null,null,null,null,null),null,B.ab,null,null,null,null,null,null,null,null,null,null))
+t.push(5)
+x=4
 break
-case 3:x=2
+case 2:t=[1]
+case 4:v=1
+if(s.c!=null)s.l(new D.dG7(s))
+x=t.pop()
 break
-case 6:case 1:return A.k(v,w)
-case 2:return A.j(t.at(-1),w)}})
-return A.l($async$H_,w)},
-bfl(d){var x,w=this
-if(w.c!=null)w.l(new C.cRs())
-x=w.e
-if(x!=null)x.V(0)
-w.e=A.cD(B.er,new C.cRt(w,d))},
-GT(d){return this.beb(d)},
-beb(d){var x=0,w=A.m(y.H),v=this,u
-var $async$GT=A.i(function(e,f){if(e===1)return A.j(f,w)
-for(;;)switch(x){case 0:u=v.c
+case 5:return A.k(null,w)
+case 1:return A.j(u.at(-1),w)}})
+return A.l($async$a_l,w)},
+Rl(d){return this.bEY(d)},
+bEY(d){var x=0,w=A.m(y.v),v=this,u
+var $async$Rl=A.i(function(e,f){if(e===1)return A.j(f,w)
+for(;;)switch(x){case 0:v.a.toString
+u=v.c
 u.toString
 x=2
-return A.b(A.af(u,!1).al(A.bm(new C.cRn(v,d),T.ate,y.y)),$async$GT)
-case 2:if(v.c!=null)v.hs()
-return A.k(null,w)}})
-return A.l($async$GT,w)},
-A(d){var x=null,w=D.epQ(d,B.FU,"Todas as pessoas cadastradas","Cadastros")
-return A.bC(x,B.M,A.cp(!1,A.w(A.a([w,A.a1(this.gaxt()?E.fvg:L.aGs(this.bfn(),x,new C.cRE(this)),1)],y.p),B.i,x,B.d,B.e,0,B.j),B.W,!0),x,x,x)},
-bfn(){var x=this,w=null,v=x.gbMe(),u=x.f.length,t=x.w,s=v.length
-u=u<t?1:0
-return A.jR(!0,w,w,new C.cRD(x,v),2+s+u,w,w,w,B.DI,B.fH,w,B.C)}}
-C.ajy.prototype={
-J(){return new C.aPL()}}
-C.aPL.prototype={
-A(d){var x,w,v,u,t,s,r,q,p,o,n=this,m=null,l=y.N,k=A.a6(["categoria","Momento","faixa_etaria","Idade","dor","Dor principal"],l,l),j=D.a4G(J.v(n.a.c,n.d)),i=B.c.bZ(j,1,new C.ccF())
-l=A.q(16)
-x=A.ah(B.a0,1)
-w=y.p
-v=A.a([],w)
-for(u=new A.bw(k,A.M(k).i("bw<1,2>")).gU(0);u.t();){t=u.d
-v.push(K.km(m,m,A.d(t.b,m,m,m,m,m,m,m,m,m),m,m,new C.ccG(n,t),m,n.d===t.a,m,m,m,m))}v=A.a([E.eqk,B.z,A.cE(B.aG,v,B.aX,m,8,8),B.a7],w)
-if(j.length===0)v.push(E.epx)
-else for(u=A.bX(j,0,A.cv(8,"count",y.S),A.a3(j).c),s=u.$ti,u=new A.ba(u,u.gD(0),s.i("ba<au.E>")),s=s.i("au.E");u.t();){r=u.d
-if(r==null)r=s.a(r)
-q=J.R(r)
-p=q.h(r,"rotulo")
-o=B.b.p(A.n(p==null?"":p))
-p=new A.ao(999,999)
-B.c.v(v,A.a([A.F(A.a([new A.aN(1,B.P,A.d(o.length===0||o==="null"?"N\xe3o informado":o,m,2,m,m,m,R.wv,m,m,m),m),B.V,A.d(""+D.iF(q.h(r,"total")),m,m,m,m,m,B.q6,m,m,m)],w),B.i,m,B.d,B.e,0,m),B.ai,A.fR(B.b4,new A.aC(p,p,p,p),B.bV,m,8,D.iF(q.h(r,"total"))/i,m),B.z],w))}return A.u(m,A.w(v,B.n,m,B.d,B.e,0,B.j),B.h,m,m,new A.r(B.y,m,x,l,m,m,B.l),m,m,m,m,B.ad,m,m,1/0)}}
-C.aNG.prototype={
-A(a2){var x,w,v,u,t,s,r,q,p,o,n,m,l=null,k="ultimo_sinal_em",j="areas_interesse",i="banido_ate",h=new A.aL(Date.now(),0,!1),g=this.c,f=J.R(g),e=f.h(g,"online_agora"),d=J.fU(e),a0=d.u(e,!0)||d.u(e,1)||A.n(e).toLowerCase()==="true"||D.e0W(f.h(g,k),h),a1=D.fg(f.h(g,"celular"),D.fg(f.h(g,"whatsapp"),""))
-e=y.j
-if(e.b(f.h(g,j))){e=J.bI(e.a(f.h(g,j)),new C.c73(),y.N).bI(0,new C.c74())
-x=A.I(e,e.$ti.i("L.E"))}else x=B.t
-e=y.s
-d=A.a([D.fg(f.h(g,"persona_label"),D.fg(f.h(g,"categoria"),"")),D.fg(f.h(g,"faixa_etaria"),""),D.fg(f.h(g,"dor_label"),"")],e)
-w=a1.length!==0
-if(w)d.push("Celular "+a1)
-v=f.h(g,"premium")
-u=J.fU(v)
-if(u.u(v,!0)||u.u(v,1)||A.n(v).toLowerCase()==="true")d.push(D.fg(f.h(g,"plano"),"Premium"))
-v=y.U
-t=A.I(new A.W(d,new C.c75(),v),v.i("L.E"))
-e=A.a([D.b5H(f.h(g,"provider"))],e)
-if(w)e.push("Celular "+a1)
-else e.push("Sem telefone")
-e.push("Cadastro "+D.D9(f.h(g,"criado_em")))
-if(a0)e.push("online em "+D.fg(f.h(g,"funcao_atual"),D.e2k(D.fg(f.h(g,"rota_atual"),""))))
-else if(D.Ho(f.h(g,k))!=null)e.push("\xfaltimo sinal "+D.eaY(f.h(g,k),h))
-s=B.c.a5(e," \xb7 ")
-e=A.I(t,y.N)
-if(x.length!==0)e.push(B.c.a5(x,", "))
-r=B.c.a5(e," \xb7 ")
-e=A.n(f.h(g,"id"))
-d=A.q(16)
-w=A.q(16)
-v=A.q(16)
-u=A.ah(B.a0,1)
-q=y.p
-p=A.a([new D.a1Q(g,24,l)],q)
-if(a0)p.push(F.Su)
-o=A.a([A.a1(A.d(D.b5C(g),l,1,B.x,l,l,B.mW,l,l,l),1)],q)
-n=f.h(g,"premium")
-m=J.fU(n)
-if(m.u(n,!0)||m.u(n,1)||A.n(n).toLowerCase()==="true")B.c.v(o,A.a([B.aW,F.Wm],q))
-if(a0)B.c.v(o,A.a([B.aW,E.fuu],q))
-if(D.Ho(f.h(g,i))!=null&&D.Ho(f.h(g,i)).hR(h))B.c.v(o,A.a([B.aW,F.aBh],q))
-o=A.F(o,B.i,l,B.d,B.e,0,l)
-g=A.d(D.fg(f.h(g,"email"),"Sem e-mail"),l,1,B.x,l,l,B.hL,l,l,l)
-f=A.d(s,l,1,B.x,l,l,N.wG,l,l,l)
-return A.b3(!1,B.H,!0,d,A.aG(!1,w,!0,A.u(l,A.F(A.a([new A.aK(B.Q,l,B.X,B.u,p,l),B.V,A.a1(A.w(A.a([o,B.aN,g,B.aN,f,B.aN,A.d(r.length===0?"Sem escolhas da triagem":r,l,1,B.x,l,l,S.kn,l,l,l)],q),B.n,l,B.aq,B.e,0,B.j),1),B.bC,B.lx],q),B.i,l,B.d,B.e,0,l),B.h,l,l,new A.r(l,l,u,v,l,l,B.l),l,112,l,l,B.hx,l,l,l),l,!0,l,l,l,l,l,l,l,l,l,l,l,this.d,l,l,l,l,l,l,l),B.h,B.y,0,new A.z("admin-cadastro-card-"+e,y.O),l,l,l,l,B.U)}}
-var z=a.updateTypes(["C(U<c,@>)","~(c)","vi(A)"])
-C.cRo.prototype={
-$0(){return this.a.y=this.b},
-$S:0}
-C.cRp.prototype={
-$0(){return this.a.at=!0},
-$S:0}
-C.cRq.prototype={
-$0(){return this.a.at=!1},
-$S:0}
-C.cRu.prototype={
-$0(){var x=this.a
-if(this.b)x.as=!0
-else{x.Q=!0
-x.z=null}},
-$S:0}
-C.cRv.prototype={
-$0(){var x,w,v=this,u=v.a,t=v.b
-if(t){w=A.I(u.f,y.P)
-x=w
-J.ef(x,v.c)
-x=x}else x=v.c
-u.f=x
-x=v.d
-w=J.R(x)
-u.w=D.iF(w.h(x,"total"))
-if(!t)u.r=D.a4H(w.h(x,"distribuicao"))
-u.as=u.Q=!1
-u.z=null},
-$S:0}
-C.cRw.prototype={
-$0(){var x=this.a
-x.as=x.Q=!1
-if(!this.b)x.z=this.c},
-$S:0}
-C.cRs.prototype={
-$0(){},
-$S:0}
-C.cRt.prototype={
-$0(){var x=this.a
-if(x.c==null)return
-x.l(new C.cRr(x,this.b))
-x.hs()},
-$S:0}
-C.cRr.prototype={
-$0(){return this.a.x=B.b.p(this.b)},
-$S:0}
-C.cRn.prototype={
-$1(d){this.a.a.toString
-return new D.vi(this.b,null,null,null)},
-$S:z+2}
-C.cRE.prototype={
-$0(){return this.a.hs()},
-$S:3}
-C.cRD.prototype={
-$2(d,e){var x,w,v,u,t,s,r,q,p,o=this,n=null
-if(e===0){x=o.a
-w=x.d
-w=A.d3(n,B.t,!1,n,!0,B.u,n,A.d5(),w,n,n,n,n,n,2,A.em(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,"Procurar por nome ou e-mail",n,n,n,n,n,n,n,n,n,n,!0,!0,!1,n,B.kP,n,n,n,n,n,n,w.a.a.length===0?n:A.bd(n,n,n,n,B.hV,n,n,new C.cRy(x),n,n,n,"Limpar procura",n),n,n,n,n,n,n),B.E,!0,n,n,!0,n,!1,n,B.aT,n,n,n,E.fdA,n,n,n,n,n,1,n,n,!1,"\u2022",n,x.gbfk(),n,n,n,!1,n,n,!1,n,!0,n,B.an,n,n,n,n,n,n,n,n,n,n,n,n,!0,B.ah,n,B.b1,n,B.kj,n,n)
-v=y.p
-u=A.a([],v)
-for(t=y.O,s=0;s<8;++s){r=E.cOY[s]
-q=r.a
-B.c.v(u,A.a([K.km(n,new A.z("admin-cadastro-filtro-"+q,t),A.d(r.b,n,n,n,n,n,n,n,n,n),n,B.bj,new C.cRz(x,r),n,x.y===q,n,n,n,n),B.N],v))}w=A.a([w,B.Z,A.dn(A.F(u,B.i,n,B.d,B.e,0,n),n,B.E,n,n,n,n,!1,B.a9),B.Z],v)
-if(!x.Q&&x.z==null){if(x.at)u="Filtrando pessoas..."
-else{u=o.b.length
-t=x.w
-q=t===1?"pessoa":"pessoas"
-q=""+u+" de "+t+" "+q
-u=q}w.push(A.d(u,n,n,n,n,n,M.q9,n,n,n))}w.push(O.e64(A.a([new C.ajy(x.r,n)],v),B.bM,n,n,n,n,n,n,B.W,E.emJ))
-w.push(B.Z)
-return A.aR(new A.b6(H.kq,A.w(w,B.n,n,B.d,B.e,0,B.j),n),n,n,n)}if(e===1){x=o.a
-if(x.Q)return G.ao1
-w=x.z
-if(w!=null)return new A.aa(n,320,new D.TD(w,new C.cRA(x),n),n)
-if(x.f.length===0)return new A.aa(n,280,new I.a4t("Nenhuma pessoa encontrada",x.y==="todos"?"Confira o nome ou o e-mail procurado e tente de novo.":"Nenhuma pessoa neste filtro nas p\xe1ginas carregadas. Toque em Todos para ver a lista inteira.",n),n)
-return B.ba}p=e-2
-x=o.b
-if(p<x.length)return A.aR(new A.b6(H.kq,new A.B(B.bl,new C.aNG(x[p],new C.cRB(o.a,x,p),n),n),n),n,n,n)
-x=o.a
-w=x.as
-v=w?n:new C.cRC(x)
-w=w?G.auV:P.EO
-return A.aR(new A.b6(H.kq,new A.B(U.iS,A.fA(w,n,A.d("Mostrar mais pessoas ("+x.f.length+" de "+x.w+")",n,n,n,n,n,n,n,n,n),v,n),n),n),n,n,n)},
-$S:316}
-C.cRy.prototype={
-$0(){var x=this.a
-x.d.cl(0,B.bO)
-x.l(new C.cRx(x))
-x.hs()},
-$S:0}
-C.cRx.prototype={
-$0(){return this.a.x=""},
-$S:0}
-C.cRz.prototype={
-$1(d){this.a.a_9(this.b.a)
-return null},
-$S:7}
-C.cRA.prototype={
-$0(){this.a.hs()
-return null},
-$S:0}
-C.cRB.prototype={
-$0(){this.a.GT(this.b[this.c])
-return null},
-$S:0}
-C.cRC.prototype={
-$0(){this.a.H_(!0)
-return null},
-$S:0}
-C.ccF.prototype={
-$2(d,e){return Math.max(d,D.iF(J.v(e,"total")))},
-$S:85}
-C.ccG.prototype={
+return A.b(A.ag(u,!1).xk("/"+d,y.y),$async$Rl)
+case 2:return A.k(null,w)}})
+return A.l($async$Rl,w)},
+aO7(d,e,f,g){var x=null,w=A.q(12),v=A.q(12),u=A.a([],y.u)
+if(g)u.push(C.dUW)
+else u.push(A.an(d,B.o,x,x,x,20))
+u.push(B.M)
+u.push(A.d(e,x,x,x,x,x,C.e2R,B.I,x,x))
+return A.b4(!1,B.H,!0,x,A.aG(!1,v,!0,new A.B(V.jx,A.w(u,B.i,x,B.ap,B.e,0,B.j),x),x,!0,x,x,x,x,x,x,x,x,x,x,x,f,x,x,x,x,x,x,x),B.h,B.y,0,x,x,new A.bj(w,B.bo),x,x,B.T)},
+amN(d,e,f){return this.aO7(d,e,f,!1)},
+an2(d,e){var x=null,w=y.u,v=A.a([],w)
+if(e!=null)B.c.v(v,A.a([A.an(e,B.o,x,x,x,20),B.N],w))
+v.push(A.a1(A.d(d,x,x,x,x,x,F.axs,x,x,x),1))
+return A.G(v,B.i,x,B.d,B.e,0,x)},
+bWa(d){return this.an2(d,null)},
+aEw(d,e,f){var x=null,w=A.q(12),v=A.ai(B.a0,1),u=y.u
+return A.v(x,A.G(A.a([new A.B(U.iR,A.an(d,B.o.j(0.7),x,x,x,20),x),B.U,A.a1(A.w(A.a([A.d(e,x,x,x,x,x,C.e3f,x,x,x),A.d(f,x,x,x,x,x,C.UT,x,x,x)],u),B.n,x,B.d,B.e,0,B.j),1)],u),B.n,x,B.d,B.e,0,x),B.h,x,x,new A.t(B.y,x,v,w,x,x,B.l),x,x,x,x,B.be,x,x,x)},
+A(a0){var x,w,v,u=this,t=null,s=A.ad(a0,B.Y,y.x).w.a.a>=1024,r=[C.dHr,C.dIW,C.dIO,C.dIF,C.dJ2],q=u.a.c,p=u.e,o=s?32:16,n=s?32:16,m=s?32:16,l=s?64:152,k=s?896:512,j=y.u,i=A.w(A.a([A.a85(A.e1("assets/images/logo-redondo-icone.png",B.v,t,288,t,t,t,!1,B.b5,B.b3,!1,96,t,t,t,96),C.fkj),B.z,C.euH,B.z,C.emd,B.M,C.bdl],j),B.i,t,B.d,B.e,0,B.j),h=s?4:2,g=s?2.2:1.9,f=u.amN(B.v_,"Reportar problema",u.gbuK()),e=u.d,d=e?0.5:1
+h=E.uR(g,A.a([f,A.fp(u.aO7(T.he,"Verificar atualiza\xe7\xe3o",e?t:u.gbiy(),e),t,d),u.amN(B.ev,"Privacidade",new D.dG9(u)),u.amN(B.bW,"Termos de uso",new D.dGa(u))],j),h,10,t,t,10,B.d6,!0)
+g=u.an2("O que \xe9 Estudos Jur\xeddicos?",B.di)
+f=u.an2("Para quem \xe9?",B.aV)
+e=A.a([],j)
+for(x=0;x<4;++x)e.push(new A.B(I.kH,A.d("\u2022 "+C.ck8[x],t,t,t,t,t,C.ayn,t,t,t),t))
+i=A.a([new A.B(N.kI,i,t),B.bp,h,B.bp,C.aQi,B.bp,g,B.M,C.euW,B.bp,f,B.M,new A.B(S.DT,A.w(e,B.n,t,B.d,B.e,0,B.j),t),B.bp,u.bWa("Principais funcionalidades"),B.z],j)
+if(s){h=A.a([],j)
+for(x=0;x<5;++x){w=r[x]
+h.push(u.aEw(w.a,w.b,w.c))}i.push(E.uR(4.6,h,2,10,t,t,10,B.d6,!0))}else{h=A.a([],j)
+for(v=0;v<5;++v){g=A.a([],j)
+if(v>0)g.push(B.Z)
+f=r[v]
+g.push(u.aEw(f.a,f.b,f.c))
+B.c.v(h,g)}i.push(A.w(h,B.i,t,B.d,B.e,0,B.j))}i.push(B.bp)
+i.push(A.v(t,C.b0a,B.h,t,t,H.oH,t,t,t,t,C.b5F,t,t,t))
+return A.bE(t,B.L,A.w(A.a([new D.ay_("Sobre o App",q,!1,p,t),A.a1(new A.fA(new D.dGb(u),A.dp(A.aQ(new A.b8(new A.aF(0,k,0,1/0),A.w(i,B.as,t,B.d,B.e,0,B.j),t),t,t,t),t,B.E,t,new A.P(o,n,m,l),t,t,!1,B.C),t,y.f),1)],j),B.i,t,B.d,B.e,0,B.j),t,t,t)}}
+var z=a.updateTypes(["a6<~>()","bC(XT)"])
+D.c7L.prototype={
 $1(d){var x=this.a
-return x.l(new C.ccE(x,this.b))},
-$S:7}
-C.ccE.prototype={
-$0(){return this.a.d=this.b.a},
+if(x.c!=null)x.l(new D.c7K(x,d))},
+$S:z+1}
+D.c7K.prototype={
+$0(){return this.a.d=this.b},
 $S:0}
-C.c73.prototype={
-$1(d){return B.b.p(A.n(d))},
-$S:25}
-C.c74.prototype={
-$1(d){return d.length!==0},
-$S:1}
-C.c75.prototype={
-$1(d){return d.length!==0},
-$S:1};(function installTearOffs(){var x=a._instance_1u
+D.c7J.prototype={
+$0(){return A.ji(A.di("https://play.google.com/store",0,null),B.ei,null)},
+$S:0}
+D.bdo.prototype={
+$0(){return Q.oO(this.b,this.a.d)},
+$S:0}
+D.dG6.prototype={
+$0(){return this.a.d=!0},
+$S:0}
+D.dG7.prototype={
+$0(){return this.a.d=!1},
+$S:0}
+D.dGb.prototype={
+$1(d){var x,w=d.a.c
+w.toString
+x=w>4
+w=this.a
+if(x!==w.e)w.l(new D.dG8(w,x))
+return!1},
+$S:86}
+D.dG8.prototype={
+$0(){return this.a.e=this.b},
+$S:0}
+D.dG9.prototype={
+$0(){return this.a.Rl("privacidade")},
+$S:0}
+D.dGa.prototype={
+$0(){return this.a.Rl("termos")},
+$S:0};(function installTearOffs(){var x=a._instance_0u
 var w
-x(w=C.apb.prototype,"gaBM","bpN",0)
-x(w,"gbfk","bfl",1)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.Q,[C.KX,C.ajy])
-x(A.Z,[C.apb,C.aPL])
-x(A.c7,[C.cRo,C.cRp,C.cRq,C.cRu,C.cRv,C.cRw,C.cRs,C.cRt,C.cRr,C.cRE,C.cRy,C.cRx,C.cRA,C.cRB,C.cRC,C.ccE])
-x(A.bA,[C.cRn,C.cRz,C.ccG,C.c73,C.c74,C.c75])
-x(A.cn,[C.cRD,C.ccF])
-w(C.aNG,A.S)})()
-A.bl(b.typeUniverse,JSON.parse('{"ajy":{"Q":[],"h":[]},"KX":{"Q":[],"h":[]},"apb":{"Z":["KX"]},"aPL":{"Z":["ajy"]},"aNG":{"S":[],"h":[]}}'))
-var y=(function rtii(){var x=A.G
-return{s:x("o<c>"),p:x("o<h>"),j:x("N<@>"),P:x("U<c,@>"),N:x("c"),O:x("z<c>"),U:x("W<c>"),q:x("fC"),y:x("C"),z:x("@"),S:x("p"),H:x("~")}})();(function constants(){var x=a.makeConstList
-E.dFK=new A.X("premium","Premium")
-E.dEE=new A.X("google","Google")
-E.dBB=new A.X("apple","Apple iOS")
-E.dB1=new A.X("email","E-mail")
-E.dF7=new A.X("telefone","Com telefone")
-E.dDS=new A.X("banidos","Banidos")
-E.cOY=x([Q.t8,G.asO,E.dFK,E.dEE,E.dBB,E.dB1,E.dF7,E.dDS],A.G("o<+(c,c)>"))
-E.emJ=new A.H("Escolhas da triagem",null,V.hn,null,null,null,null,null,null,null,null)
-E.epx=new A.H("Sem respostas para mostrar ainda.",null,B.ci,null,null,null,null,null,null,null,null)
-E.eqk=new A.H("Distribui\xe7\xe3o das respostas mais recentes de cada pessoa.",null,X.be,null,null,null,null,null,null,null,null)
-E.fdA=new A.z("admin-cadastro-busca",y.O)
-E.fuu=new D.Hc("ONLINE",B.bw,null)
-E.fvg=new I.a4t("Acesso restrito","Entre com uma conta de administrador para ver os cadastros.",null)})()};
-(a=>{a["S9COaKfP0coBCXrKtspfyEczV7g="]=a.current})($__dart_deferred_initializers__);
+x(w=D.aqJ.prototype,"gbuK","a1D",0)
+x(w,"gbiy","a_l",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(D.aJS,A.eR)
+w(A.S,[D.XT,D.bec])
+w(A.R,[D.a7K,D.M8,D.M5])
+w(A.Z,[D.aOa,D.b1R,D.aqJ])
+w(A.bA,[D.c7L,D.dGb])
+w(A.c3,[D.c7K,D.c7J,D.bdo,D.dG6,D.dG7,D.dG8,D.dG9,D.dGa])
+x(D.ay_,A.T)})()
+A.bk(b.typeUniverse,JSON.parse('{"a7K":{"R":[],"h":[]},"aOa":{"Z":["a7K"]},"ay_":{"T":[],"h":[]},"M8":{"R":[],"h":[]},"b1R":{"Z":["M8"]},"M5":{"R":[],"h":[]},"aqJ":{"Z":["M5"]}}'))
+var y={n:A.D("XT"),u:A.D("o<h>"),x:A.D("dd"),f:A.D("fA<j7>"),F:A.D("bC"),q:A.D("z<c>"),r:A.D("fE"),y:A.D("S?"),v:A.D("~")};(function constants(){var x=a.makeConstList
+C.fww=new A.iY("estudos/age_signals",B.dc,null)
+C.aNI=new D.bec()
+C.aQi=new D.a7K(null)
+C.UT=new A.u(!0,B.a6,null,"Barlow",null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.eqj=new A.H("Desenvolvido com \ud83d\udc9b para a comunidade jur\xeddica brasileira",null,C.UT,B.I,null,null,null,null,null,null,null)
+C.etB=new A.H("Estudos Jur\xeddicos \xa9 2026, todos os direitos reservados",null,C.UT,B.I,null,null,null,null,null,null,null)
+C.cvd=x([C.eqj,B.aa,C.etB],y.u)
+C.b0a=new A.ei(B.C,B.d,B.e,B.i,null,B.j,null,0,C.cvd,null)
+C.b5F=new A.P(0,16,0,0)
+C.dXn=new D.aJS(3,"indisponivel")
+C.bc5=new D.XT(C.dXn,null,null)
+C.dU1=new A.al(200,44)
+C.bdl=new O.Pd(!0,P.ba8,B.o,C.dU1,null)
+C.ck8=x(["Estudantes de Direito que precisam consultar leis com agilidade","Concurseiros que buscam ferramentas de estudo otimizadas","Advogados e profissionais jur\xeddicos em sua rotina","Qualquer pessoa interessada em conhecer a legisla\xe7\xe3o brasileira"],A.D("o<c>"))
+C.dHr=new A.aK(B.eg,"Legisla\xe7\xe3o Completa","Constitui\xe7\xe3o, C\xf3digos, Estatutos, Leis Ordin\xe1rias, Decretos e S\xfamulas")
+C.dIF=new A.aK(M.OZ,"Narra\xe7\xe3o de Artigos","Ou\xe7a os artigos de lei narrados por IA para estudar em qualquer lugar")
+C.dIO=new A.aK(B.eh,"Radar Legislativo","Monitoramento em tempo real de projetos de lei e vota\xe7\xf5es no Congresso")
+C.dIW=new A.aK(B.fW,"Estudo com IA","Quest\xf5es, flashcards, mapas mentais e resumos gerados por intelig\xeancia artificial")
+C.dJ2=new A.aK(B.aV,"Biblioteca","Upload e leitura de PDFs jur\xeddicos com formata\xe7\xe3o inteligente")
+C.bxC=new A.a8(B.ev,null,B.o,null,null,null)
+C.e5u=new A.u(!0,B.f,null,"Barlow",null,null,16,B.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.ekr=new A.H("Faixa et\xe1ria da Play Store",null,C.e5u,null,null,null,null,null,null,null,null)
+C.baD=new A.aN(1,B.O,C.ekr,null)
+C.cFm=x([C.bxC,B.ae,C.baD],y.u)
+C.dO0=new A.dn(B.a9,B.d,B.e,B.i,null,B.j,null,0,C.cFm,null)
+C.dUW=new A.aa(20,20,G.La,null)
+C.TX=new D.aJS(2,"verificacaoExigida")
+C.e14=new A.u(!0,B.f,null,"Barlow",null,null,14,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.e2R=new A.u(!0,B.a5,null,"Barlow",null,null,12,B.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.e3f=new A.u(!0,B.a5,null,"Barlow",null,null,14,B.q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.aVl=new A.F(1,0.7215686274509804,0.7215686274509804,0.7372549019607844,B.p)
+C.e41=new A.u(!0,C.aVl,null,"Barlow",null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.edI=new A.u(!0,B.a5,null,"PlusJakartaSans",null,null,17,B.V,null,0.425,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.ayn=new A.u(!0,B.a6,null,"Barlow",null,null,14,null,null,null,null,null,1.625,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.ee9=new A.u(!0,B.a6,null,"Barlow",null,null,14,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.emd=new A.H("USO PROFISSIONAL \u2022 Vers\xe3o 1.62, build #184",null,C.ee9,B.I,null,null,null,null,null,null,null)
+C.etf=new A.H("Resolver na Play Store",null,null,null,null,null,null,null,null,null,null)
+C.e34=new A.u(!0,B.a5,null,"PlusJakartaSans",null,null,24,B.al,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.euH=new A.H("Estudos Jur\xeddicos",null,C.e34,null,null,null,null,null,null,null,null)
+C.euW=new A.H("Estudos Jur\xeddicos \xe9 uma plataforma jur\xeddica completa, pensada para estudantes de Direito, concurseiros e profissionais da \xe1rea. Reunimos toda a legisla\xe7\xe3o brasileira em um \xfanico lugar, com ferramentas inteligentes que facilitam o estudo e a consulta di\xe1ria.",null,C.ayn,null,null,null,null,null,null,null,null)
+C.fkj=new A.z("logo-redondo-sobre",y.q)
+C.fm7=new A.z("cartao-faixa-etaria-play",y.q)})()};
+(a=>{a["9QizFDMc30+lDJUTO37hPLunbyM="]=a.current})($__dart_deferred_initializers__);
