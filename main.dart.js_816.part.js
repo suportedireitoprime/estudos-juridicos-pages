@@ -1,24 +1,21 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-Ab(d,e,f){var x=0,w=A.m(y.f),v,u,t,s,r,q,p,o
-var $async$Ab=A.i(function(g,h){if(g===1)return A.j(h,w)
-for(;;)switch(x){case 0:o=B.b4Z()
-if(o==null)u=null
-else{o=o.gaO().e.a
-u=o==null?null:o.r}if(u==null||d.length===0){x=1
-break}t=new A.aN(Date.now(),0,!1)
-o=u.a
-s=""+f
-r=e.length===0?null:e
-q=f>0?"segundos:"+s:null
-p=y.g
+NA(d,e,f){var x=0,w=A.m(y.f),v,u,t,s,r
+var $async$NA=A.i(function(g,h){if(g===1)return A.j(h,w)
+for(;;)switch(x){case 0:r=B.b5g()
+if(r==null)u=null
+else{r=r.gaP().e.a
+u=r==null?null:r.r}if(u==null||e.length===0){x=1
+break}r=f?"favorito_ligar":"favorito_desligar"
+t=u.a
+s=y.g
 x=3
-return A.b(B.e9j(A.a6(["acao","insert","tabela","feature_usage","user_id",o,"dedupe","uso:"+d+":"+e+":"+s+":"+(""+A.cW(t)+"-"+A.cO(t)+"-"+A.dk(t)+"-"+A.jp(t)+"-"+A.kP(t)),"dados",A.a6(["user_id",o,"feature_key","uso_"+d,"scope_value",r,"ref_key",q],p,y.h)],p,y.b)),$async$Ab)
+return A.b(B.eaQ(A.a6(["acao",r,"tabela","feature_usage","user_id",t,"dedupe","favorito:"+d+":"+e,"dados",A.a6(["user_id",t,"feature_key","favorito_"+d,"scope_value",e,"ref_key",e],s,s)],s,y.b)),$async$NA)
 case 3:case 1:return A.k(v,w)}})
-return A.l($async$Ab,w)}}
+return A.l($async$NA,w)}}
 A=c[0]
-B=c[276]
-C=a.updateHolder(c[272],C)
+B=c[278]
+C=a.updateHolder(c[266],C)
 var z=a.updateTypes([])
-var y={g:A.G("c"),b:A.G("@"),h:A.G("c?"),f:A.G("~")}};
-(a=>{a["eklctzGRGSnOtUJDv7RbGgH7pG4="]=a.current})($__dart_deferred_initializers__);
+var y={g:A.G("c"),b:A.G("@"),f:A.G("~")}};
+(a=>{a["9Xn2XIp/A36R3Rwi4hv67y1Onkk="]=a.current})($__dart_deferred_initializers__);
