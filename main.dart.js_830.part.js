@@ -1,34 +1,21 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-Nu(d,e,f,g,h,i){return B.f3N(d,e,f,g,h,i)},
-f3N(d,e,f,g,h,i){var x=0,w=A.m(y.o),v,u,t,s,r
-var $async$Nu=A.i(function(j,k){if(j===1)return A.j(k,w)
-for(;;)switch(x){case 0:u={}
-t=$.b3().b
-t===$&&A.e()
-u.a=t.a1(d).av(0,i)
-f.ar(0,new B.dX_(u))
-if(h!=null)u.a=u.a.bi(0,h,!e)
-u=u.a.c4(g).aB(0,C.bd)
-s=J
-r=y.i
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
+NF(d,e,f){var x=0,w=A.m(y.f),v,u,t,s,r
+var $async$NF=A.i(function(g,h){if(g===1)return A.j(h,w)
+for(;;)switch(x){case 0:r=B.b5Q()
+if(r==null)u=null
+else{r=r.gaP().e.a
+u=r==null?null:r.r}if(u==null||e.length===0){x=1
+break}r=f?"favorito_ligar":"favorito_desligar"
+t=u.a
+s=y.g
 x=3
-return A.b(u,$async$Nu)
-case 3:v=s.dA(r.a(k),y.p)
-x=1
-break
-case 1:return A.k(v,w)}})
-return A.l($async$Nu,w)},
-dX_:function dX_(d){this.a=d}}
-J=c[1]
+return A.b(B.edn(A.a7(["acao",r,"tabela","feature_usage","user_id",t,"dedupe","favorito:"+d+":"+e,"dados",A.a7(["user_id",t,"feature_key","favorito_"+d,"scope_value",e,"ref_key",e],s,s)],s,y.b)),$async$NF)
+case 3:case 1:return A.k(v,w)}})
+return A.l($async$NF,w)}}
 A=c[0]
-C=c[2]
-B=a.updateHolder(c[276],B)
+B=c[288]
+C=a.updateHolder(c[272],C)
 var z=a.updateTypes([])
-B.dX_.prototype={
-$2(d,e){var x=this.a
-return x.a=x.a.a8(d,e)},
-$S:151};(function inheritance(){var x=a.inherit
-x(B.dX_,A.cj)})()
-var y={o:A.D("L<U<c,@>>"),i:A.D("L<@>"),p:A.D("U<c,@>")}};
-(a=>{a["KdPpoqZ1wc/Ox4ORqitvWsnNUcU="]=a.current})($__dart_deferred_initializers__);
+var y={g:A.D("c"),b:A.D("@"),f:A.D("~")}};
+(a=>{a["B1rNRlSLC5165W9KMN8rA1/Edak="]=a.current})($__dart_deferred_initializers__);

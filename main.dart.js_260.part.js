@@ -1,66 +1,218 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,D,E,C={
-eQL(d){return new C.Sb(d,null)},
-po:function po(d,e){this.a=d
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,D,E,B={
+f_d(d){var x
+switch(d.a){case 0:x=C.bdB
+break
+case 1:x=C.bdC
+break
+case 2:x=C.a2U
+break
+default:x=null}return x},
+a9w:function a9w(d,e){this.a=d
 this.b=e},
-Sb:function Sb(d,e){this.c=d
-this.a=e},
-bVE:function bVE(d){this.a=d}},A,F,G,H,I,K,L
-B=c[0]
+Pd:function Pd(d,e,f,g,h){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.f=g
+_.a=h},
+a9X:function a9X(d,e){this.a=d
+this.b=e},
+aBr:function aBr(d,e,f,g,h,i,j,k){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.f=g
+_.r=h
+_.w=i
+_.x=j
+_.a=k},
+bnt:function bnt(d){this.a=d},
+bns:function bns(d){this.a=d},
+aRM:function aRM(d,e,f,g,h){var _=this
+_.b=d
+_.c=e
+_.d=f
+_.e=g
+_.a=h}},C,F
+J=c[1]
+A=c[0]
 D=c[2]
-E=c[310]
-C=a.updateHolder(c[53],C)
-A=c[736]
-F=c[197]
-G=c[738]
-H=c[737]
-I=c[733]
-K=c[455]
-L=c[739]
-C.po.prototype={
-gaq(){return this.a}}
-C.Sb.prototype={
-A(d){var x,w,v,u,t,s=null,r=this.c==="termos",q=r?A.ccQ:A.cbB,p=r?"Termos de Uso":"Pol\xedtica de Privacidade"
-r=E.dT(d)?64:s
-x=E.dT(d)?B.fc(s,new C.bVE(d)):s
-r=B.eX(s,D.L,s,s,s,D.f,s,x,r,s,B.d(p,s,s,s,s,s,s,s,s,s),s)
-x=y.e
-w=B.a([A.eiR,D.Z,B.d(p,s,s,s,s,s,A.e9P,s,s,s),D.M,A.egt,D.Z,A.aC8,D.bx],x)
-for(v=q.length,u=0;u<v;++u){t=q[u]
-D.c.v(w,B.a([B.d(t.a,s,s,s,s,s,K.cK,s,s,s),D.M,B.d(t.b,s,s,s,s,s,A.ebA,s,s,s),D.cS],x))}return B.bE(r,D.L,B.bw(!0,s,B.a([B.aQ(new B.b8(H.qo,B.w(w,D.n,s,D.d,D.e,0,D.j),s),s,s,s)],x),s,s,A.b8k,s,s,D.C,!1),s,s,s)}}
+E=c[312]
+B=a.updateHolder(c[197],B)
+C=c[733]
+F=c[313]
+B.a9w.prototype={
+P(){return"EstiloFloreioEstudos."+this.b}}
+B.Pd.prototype={
+A(d){return new B.aBr(!0,B.f_d(this.d),this.e,this.f,4.5,D.qQ,null,null)},
+gdA(){return D.qQ}}
+B.a9X.prototype={
+P(){return"FlourishStyle."+this.b}}
+B.aBr.prototype={
+A(d){var x=null
+return new A.ew(!0,A.fp(new B.bns(this),x,D.ad,E.im(d,this.w),x,new B.bnt(this),new A.aN(x,1,y.f),y.m),x)}}
+B.aRM.prototype={
+bUY(d,e){var x,w,v,u,t,s,r,q=$.as(),p=A.a([],y.a),o=new A.bj(q.r,D.a7,null,null,p)
+o.I(new A.c6(d*0.09,0))
+switch(this.c.a){case 0:q=-e
+o.I(new A.hf(d*0.26,q*1.05,d*0.42,q*0.55,d*0.52,e*0.1))
+o.I(new A.hf(d*0.62,e*0.78,d*0.9,e*0.95,d*0.97,e*0.2))
+o.I(new A.hf(d,q*0.5,d*0.8,q*0.72,d*0.755,q*0.12))
+o.I(new A.hf(d*0.74,e*0.3,d*0.86,e*0.36,d*0.88,e*0.06))
+break
+case 1:for(x=0.09,w=!0,v=0;v<5;++v,x=t){q=C.csj[v]
+u=q.a
+t=x+u
+s=(w?-1:1)*e*q.b*1.2
+q=u*0.35
+q=new A.hf(d*(x+q),s,d*(t-q),s,d*t,0)
+p.push(q)
+r=o.f
+if(r!=null)q.bw(r)
+o.bE()
+w=!w}break
+case 2:q=-e
+o.I(new A.hf(d*0.3,e*0.5,d*0.42,q*0.6,d*0.64,q*0.1))
+o.I(new A.hf(d*0.78,e*0.22,d*0.88,e*0.1,d*0.98,q*0.4))
+break}return o},
+ah(b1,b2){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8=this,a9=null,b0=a8.b
+if(b0<=0)return
+x=b2.a/2
+w=b2.b
+v=w/2
+u=a8.e/2
+t=v-u
+s=b1.c
+s.translate(x,v)
+v=$.as()
+r=A.aD()
+r.r=a8.d.gB(0)
+q=w*0.13*D.kA.aa(0,D.k.K(b0/0.22,0,1))
+v=v.r
+w=y.a
+p=new A.bj(v,D.a7,a9,a9,A.a([],w))
+o=-q
+n=y.o
+m=y.b
+o=A.I(A.a([new A.q(0,o*1.25),new A.q(q*0.85,0),new A.q(0,q*1.25),new A.q(o*0.85,0)],n),m)
+p.I(new A.W2(o,!0))
+b1.b0(p,r)
+l=C.b2c.aa(0,D.k.K((b0-0.1)/0.9,0,1))
+if(l<=0)return
+b0=A.a([],w)
+k=new A.bj(v,D.a7,a9,a9,b0)
+for(w=A.ol(a8.bUY(x,t)),v=A.a([],y.C),w=new A.om(w,!1,v),p=a8.c===C.a2U,o=y.g;w.t();){j=w.c
+if(j===0||w.f)A.ay(A.jt('PathMetricIterator is not pointing to a PathMetric. This can happen in two situations:\n- The iteration has not started yet. If so, call "moveNext" to start iteration.\n- The iterator ran out of elements. If so, check that "moveNext" returns true prior to calling "current".'));--j
+w.hi()
+i=v[j].b
+i===$&&A.e()
+h=Math.max(2,D.k.a6(i.a.length()/2.5))
+g=D.k.eu(h*l)
+f=A.a([],n)
+e=A.a([],n)
+for(d=0;d<=g;++d){a0=Math.min(d/h,l)
+w.hi()
+i=v[j].b
+i===$&&A.e()
+i=i.a.length()
+w.hi()
+a1=v[j].N1(i*a0)
+i=a1.b
+a2=i.b
+a3=0.35+u*Math.pow(Math.sin(3.141592653589793*(0.06+0.9*a0)),0.8)*(0.55+0.45*Math.abs(a2))
+a2=-a2*a3
+i=i.a*a3
+a4=a1.a
+a5=a4.a
+a4=a4.b
+f.push(new A.q(a5+a2,a4+i))
+e.push(new A.q(a5-a2,a4-i))}if(f.length<2)continue
+i=A.I(f,m)
+D.c.v(i,new A.e0(e,o))
+i=A.I(i,m)
+i=new A.W2(i,!0)
+b0.push(i)
+a2=k.f
+if(a2!=null)i.bw(a2)
+k.bE()
+if(p){w.hi()
+i=v[j].b
+i===$&&A.e()
+a8.bFe(k,i.a.length(),new A.yn(w,j).gb1z(),l,t)}}for(b0=[1,-1],w=b0.length,a6=0;a6<w;++a6){a7=b0[a6]
+J.bF(s.save())
+s.scale(a7,1)
+b1.b0(k,r)
+s.restore()}},
+bFe(d,e,a0,a1,a2){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f
+for(x=d.r,w=0;w<6;++w){v=0.16+w*0.145
+u=D.kA.aa(0,D.k.K((a1-v)/0.14,0,1))
+if(u<=0)continue
+t=a0.$1(e*v)
+if(t==null)continue
+s=(w&1)===0?-1:1
+r=t.b
+q=Math.atan2(r.b,r.a)+s*0.85
+p=a2*(0.72-w*0.05)*u
+o=t.a
+r=Math.cos(q)
+n=Math.sin(q)
+m=p*0.3
+l=-n*m
+m=r*m
+k=o.a
+j=o.b
+i=p*0.45
+h=k+r*i
+i=j+n*i
+g=new A.c6(k,j)
+x.push(g)
+f=d.f
+if(f!=null)g.bw(f)
+d.bE()
+r=new A.ee(h+l,i+m,k+r*p,j+n*p)
+x.push(r)
+n=d.f
+if(n!=null)r.bw(n)
+d.bE()
+r=new A.ee(h-l,i-m,k,j)
+x.push(r)
+n=d.f
+if(n!=null)r.bw(n)
+d.bE()
+r=new A.dk()
+x.push(r)
+n=d.f
+if(n!=null)r.bw(n)
+d.bE()}},
+bl(d){var x=this
+return d.b!==x.b||d.c!==x.c||!d.d.u(0,x.d)||d.e!==x.e}}
 var z=a.updateTypes([])
-C.bVE.prototype={
-$0(){return B.dt(this.a)},
-$S:0};(function inheritance(){var x=a.inherit
-x(C.po,B.S)
-x(C.Sb,B.T)
-x(C.bVE,B.c3)})()
-B.bk(b.typeUniverse,JSON.parse('{"Sb":{"T":[],"h":[]}}'))
-var y={d:B.D("o<po>"),e:B.D("o<h>")};(function constants(){var x=a.makeConstList
-A.dU4=new B.al(220,44)
-A.bdm=new F.Pd(!0,G.ba9,D.o,A.dU4,null)
-A.aC8=new B.bL(D.a2,null,null,A.bdm,null)
-A.b8k=new B.P(20,24,20,40)
-A.dPI=new C.po("1. Quem trata os dados","O Estudos Jur\xeddicos, do Direito Prime, trata dados pessoais para criar e proteger a conta, entregar o estudo, cobrar plano quando contratado e melhorar o servi\xe7o, conforme a Lei Geral de Prote\xe7\xe3o de Dados, Lei n\xba 13.709/2018.")
-A.dPB=new C.po("2. Dados usados","Podem ser usados nome, e-mail, foto de perfil quando enviada, plano e situa\xe7\xe3o da assinatura, progresso de estudo, grifos, anota\xe7\xf5es, favoritos, respostas de quest\xf5es e flashcards, registros t\xe9cnicos de acesso e mensagens enviadas ao suporte. Microfone e c\xe2mera so s\xe3o usados quando a pessoa aciona a fun\xe7\xe3o que pede esses recursos.")
-A.dPJ=new C.po("3. Pagamento","Dados de cart\xe3o n\xe3o ficam salvos no aplicativo. A cobran\xe7a e feita pelo meio de pagamento escolhido, que trata os dados necess\xe1rios para concluir a compra e evitar fraude.")
-A.dPM=new C.po("4. Compartilhamento","Dados s\xe3o compartilhados apenas com fornecedores necess\xe1rios para hospedagem, login, pagamento, notifica\xe7\xe3o, \xe1udio, intelig\xeancia artificial e suporte, sempre no limite da finalidade. N\xe3o vendemos dados pessoais.")
-A.dPE=new C.po("5. Direitos da pessoa","A pessoa pode pedir acesso, corre\xe7\xe3o, portabilidade, exclus\xe3o quando cab\xedvel e informa\xe7\xe3o sobre o tratamento dos seus dados pelo e-mail suporte@direitoprime.com.br. Alguns registros podem ser mantidos pelo prazo exigido por lei ou para prova de pagamento e seguran\xe7a.")
-A.dPG=new C.po("6. Seguranca e reten\xe7\xe3o","Usamos controle de acesso, conex\xe3o protegida e regras de acesso por conta no banco de dados. Dados de estudo ficam enquanto a conta existir ou enquanto forem necess\xe1rios para a finalidade informada.")
-A.dPD=new C.po("7. Mudan\xe7as e contato","Esta politica pode ser atualizada para refletir mudan\xe7a do servi\xe7o ou da lei. A vers\xe3o vigente fica no aplicativo e no site https://direitoprime.com.br. D\xfavidas pelo e-mail suporte@direitoprime.com.br.")
-A.cbB=x([A.dPI,A.dPB,A.dPJ,A.dPM,A.dPE,A.dPG,A.dPD],y.d)
-A.dPL=new C.po("1. O servi\xe7o","O Estudos Jur\xeddicos, do Direito Prime, \xe9 uma plataforma de estudo jur\xeddico com leis, Vade Mecum, quest\xf5es, flashcards, biblioteca, audioaulas, resumos, mapas e ferramentas de intelig\xeancia artificial. O conte\xfado \xe9 de apoio ao estudo e n\xe3o substitui consulta a profissional habilitado nem a fonte oficial da norma.")
-A.dPz=new C.po("2. Conta e acesso","Para usar o conte\xfado \xe9 preciso criar conta e manter os dados de acesso em sigilo. A pessoa responde pelo uso feito com a sua conta e deve avisar o suporte se suspeitar de acesso indevido.")
-A.dPH=new C.po("3. Planos e pre\xe7os","Os pre\xe7os p\xfablicos atuais s\xe3o mensal de R$ 29,90 por m\xeas, anual de R$ 99,90 por ano e vital\xedcio de R$ 149,90 em pagamento \xfanico, sem renova\xe7\xe3o. O plano b\xe1sico gratuito continua dispon\xedvel nos limites mostrados no aplicativo. Pre\xe7o de loja de aplicativo, quando houver, aparece antes da compra na pr\xf3pria loja.")
-A.dPK=new C.po("4. Pagamento, cancelamento e reembolso","O pagamento \xe9 processado pelo meio escolhido na tela de compra, como Pix, cart\xe3o ou loja de aplicativo. Mensal e anual podem ser cancelados para n\xe3o renovar, mantendo o acesso at\xe9 o fim do per\xedodo j\xe1 pago. Pedido de reembolso segue a lei brasileira e as regras do meio de pagamento usado.")
-A.dPF=new C.po("5. Uso permitido","\xc9 proibido revender o acesso, compartilhar conta para uso coletivo, copiar o acervo em massa, tentar burlar limites do plano ou prejudicar o funcionamento do servi\xe7o. O descumprimento pode suspender ou encerrar a conta, com aviso quando poss\xedvel.")
-A.dPC=new C.po("6. Conte\xfado e intelig\xeancia artificial","Textos de leis devem ser conferidos na fonte oficial antes de uso profissional. Respostas, resumos e \xe1udios gerados com intelig\xeancia artificial podem conter erro e servem como apoio de estudo, n\xe3o como parecer jur\xeddico.")
-A.dPA=new C.po("7. Mudan\xe7as e contato","Estes termos podem ser atualizados para refletir mudan\xe7a do servi\xe7o ou da lei. Mudan\xe7a relevante de pre\xe7o ou de uso ser\xe1 avisada no aplicativo ou no site https://direitoprime.com.br. D\xfavidas pelo e-mail suporte@direitoprime.com.br.")
-A.ccQ=x([A.dPL,A.dPz,A.dPH,A.dPK,A.dPF,A.dPC,A.dPA],y.d)
-A.e9P=new B.u(!0,D.f,null,null,null,null,30,D.d2,null,null,null,null,1.15,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.ebA=new B.u(!0,L.kB,null,null,null,null,15,D.q,null,null,null,null,1.55,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.e5n=new B.u(!0,I.hu,null,null,null,null,14,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.egt=new B.H("Atualizado em 23 de dezembro de 2026.",null,A.e5n,null,null,null,null,null,null,null,null)
-A.e5F=new B.u(!0,D.o,null,null,null,null,13,D.V,null,1.1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.eiR=new B.H("Estudos Jur\xeddicos \xb7 Direito Prime",null,A.e5F,null,null,null,null,null,null,null,null)})()};
-(a=>{a["F0HbaKijAXz4bR0NhOxpXW6huIk="]=a.current})($__dart_deferred_initializers__);
+B.bnt.prototype={
+$0(){F.rn(this.a.x)},
+$S:0}
+B.bns.prototype={
+$3(d,e,f){var x=null,w=this.a
+return A.cD(x,x,x,new B.aRM(e,w.d,w.e,w.r,x),w.f)},
+$S:86};(function inheritance(){var x=a.inheritMany,w=a.inherit
+x(A.eR,[B.a9w,B.a9X])
+x(A.U,[B.Pd,B.aBr])
+w(B.bnt,A.c3)
+w(B.bns,A.bD)
+w(B.aRM,A.bx)})()
+A.bm(b.typeUniverse,JSON.parse('{"Pd":{"U":[],"h":[]},"aBr":{"U":[],"h":[]},"aRM":{"bx":[],"aQ":[]}}'))
+var y={C:A.D("o<w6>"),o:A.D("o<q>"),a:A.D("o<dJ>"),b:A.D("q"),g:A.D("e0<q>"),f:A.D("aN<O>"),m:A.D("O")};(function constants(){var x=a.makeConstList
+C.bam=new B.a9w(2,"vinha")
+C.b2c=new A.hC(0.445,0.05,0.55,0.95)
+C.a2m=new B.a9w(0,"voluta")
+C.bal=new B.a9w(1,"onda")
+C.bdB=new B.a9X(0,"scroll")
+C.bdC=new B.a9X(1,"wave")
+C.a2U=new B.a9X(2,"vine")
+C.dEX=new A.W(0.28,0.95)
+C.dDz=new A.W(0.22,0.72)
+C.dEE=new A.W(0.17,0.5)
+C.dCa=new A.W(0.12,0.3)
+C.dIn=new A.W(0.09,0.14)
+C.csj=x([C.dEX,C.dDz,C.dEE,C.dCa,C.dIn],A.D("o<+(O,O)>"))})()};
+(a=>{a["jLr55XN4vF2JFX7TpVHsZYSQU/8="]=a.current})($__dart_deferred_initializers__);

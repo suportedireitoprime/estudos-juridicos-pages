@@ -1,18 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,C,A,B={Po:function Po(){}},D
-J=c[1]
-C=c[0]
-A=c[2]
-B=a.updateHolder(c[304],B)
-D=c[899]
-B.Po.prototype={
-u(d,e){if(e==null)return!1
-if(J.bc(e)!==C.aC(this))return!1
-return e instanceof B.Po},
-gG(d){return C.aU("tnum",1,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a)},
-q(d){return"FontFeature('tnum', 1)"}}
-var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Po,C.S)})();(function constants(){var y=a.makeConstList
-D.aO_=new B.Po()
-D.my=y([D.aO_],C.D("o<Po>"))})()};
-(a=>{a["tXA+qO2FRhiRvAKBUq4XwxDVtgc="]=a.current})($__dart_deferred_initializers__);
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C
+A=c[0]
+B=c[2]
+C=c[695]
+var z=a.updateTypes([]);(function constants(){C.lR=new A.v(!0,null,null,"PlusJakartaSans",null,null,18,B.ak,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["P4KzxEfUK22HfyPfulpIeklB6pQ="]=a.current})($__dart_deferred_initializers__);
